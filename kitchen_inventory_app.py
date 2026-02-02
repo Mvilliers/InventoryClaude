@@ -11,6 +11,40 @@ st.set_page_config(
     layout="wide"
 )
 
+# PIN Authentication
+def check_password():
+    """Returns `True` if the user entered the correct PIN."""
+    
+    def password_entered():
+        """Checks whether a password entered by the user is correct."""
+        if st.session_state["pin_input"] == st.secrets.get("app_pin", "1964"):
+            st.session_state["pin_correct"] = True
+            del st.session_state["pin_input"]  # Don't store PIN
+        else:
+            st.session_state["pin_correct"] = False
+
+    # Return True if PIN is already validated
+    if st.session_state.get("pin_correct", False):
+        return True
+
+    # Show PIN input form
+    st.title("🔒 Kitchen Inventory Access")
+    st.text_input(
+        "Enter PIN to access:",
+        type="password",
+        on_change=password_entered,
+        key="pin_input"
+    )
+    
+    if "pin_correct" in st.session_state and not st.session_state["pin_correct"]:
+        st.error("😕 Incorrect PIN. Please try again.")
+    
+    return False
+
+# Check PIN before showing app
+if not check_password():
+    st.stop()
+
 # Initialize session state for data persistence
 if 'master_list' not in st.session_state:
     st.session_state.master_list = []
