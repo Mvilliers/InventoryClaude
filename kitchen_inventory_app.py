@@ -419,7 +419,7 @@ elif page == "Complete & Export":
             if st.button("Export Inventory to Excel", type="primary", use_container_width=True):
                 try:
                     from openpyxl import Workbook
-                    from openpyxl.styles import Font, Alignment
+                    from openpyxl.styles import Font, Alignment, PatternFill
                     from datetime import datetime
                     import io
                     
@@ -466,13 +466,15 @@ elif page == "Complete & Export":
                             categories_in_inventory.append(cat)
                     
                     grand_total = 0
+                    black_fill = PatternFill(start_color="000000", end_color="000000", fill_type="solid")
                     
                     for category in categories_in_inventory:
                         # Category header
                         ws[f'A{current_row}'] = category
                         ws[f'A{current_row}'].font = Font(bold=True)
                         
-                        # Column headers
+                        # Column headers with QTY
+                        ws[f'B{current_row}'] = 'QTY'
                         ws[f'C{current_row}'] = 'PER'
                         ws[f'D{current_row}'] = 'PPU'
                         ws[f'E{current_row}'] = 'EXT:'
@@ -509,12 +511,20 @@ elif page == "Complete & Export":
                         ws[f'E{current_row}'].number_format = '$#,##0.00'
                         
                         grand_total += category_total
-                        current_row += 2  # Blank row after each category
+                        current_row += 1
+                        
+                        # Black separator row between categories
+                        for col in ['A', 'B', 'C', 'D', 'E']:
+                            ws[f'{col}{current_row}'].fill = black_fill
+                        current_row += 1
                     
-                    # Grand total
+                    # Add extra blank row before grand total
+                    current_row += 1
+                    
+                    # Grand total with explicit value assignment
                     ws[f'A{current_row}'] = 'GRAND TOTAL:'
                     ws[f'A{current_row}'].font = Font(bold=True, size=14)
-                    ws[f'E{current_row}'] = grand_total
+                    ws[f'E{current_row}'].value = grand_total
                     ws[f'E{current_row}'].font = Font(bold=True, size=14)
                     ws[f'E{current_row}'].number_format = '$#,##0.00'
                     
