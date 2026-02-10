@@ -417,8 +417,134 @@ elif page == "Complete & Export":
             st.subheader("Export to Excel")
             
             if st.button("Export Inventory to Excel", type="primary", use_container_width=True):
-                st.info("Export functionality will be implemented next. This will create a formatted Excel file.")
-                # TODO: Implement Excel export with formatting
+                try:
+                    from openpyxl import Workbook
+                    from openpyxl.styles import Font, Alignment
+                    from datetime import datetime
+                    import io
+                    
+                    # Create workbook
+                    wb = Workbook()
+                    ws = wb.active
+                    ws.title = "Kitchen Inv."
+                    
+                    # Add date header
+                    ws['A1'] = datetime.now().strftime("%Y-%m-%d")
+                    
+                    # Track current row
+                    current_row = 2
+                    
+                    # Get inventory grouped by category
+                    inventory_df = pd.DataFrame(st.session_state.current_inventory)
+                    
+                    # Category order to match original
+                    category_order = [
+                        "DAIRY, CHEESES ETC.",
+                        "Refridgerator",  
+                        "MEAT & PRODUCTS",
+                        "Freezer",
+                        "BAR STORAGE ROOM",
+                        "DRY STORAGE",
+                        "SEAFOOD",
+                        "SPICES / DRY HERBS",
+                        "SERVICE COOLER",
+                        "misc",
+                        "GARDE MANGER STATION",
+                        "prep room",
+                        "CHEF'S OFFICE"
+                    ]
+                    
+                    # Get all categories in inventory, maintaining order
+                    categories_in_inventory = []
+                    for cat in category_order:
+                        if cat in inventory_df['category'].values:
+                            categories_in_inventory.append(cat)
+                    
+                    # Add any categories not in the standard order
+                    for cat in inventory_df['category'].unique():
+                        if cat not in categories_in_inventory:
+                            categories_in_inventory.append(cat)
+                    
+                    grand_total = 0
+                    
+                    for category in categories_in_inventory:
+                        # Category header
+                        ws[f'A{current_row}'] = category
+                        ws[f'A{current_row}'].font = Font(bold=True)
+                        
+                        # Column headers
+                        ws[f'C{current_row}'] = 'PER'
+                        ws[f'D{current_row}'] = 'PPU'
+                        ws[f'E{current_row}'] = 'EXT:'
+                        current_row += 1
+                        
+                        # Blank row
+                        current_row += 1
+                        
+                        # Get items in this category
+                        cat_items = inventory_df[inventory_df['category'] == category].sort_values('name')
+                        
+                        # Add items
+                        category_total = 0
+                        for _, item in cat_items.iterrows():
+                            ws[f'A{current_row}'] = item['name']
+                            ws[f'B{current_row}'] = item['quantity']
+                            ws[f'C{current_row}'] = item['unit']
+                            ws[f'D{current_row}'] = item['price']
+                            ws[f'E{current_row}'] = item['extended_price']
+                            
+                            # Format numbers
+                            ws[f'B{current_row}'].number_format = '0.00'
+                            ws[f'D{current_row}'].number_format = '$#,##0.00'
+                            ws[f'E{current_row}'].number_format = '$#,##0.00'
+                            
+                            category_total += item['extended_price']
+                            current_row += 1
+                        
+                        # Category subtotal
+                        ws[f'A{current_row}'] = f'{category} TOTAL:'
+                        ws[f'A{current_row}'].font = Font(bold=True)
+                        ws[f'E{current_row}'] = category_total
+                        ws[f'E{current_row}'].font = Font(bold=True)
+                        ws[f'E{current_row}'].number_format = '$#,##0.00'
+                        
+                        grand_total += category_total
+                        current_row += 2  # Blank row after each category
+                    
+                    # Grand total
+                    ws[f'A{current_row}'] = 'GRAND TOTAL:'
+                    ws[f'A{current_row}'].font = Font(bold=True, size=14)
+                    ws[f'E{current_row}'] = grand_total
+                    ws[f'E{current_row}'].font = Font(bold=True, size=14)
+                    ws[f'E{current_row}'].number_format = '$#,##0.00'
+                    
+                    # Adjust column widths
+                    ws.column_dimensions['A'].width = 35
+                    ws.column_dimensions['B'].width = 10
+                    ws.column_dimensions['C'].width = 12
+                    ws.column_dimensions['D'].width = 10
+                    ws.column_dimensions['E'].width = 12
+                    
+                    # Save to bytes
+                    excel_buffer = io.BytesIO()
+                    wb.save(excel_buffer)
+                    excel_buffer.seek(0)
+                    
+                    # Provide download
+                    filename = f"Kitchen_Inventory_{datetime.now().strftime('%Y%m%d')}.xlsx"
+                    st.download_button(
+                        label="Download Excel File",
+                        data=excel_buffer,
+                        file_name=filename,
+                        mime="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                        type="primary",
+                        use_container_width=True
+                    )
+                    st.success("Excel file ready for download!")
+                    
+                except Exception as e:
+                    st.error(f"Error creating Excel file: {str(e)}")
+                    st.exception(e)
         else:
             st.info("Complete pricing above before exporting")
 
@@ -428,7 +554,7 @@ elif page == "Complete & Export":
 elif page == "Master List":
     st.title("Master Item List")
     
-    tab1, tab2 = st.tabs(["View/Edit Items", "Add New Item"])
+    tab1, tab2, tab3 = st.tabs(["View/Edit Items", "Add New Item", "Import from Excel"])
     
     with tab1:
         if st.session_state.master_list:
@@ -507,3 +633,84 @@ elif page == "Master List":
                 st.rerun()
             else:
                 st.error("Please enter an item name")
+    
+    with tab3:
+        st.subheader("Import Items from Excel")
+        st.markdown("Upload your existing inventory Excel file to bulk-load all items into the master list.")
+        
+        uploaded_file = st.file_uploader("Choose an Excel file", type=['xlsx', 'xls'])
+        
+        if uploaded_file is not None:
+            try:
+                # Read the Excel file
+                df = pd.read_excel(uploaded_file, sheet_name='Kitchen Inv.', header=None)
+                
+                # Extract items
+                master_list_import = []
+                current_category = None
+                
+                for idx in range(len(df)):
+                    row = df.iloc[idx]
+                    
+                    # Skip first row (date)
+                    if idx == 0:
+                        continue
+                    
+                    # Check if this is a category header
+                    if pd.notna(row[0]) and isinstance(row[0], str) and pd.isna(row[1]):
+                        if row[2] == 'PER' or pd.isna(row[2]):
+                            current_category = row[0].strip()
+                            continue
+                    
+                    # Skip blank rows
+                    if pd.isna(row[0]):
+                        continue
+                    
+                    # Process item rows
+                    if pd.notna(row[0]) and isinstance(row[0], str) and current_category:
+                        item_name = row[0].strip()
+                        unit = row[2] if pd.notna(row[2]) else "ea"
+                        price = float(row[3]) if pd.notna(row[3]) else 0.0
+                        
+                        # Only add if it looks like a real item
+                        if unit != 'PER' and unit != 'PPU' and unit != 'EXT:':
+                            master_list_import.append({
+                                'name': item_name,
+                                'category': current_category,
+                                'unit': unit,
+                                'price': price
+                            })
+                
+                st.success(f"Found {len(master_list_import)} items in the Excel file")
+                
+                # Show preview
+                if master_list_import:
+                    st.markdown("**Preview (first 20 items):**")
+                    preview_df = pd.DataFrame(master_list_import[:20])
+                    st.dataframe(preview_df, use_container_width=True, hide_index=True)
+                    
+                    # Import options
+                    st.markdown("---")
+                    import_mode = st.radio(
+                        "Import mode:",
+                        ["Replace entire master list", "Add to existing master list"],
+                        help="Replace will delete all current items. Add will keep existing items and add new ones."
+                    )
+                    
+                    if st.button("Import Items", type="primary", use_container_width=True):
+                        if import_mode == "Replace entire master list":
+                            st.session_state.master_list = master_list_import
+                        else:
+                            # Add new items, skip duplicates
+                            existing_names = {item['name'] for item in st.session_state.master_list}
+                            new_items = [item for item in master_list_import if item['name'] not in existing_names]
+                            st.session_state.master_list.extend(new_items)
+                            st.info(f"Added {len(new_items)} new items (skipped {len(master_list_import) - len(new_items)} duplicates)")
+                        
+                        save_master_list()
+                        st.success(f"Successfully imported {len(master_list_import)} items!")
+                        st.rerun()
+                        
+            except Exception as e:
+                st.error(f"Error reading Excel file: {str(e)}")
+                st.info("Make sure the file has a 'Kitchen Inv.' sheet with the standard format.")
