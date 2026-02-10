@@ -55,6 +55,13 @@ if 'current_inventory' not in st.session_state:
 if 'inventory_date' not in st.session_state:
     st.session_state.inventory_date = datetime.now().strftime("%Y-%m-%d")
 
+# Initialize input clearing flags
+if 'clear_inputs' not in st.session_state:
+    st.session_state.clear_inputs = False
+    
+if 'search_key' not in st.session_state:
+    st.session_state.search_key = 0
+
 # File paths for data storage
 MASTER_LIST_FILE = Path("master_list.json")
 CURRENT_INVENTORY_FILE = Path("current_inventory.json")
@@ -137,8 +144,9 @@ if page == "Take Inventory":
     # Text input with autocomplete-like behavior using selectbox
     search_term = st.text_input(
         "Item name",
-        key="item_search",
-        placeholder="Start typing..."
+        key=f"item_search_{st.session_state.search_key}",
+        placeholder="Start typing...",
+        value=""
     )
     
     # Filter items based on search
@@ -175,9 +183,10 @@ if page == "Take Inventory":
             quantity = st.number_input(
                 "Quantity",
                 min_value=0.0,
-                value=0.0,
                 step=0.5,
-                key="quantity_input"
+                key=f"quantity_input_{st.session_state.search_key}",
+                value=None,
+                placeholder="Enter quantity"
             )
             
             # Check if item already exists in current inventory
@@ -190,7 +199,7 @@ if page == "Take Inventory":
                 add_mode = "new"
             
             if st.button("Add to Inventory", type="primary", use_container_width=True):
-                if quantity > 0:
+                if quantity and quantity > 0:
                     extended_price = quantity * item_data['price']
                     
                     if existing_entry and add_mode == "Add to existing":
@@ -217,6 +226,8 @@ if page == "Take Inventory":
                         st.success(f"Added {quantity} {item_data['unit']} of {item_data['name']} (${extended_price:.2f})")
                     
                     save_current_inventory()
+                    # Increment key to reset inputs
+                    st.session_state.search_key += 1
                     st.rerun()
                 else:
                     st.error("Please enter a quantity greater than 0")
@@ -234,12 +245,12 @@ if page == "Take Inventory":
             units = ["cases", "pounds", "each", "gallons", "quarts", "ounces", "boxes"]
             new_unit = st.selectbox("Unit", units)
             
-            new_quantity = st.number_input("Quantity", min_value=0.0, value=0.0, step=0.5)
+            new_quantity = st.number_input("Quantity", min_value=0.0, step=0.5, value=None, placeholder="Enter quantity", key=f"new_qty_{st.session_state.search_key}")
             
             st.info("Price will be added later before export")
             
             if st.button("Add New Item to Inventory", type="primary", use_container_width=True):
-                if new_item_name and new_quantity > 0:
+                if new_item_name and new_quantity and new_quantity > 0:
                     # Add to master list (with price as 0 for now)
                     new_master_item = {
                         'name': new_item_name,
@@ -263,6 +274,8 @@ if page == "Take Inventory":
                     save_current_inventory()
                     
                     st.success(f"Added {new_item_name} to master list and inventory! Remember to add price later.")
+                    # Increment key to reset inputs
+                    st.session_state.search_key += 1
                     st.rerun()
                 else:
                     st.error("Please enter item name and quantity")
