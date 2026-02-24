@@ -68,20 +68,29 @@ CURRENT_INVENTORY_FILE = Path("current_inventory.json")
 
 # Load/Save functions
 def load_master_list():
-    """Load master list from file"""
+    """Load master list from GitHub or local fallback"""
+    # GitHub raw URL for your master_list.json
+    # Format: https://raw.githubusercontent.com/USERNAME/REPO-NAME/BRANCH/master_list.json
+    github_url = "https://raw.githubusercontent.com/YOUR_USERNAME/kitchen-inventory/main/master_list.json"
+    
+    # Try to load from GitHub first
+    try:
+        import urllib.request
+        with urllib.request.urlopen(github_url, timeout=5) as response:
+            data = response.read()
+            st.session_state.master_list = json.loads(data)
+            return
+    except Exception as e:
+        # GitHub fetch failed, try local file
+        pass
+    
+    # Fallback: try local file (for development/testing)
     if MASTER_LIST_FILE.exists():
         with open(MASTER_LIST_FILE, 'r') as f:
             st.session_state.master_list = json.load(f)
     else:
-        # Initialize with some sample data
-        st.session_state.master_list = [
-            {"name": "Tomatoes", "category": "Produce", "unit": "cases", "price": 45.00},
-            {"name": "Chicken Breast", "category": "Meat", "unit": "pounds", "price": 3.50},
-            {"name": "Milk", "category": "Dairy", "unit": "gallons", "price": 4.25},
-            {"name": "Rice", "category": "Dry Storage", "unit": "pounds", "price": 0.85},
-            {"name": "Salmon", "category": "Seafood", "unit": "pounds", "price": 12.00},
-        ]
-        save_master_list()
+        # No data found - show warning
+        st.session_state.master_list = []
 
 def save_master_list():
     """Save master list to file"""
