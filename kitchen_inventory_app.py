@@ -69,10 +69,8 @@ CURRENT_INVENTORY_FILE = Path("current_inventory.json")
 # Load/Save functions
 def load_master_list():
     """Load master list from GitHub or local fallback"""
-    # GitHub raw URL for your master_list.json
-    # Format: https://raw.githubusercontent.com/USERNAME/REPO-NAME/BRANCH/master_list.json
-github_url = "https://raw.githubusercontent.com/Mvilliers/kitchen-inventory/main/master_list.json"    
-    # Try to load from GitHub first
+    github_url = "https://raw.githubusercontent.com/Mvilliers/kitchen-inventory/main/master_list.json"
+    
     try:
         import urllib.request
         with urllib.request.urlopen(github_url, timeout=5) as response:
@@ -80,15 +78,12 @@ github_url = "https://raw.githubusercontent.com/Mvilliers/kitchen-inventory/main
             st.session_state.master_list = json.loads(data)
             return
     except Exception as e:
-        # GitHub fetch failed, try local file
         pass
     
-    # Fallback: try local file (for development/testing)
     if MASTER_LIST_FILE.exists():
         with open(MASTER_LIST_FILE, 'r') as f:
             st.session_state.master_list = json.load(f)
     else:
-        # No data found - show warning
         st.session_state.master_list = []
 
 def save_master_list():
