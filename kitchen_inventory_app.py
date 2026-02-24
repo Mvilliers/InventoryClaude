@@ -71,8 +71,7 @@ def load_master_list():
     """Load master list from GitHub or local fallback"""
     # GitHub raw URL for your master_list.json
     # Format: https://raw.githubusercontent.com/USERNAME/REPO-NAME/BRANCH/master_list.json
-    github_url = "https://raw.githubusercontent.com/YOUR_USERNAME/kitchen-inventory/main/master_list.json"
-    
+github_url = "https://raw.githubusercontent.com/Mvilliers/kitchen-inventory/main/master_list.json"    
     # Try to load from GitHub first
     try:
         import urllib.request
