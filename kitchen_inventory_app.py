@@ -343,7 +343,10 @@ elif page == "Review & Edit":
                         )
                     with col2:
                         if st.button("Delete", key=f"delete_{idx}", use_container_width=True):
-                            st.session_state.current_inventory.pop(idx)
+                            st.session_state.current_inventory = [
+                                item for item in st.session_state.current_inventory
+                                if item['name'] != row['name']
+                            ]
                             save_current_inventory()
                             st.rerun()
                     
@@ -352,8 +355,11 @@ elif page == "Review & Edit":
                     
                     # Update quantity if changed
                     if new_qty != row['quantity']:
-                        st.session_state.current_inventory[idx]['quantity'] = new_qty
-                        st.session_state.current_inventory[idx]['extended_price'] = new_qty * row['price']
+                        for item in st.session_state.current_inventory:
+                            if item['name'] == row['name']:
+                                item['quantity'] = new_qty
+                                item['extended_price'] = new_qty * item['price']
+                                break
                         save_current_inventory()
                         st.rerun()
                 
@@ -398,8 +404,12 @@ elif page == "Complete & Export":
                     )
                 with col2:
                     if st.button("Update", key=f"update_price_{idx}", use_container_width=True):
-                        st.session_state.current_inventory[idx]['price'] = new_price
-                        st.session_state.current_inventory[idx]['extended_price'] = new_price * row['quantity']
+                        # Find by name, not index, to avoid DataFrame index mismatch
+                        for item in st.session_state.current_inventory:
+                            if item['name'] == row['name']:
+                                item['price'] = new_price
+                                item['extended_price'] = new_price * item['quantity']
+                                break
                         
                         # Update master list too
                         master_item = next((item for item in st.session_state.master_list if item['name'] == row['name']), None)
