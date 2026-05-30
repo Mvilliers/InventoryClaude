@@ -242,7 +242,7 @@ if page == "Take Inventory":
             
             new_item_name = st.text_input("Item Name", value=search_term)
             
-            categories = ["Meat", "Seafood", "Fridge", "Freezer", "Dairy", "Dry Storage", "Bar Storage", "Spices", "Chef's Office", "Produce"]
+            categories = ["MEAT & PRODUCTS", "SEAFOOD", "Refridgerator", "Freezer", "DAIRY, CHEESES ETC.", "DRY STORAGE", "BAR STORAGE ROOM", "SPICES / DRY HERBS", "CHEF'S OFFICE", "GARDE MANGER STATION", "SERVICE COOLER", "misc", "prep room"]
             new_category = st.selectbox("Category", categories)
             
             units = ["cases", "pounds", "each", "gallons", "quarts", "ounces", "boxes"]
@@ -602,7 +602,7 @@ elif page == "Master List":
                 with st.expander(f"{row['name']} - {row['category']}"):
                     new_name = st.text_input("Name", value=row['name'], key=f"name_{idx}")
                     
-                    categories = ["Meat", "Seafood", "Fridge", "Freezer", "Dairy", "Dry Storage", "Bar Storage", "Spices", "Chef's Office", "Produce"]
+                    categories = ["MEAT & PRODUCTS", "SEAFOOD", "Refridgerator", "Freezer", "DAIRY, CHEESES ETC.", "DRY STORAGE", "BAR STORAGE ROOM", "SPICES / DRY HERBS", "CHEF'S OFFICE", "GARDE MANGER STATION", "SERVICE COOLER", "misc", "prep room"]
                     cat_idx = categories.index(row['category']) if row['category'] in categories else 0
                     new_category = st.selectbox("Category", categories, index=cat_idx, key=f"cat_{idx}")
                     
@@ -637,7 +637,7 @@ elif page == "Master List":
         
         add_name = st.text_input("Item Name")
         
-        categories = ["Meat", "Seafood", "Fridge", "Freezer", "Dairy", "Dry Storage", "Bar Storage", "Spices", "Chef's Office", "Produce"]
+        categories = ["MEAT & PRODUCTS", "SEAFOOD", "Refridgerator", "Freezer", "DAIRY, CHEESES ETC.", "DRY STORAGE", "BAR STORAGE ROOM", "SPICES / DRY HERBS", "CHEF'S OFFICE", "GARDE MANGER STATION", "SERVICE COOLER", "misc", "prep room"]
         add_category = st.selectbox("Category", categories)
         
         units = ["cases", "pounds", "each", "gallons", "quarts", "ounces", "boxes"]
