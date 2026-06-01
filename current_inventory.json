@@ -1,0 +1,2436 @@
+{
+  "inventory": [
+    {
+      "name": "Soda Boxes",
+      "quantity": 8.0,
+      "unit": "ea",
+      "price": 118.64,
+      "extended_price": 949.12,
+      "category": "BAR STORAGE ROOM"
+    },
+    {
+      "name": "stevia",
+      "quantity": 0.8,
+      "unit": "cs",
+      "price": 56.12,
+      "extended_price": 44.9,
+      "category": "BAR STORAGE ROOM"
+    },
+    {
+      "name": "equal",
+      "quantity": 0.9,
+      "unit": "cs",
+      "price": 28.56,
+      "extended_price": 25.7,
+      "category": "BAR STORAGE ROOM"
+    },
+    {
+      "name": "sugar straws",
+      "quantity": 0.9,
+      "unit": "cs",
+      "price": 25.0,
+      "extended_price": 22.5,
+      "category": "BAR STORAGE ROOM"
+    },
+    {
+      "name": "splenda",
+      "quantity": 0.9,
+      "unit": "cs",
+      "price": 36.14,
+      "extended_price": 32.53,
+      "category": "BAR STORAGE ROOM"
+    },
+    {
+      "name": "sweet & low",
+      "quantity": 1.0,
+      "unit": "cs",
+      "price": 19.67,
+      "extended_price": 19.67,
+      "category": "BAR STORAGE ROOM"
+    },
+    {
+      "name": "sugar in the raw packets",
+      "quantity": 0.5,
+      "unit": "cs",
+      "price": 30.07,
+      "extended_price": 15.04,
+      "category": "BAR STORAGE ROOM"
+    },
+    {
+      "name": "tea",
+      "quantity": 4.0,
+      "unit": "cs",
+      "price": 36.0,
+      "extended_price": 144.0,
+      "category": "BAR STORAGE ROOM"
+    },
+    {
+      "name": "Asheville Tea big box",
+      "quantity": 4.0,
+      "unit": "box",
+      "price": 20.0,
+      "extended_price": 80.0,
+      "category": "BAR STORAGE ROOM"
+    },
+    {
+      "name": "Asheville Tea small box",
+      "quantity": 12.0,
+      "unit": "box",
+      "price": 7.0,
+      "extended_price": 84.0,
+      "category": "BAR STORAGE ROOM"
+    },
+    {
+      "name": "hot cocoa",
+      "quantity": 0.5,
+      "unit": "box",
+      "price": 6.51,
+      "extended_price": 3.25,
+      "category": "BAR STORAGE ROOM"
+    },
+    {
+      "name": "granola bars",
+      "quantity": 120.0,
+      "unit": "ea",
+      "price": 0.41,
+      "extended_price": 49.2,
+      "category": "BAR STORAGE ROOM"
+    },
+    {
+      "name": "decaf coffee",
+      "quantity": 1.25,
+      "unit": "cs",
+      "price": 68.0,
+      "extended_price": 85.0,
+      "category": "BAR STORAGE ROOM"
+    },
+    {
+      "name": "coffee",
+      "quantity": 1.4,
+      "unit": "cs",
+      "price": 130.87,
+      "extended_price": 183.22,
+      "category": "BAR STORAGE ROOM"
+    },
+    {
+      "name": "country time lemonade",
+      "quantity": 16.0,
+      "unit": "pack",
+      "price": 3.25,
+      "extended_price": 52.0,
+      "category": "BAR STORAGE ROOM"
+    },
+    {
+      "name": "pc- mayo",
+      "quantity": 4.0,
+      "unit": "cs",
+      "price": 19.39,
+      "extended_price": 77.56,
+      "category": "BAR STORAGE ROOM"
+    },
+    {
+      "name": "pc- guildens",
+      "quantity": 0.9,
+      "unit": "cs",
+      "price": 27.12,
+      "extended_price": 24.41,
+      "category": "BAR STORAGE ROOM"
+    },
+    {
+      "name": "pc- ketchup",
+      "quantity": 0.9,
+      "unit": "cs",
+      "price": 29.08,
+      "extended_price": 26.17,
+      "category": "BAR STORAGE ROOM"
+    },
+    {
+      "name": "bttl sm grey poupon",
+      "quantity": 2.0,
+      "unit": "ea",
+      "price": 3.35,
+      "extended_price": 6.7,
+      "category": "BAR STORAGE ROOM"
+    },
+    {
+      "name": "bttl sm mustard",
+      "quantity": 36.0,
+      "unit": "ea",
+      "price": 1.26,
+      "extended_price": 45.36,
+      "category": "BAR STORAGE ROOM"
+    },
+    {
+      "name": "bttl sm mayo",
+      "quantity": 21.0,
+      "unit": "ea",
+      "price": 4.57,
+      "extended_price": 95.97,
+      "category": "BAR STORAGE ROOM"
+    },
+    {
+      "name": "preserves (all)",
+      "quantity": 208.0,
+      "unit": "ea",
+      "price": 0.48,
+      "extended_price": 99.84,
+      "category": "DRY STORAGE"
+    },
+    {
+      "name": "bttl sm ketchup",
+      "quantity": 49.0,
+      "unit": "ea",
+      "price": 1.58,
+      "extended_price": 77.42,
+      "category": "BAR STORAGE ROOM"
+    },
+    {
+      "name": "Kind bar",
+      "quantity": 48.0,
+      "unit": "ea",
+      "price": 1.25,
+      "extended_price": 60.0,
+      "category": "DRY STORAGE"
+    },
+    {
+      "name": "water bottles",
+      "quantity": 10.0,
+      "unit": "cs",
+      "price": 8.0,
+      "extended_price": 80.0,
+      "category": "BAR STORAGE ROOM"
+    },
+    {
+      "name": "grits- blue",
+      "quantity": 20.0,
+      "unit": "lb",
+      "price": 5.1,
+      "extended_price": 102.0,
+      "category": "DRY STORAGE"
+    },
+    {
+      "name": "grits (stone ground)",
+      "quantity": 20.0,
+      "unit": "lb",
+      "price": 1.21,
+      "extended_price": 24.2,
+      "category": "prep room"
+    },
+    {
+      "name": "cornmeal",
+      "quantity": 20.0,
+      "unit": "lb",
+      "price": 0.7,
+      "extended_price": 14.0,
+      "category": "prep room"
+    },
+    {
+      "name": "jalapeno",
+      "quantity": 4.0,
+      "unit": "gallon",
+      "price": 10.32,
+      "extended_price": 41.28,
+      "category": "DRY STORAGE"
+    },
+    {
+      "name": "pepper-banana",
+      "quantity": 3.0,
+      "unit": "gallon",
+      "price": 7.25,
+      "extended_price": 21.75,
+      "category": "DRY STORAGE"
+    },
+    {
+      "name": "relish",
+      "quantity": 4.0,
+      "unit": "gal",
+      "price": 6.38,
+      "extended_price": 25.52,
+      "category": "Refridgerator"
+    },
+    {
+      "name": "peppers-sweety drop",
+      "quantity": 12.0,
+      "unit": "ea",
+      "price": 9.9,
+      "extended_price": 118.8,
+      "category": "DRY STORAGE"
+    },
+    {
+      "name": "tuna (canned)",
+      "quantity": 12.0,
+      "unit": "ea",
+      "price": 20.92,
+      "extended_price": 251.04,
+      "category": "DRY STORAGE"
+    },
+    {
+      "name": "baked beans",
+      "quantity": 3.0,
+      "unit": "#10",
+      "price": 8.82,
+      "extended_price": 26.46,
+      "category": "DRY STORAGE"
+    },
+    {
+      "name": "black beans",
+      "quantity": 8.0,
+      "unit": "#10",
+      "price": 4.51,
+      "extended_price": 36.08,
+      "category": "DRY STORAGE"
+    },
+    {
+      "name": "kidney beans(#10)",
+      "quantity": 6.0,
+      "unit": "can",
+      "price": 5.35,
+      "extended_price": 32.1,
+      "category": "DRY STORAGE"
+    },
+    {
+      "name": "Garbonzo bean",
+      "quantity": 2.0,
+      "unit": "#10",
+      "price": 5.81,
+      "extended_price": 11.62,
+      "category": "DRY STORAGE"
+    },
+    {
+      "name": "cream of chicken",
+      "quantity": 1.0,
+      "unit": "ea",
+      "price": 4.62,
+      "extended_price": 4.62,
+      "category": "DRY STORAGE"
+    },
+    {
+      "name": "water chestnut",
+      "quantity": 1.0,
+      "unit": "ea",
+      "price": 10.83,
+      "extended_price": 10.83,
+      "category": "DRY STORAGE"
+    },
+    {
+      "name": "artichoke heart",
+      "quantity": 1.0,
+      "unit": "can",
+      "price": 14.2,
+      "extended_price": 14.2,
+      "category": "DRY STORAGE"
+    },
+    {
+      "name": "pineapple juice",
+      "quantity": 13.0,
+      "unit": "ea",
+      "price": 4.75,
+      "extended_price": 61.75,
+      "category": "DRY STORAGE"
+    },
+    {
+      "name": "peppers-roasted red",
+      "quantity": 14.0,
+      "unit": "ea",
+      "price": 4.25,
+      "extended_price": 59.5,
+      "category": "DRY STORAGE"
+    },
+    {
+      "name": "V8- large",
+      "quantity": 9.0,
+      "unit": "ea",
+      "price": 5.75,
+      "extended_price": 51.75,
+      "category": "DRY STORAGE"
+    },
+    {
+      "name": "Tomato (Diced)",
+      "quantity": 7.0,
+      "unit": "#10",
+      "price": 4.72,
+      "extended_price": 33.04,
+      "category": "DRY STORAGE"
+    },
+    {
+      "name": "tomato (san marzanos)",
+      "quantity": 8.0,
+      "unit": "#10",
+      "price": 8.5,
+      "extended_price": 68.0,
+      "category": "DRY STORAGE"
+    },
+    {
+      "name": "Tomato (pasta sauce)",
+      "quantity": 5.0,
+      "unit": "#10",
+      "price": 7.95,
+      "extended_price": 39.75,
+      "category": "DRY STORAGE"
+    },
+    {
+      "name": "tomato (oven roast)",
+      "quantity": 5.0,
+      "unit": "can",
+      "price": 30.73,
+      "extended_price": 153.65,
+      "category": "DRY STORAGE"
+    },
+    {
+      "name": "mustard yellow",
+      "quantity": 2.0,
+      "unit": "gal",
+      "price": 5.96,
+      "extended_price": 11.92,
+      "category": "DRY STORAGE"
+    },
+    {
+      "name": "ketchup",
+      "quantity": 5.0,
+      "unit": "#10",
+      "price": 7.74,
+      "extended_price": 38.7,
+      "category": "DRY STORAGE"
+    },
+    {
+      "name": "rice-forbidden",
+      "quantity": 8.0,
+      "unit": "lb",
+      "price": 6.48,
+      "extended_price": 51.84,
+      "category": "DRY STORAGE"
+    },
+    {
+      "name": "rice-arborio (risotto)",
+      "quantity": 12.9,
+      "unit": "lb",
+      "price": 3.75,
+      "extended_price": 48.38,
+      "category": "DRY STORAGE"
+    },
+    {
+      "name": "dressing (italian)",
+      "quantity": 1.0,
+      "unit": "gal",
+      "price": 8.57,
+      "extended_price": 8.57,
+      "category": "Refridgerator"
+    },
+    {
+      "name": "mustard dijon",
+      "quantity": 1.0,
+      "unit": "gal",
+      "price": 20.3,
+      "extended_price": 20.3,
+      "category": "DRY STORAGE"
+    },
+    {
+      "name": "grain mustard",
+      "quantity": 8.0,
+      "unit": "qt",
+      "price": 8.25,
+      "extended_price": 66.0,
+      "category": "Refridgerator"
+    },
+    {
+      "name": "Duke's",
+      "quantity": 9.0,
+      "unit": "gal",
+      "price": 20.38,
+      "extended_price": 183.42,
+      "category": "DRY STORAGE"
+    },
+    {
+      "name": "clams",
+      "quantity": 16.0,
+      "unit": "#5",
+      "price": 12.96,
+      "extended_price": 207.36,
+      "category": "DRY STORAGE"
+    },
+    {
+      "name": "clams (baby)",
+      "quantity": 7.0,
+      "unit": "ea",
+      "price": 2.37,
+      "extended_price": 16.59,
+      "category": "DRY STORAGE"
+    },
+    {
+      "name": "mandarin oranges",
+      "quantity": 5.0,
+      "unit": "ea",
+      "price": 3.73,
+      "extended_price": 18.65,
+      "category": "DRY STORAGE"
+    },
+    {
+      "name": "escargot",
+      "quantity": 0.25,
+      "unit": "ea",
+      "price": 64.98,
+      "extended_price": 16.25,
+      "category": "DRY STORAGE"
+    },
+    {
+      "name": "olives- assorted",
+      "quantity": 5.0,
+      "unit": "lb",
+      "price": 6.11,
+      "extended_price": 30.55,
+      "category": "Refridgerator"
+    },
+    {
+      "name": "Dates",
+      "quantity": 6.0,
+      "unit": "pounds",
+      "price": 0.0,
+      "extended_price": 0.0,
+      "category": "DRY STORAGE"
+    },
+    {
+      "name": "Sorgum",
+      "quantity": 1.0,
+      "unit": "ea",
+      "price": 45.0,
+      "extended_price": 45.0,
+      "category": "DRY STORAGE"
+    },
+    {
+      "name": "maple syrup",
+      "quantity": 2.75,
+      "unit": "1/2 gal",
+      "price": 41.01,
+      "extended_price": 112.78,
+      "category": "DRY STORAGE"
+    },
+    {
+      "name": "Oreo cookies",
+      "quantity": 1.25,
+      "unit": "boxes",
+      "price": 0.0,
+      "extended_price": 0.0,
+      "category": "DRY STORAGE"
+    },
+    {
+      "name": "almond flour",
+      "quantity": 1.5,
+      "unit": "lb",
+      "price": 9.25,
+      "extended_price": 13.88,
+      "category": "DRY STORAGE"
+    },
+    {
+      "name": "food color",
+      "quantity": 6.0,
+      "unit": "ea",
+      "price": 8.02,
+      "extended_price": 48.12,
+      "category": "prep room"
+    },
+    {
+      "name": "Yeast",
+      "quantity": 1.0,
+      "unit": "bag",
+      "price": 12.5,
+      "extended_price": 12.5,
+      "category": "DRY STORAGE"
+    },
+    {
+      "name": "condensed milk",
+      "quantity": 9.0,
+      "unit": "ea",
+      "price": 3.4,
+      "extended_price": 30.6,
+      "category": "DRY STORAGE"
+    },
+    {
+      "name": "corn syrup-dark",
+      "quantity": 0.1,
+      "unit": "gal",
+      "price": 10.94,
+      "extended_price": 1.09,
+      "category": "DRY STORAGE"
+    },
+    {
+      "name": "molasses",
+      "quantity": 0.2,
+      "unit": "gal",
+      "price": 18.54,
+      "extended_price": 3.71,
+      "category": "DRY STORAGE"
+    },
+    {
+      "name": "corn syrup light",
+      "quantity": 0.6,
+      "unit": "gal",
+      "price": 12.36,
+      "extended_price": 7.42,
+      "category": "DRY STORAGE"
+    },
+    {
+      "name": "tomato (Sundried)",
+      "quantity": 9.5,
+      "unit": "lb",
+      "price": 8.95,
+      "extended_price": 85.02,
+      "category": "DRY STORAGE"
+    },
+    {
+      "name": "chipotle peppers",
+      "quantity": 8.0,
+      "unit": "ea",
+      "price": 5.25,
+      "extended_price": 42.0,
+      "category": "DRY STORAGE"
+    },
+    {
+      "name": "Blackening seasoning (fat man)",
+      "quantity": 4.0,
+      "unit": "ea",
+      "price": 8.86,
+      "extended_price": 35.44,
+      "category": "SPICES / DRY HERBS"
+    },
+    {
+      "name": "pasta (rigatoni)",
+      "quantity": 20.0,
+      "unit": "lb",
+      "price": 1.5,
+      "extended_price": 30.0,
+      "category": "DRY STORAGE"
+    },
+    {
+      "name": "Pasta (gluten free)",
+      "quantity": 16.0,
+      "unit": "lb",
+      "price": 4.25,
+      "extended_price": 68.0,
+      "category": "DRY STORAGE"
+    },
+    {
+      "name": "Pasta (egg noodle)",
+      "quantity": 8.9,
+      "unit": "lb",
+      "price": 0.9,
+      "extended_price": 8.01,
+      "category": "DRY STORAGE"
+    },
+    {
+      "name": "Pasta (cavatoppi)",
+      "quantity": 10.0,
+      "unit": "lb",
+      "price": 2.5,
+      "extended_price": 25.0,
+      "category": "DRY STORAGE"
+    },
+    {
+      "name": "pasta (linguine)",
+      "quantity": 7.75,
+      "unit": "lb",
+      "price": 2.03,
+      "extended_price": 15.73,
+      "category": "DRY STORAGE"
+    },
+    {
+      "name": "pasta (penne)",
+      "quantity": 11.9,
+      "unit": "lb",
+      "price": 3.99,
+      "extended_price": 47.48,
+      "category": "DRY STORAGE"
+    },
+    {
+      "name": "pasta (udon)",
+      "quantity": 2.5,
+      "unit": "ea",
+      "price": 2.71,
+      "extended_price": 6.78,
+      "category": "DRY STORAGE"
+    },
+    {
+      "name": "pasta (lasagna)",
+      "quantity": 4.0,
+      "unit": "lb",
+      "price": 1.25,
+      "extended_price": 5.0,
+      "category": "DRY STORAGE"
+    },
+    {
+      "name": "pasta (fettucine)",
+      "quantity": 2.0,
+      "unit": "lb",
+      "price": 2.81,
+      "extended_price": 5.62,
+      "category": "DRY STORAGE"
+    },
+    {
+      "name": "pc- horsey",
+      "quantity": 0.5,
+      "unit": "cs",
+      "price": 24.0,
+      "extended_price": 12.0,
+      "category": "BAR STORAGE ROOM"
+    },
+    {
+      "name": "pc- malt vinegar",
+      "quantity": 0.5,
+      "unit": "cs",
+      "price": 18.91,
+      "extended_price": 9.46,
+      "category": "BAR STORAGE ROOM"
+    },
+    {
+      "name": "bittersweet block",
+      "quantity": 0.45,
+      "unit": "lb",
+      "price": 5.88,
+      "extended_price": 2.65,
+      "category": "DRY STORAGE"
+    },
+    {
+      "name": "Erythritol",
+      "quantity": 2.0,
+      "unit": "pounds",
+      "price": 0.0,
+      "extended_price": 0.0,
+      "category": "CHEF'S OFFICE"
+    },
+    {
+      "name": "Tapioca maltodextrin",
+      "quantity": 1.5,
+      "unit": "pounds",
+      "price": 0.0,
+      "extended_price": 0.0,
+      "category": "DRY STORAGE"
+    },
+    {
+      "name": "au jus",
+      "quantity": 9.0,
+      "unit": "ea",
+      "price": 2.83,
+      "extended_price": 25.47,
+      "category": "DRY STORAGE"
+    },
+    {
+      "name": "onion soup mix",
+      "quantity": 8.0,
+      "unit": "ea",
+      "price": 3.75,
+      "extended_price": 30.0,
+      "category": "DRY STORAGE"
+    },
+    {
+      "name": "ranch packets",
+      "quantity": 3.0,
+      "unit": "ea",
+      "price": 2.75,
+      "extended_price": 8.25,
+      "category": "DRY STORAGE"
+    },
+    {
+      "name": "biscuit mix",
+      "quantity": 6.0,
+      "unit": "bag",
+      "price": 12.5,
+      "extended_price": 75.0,
+      "category": "DRY STORAGE"
+    },
+    {
+      "name": "polenta",
+      "quantity": 11.0,
+      "unit": "ea",
+      "price": 2.4,
+      "extended_price": 26.4,
+      "category": "DRY STORAGE"
+    },
+    {
+      "name": "apricot preserve",
+      "quantity": 1.0,
+      "unit": "ea",
+      "price": 6.06,
+      "extended_price": 6.06,
+      "category": "DRY STORAGE"
+    },
+    {
+      "name": "Agave",
+      "quantity": 8.0,
+      "unit": "ea",
+      "price": 5.17,
+      "extended_price": 41.36,
+      "category": "DRY STORAGE"
+    },
+    {
+      "name": "corn starch",
+      "quantity": 18.0,
+      "unit": "16",
+      "price": 0.76,
+      "extended_price": 13.68,
+      "category": "DRY STORAGE"
+    },
+    {
+      "name": "salt(kosher)",
+      "quantity": 19.0,
+      "unit": "ea",
+      "price": 1.73,
+      "extended_price": 32.87,
+      "category": "DRY STORAGE"
+    },
+    {
+      "name": "salt(iodized)",
+      "quantity": 14.0,
+      "unit": "ea",
+      "price": 0.86,
+      "extended_price": 12.04,
+      "category": "DRY STORAGE"
+    },
+    {
+      "name": "fudge",
+      "quantity": 7.0,
+      "unit": "#10",
+      "price": 15.24,
+      "extended_price": 106.68,
+      "category": "DRY STORAGE"
+    },
+    {
+      "name": "platescaper",
+      "quantity": 7.0,
+      "unit": "ea",
+      "price": 3.1,
+      "extended_price": 21.7,
+      "category": "BAR STORAGE ROOM"
+    },
+    {
+      "name": "dessert sauce",
+      "quantity": 7.0,
+      "unit": "ea",
+      "price": 3.91,
+      "extended_price": 27.37,
+      "category": "BAR STORAGE ROOM"
+    },
+    {
+      "name": "sugar light brown",
+      "quantity": 12.0,
+      "unit": "lb",
+      "price": 1.18,
+      "extended_price": 14.16,
+      "category": "DRY STORAGE"
+    },
+    {
+      "name": "sugar- powdered",
+      "quantity": 18.0,
+      "unit": "lb",
+      "price": 1.27,
+      "extended_price": 22.86,
+      "category": "DRY STORAGE"
+    },
+    {
+      "name": "graham crumbs",
+      "quantity": 22.3,
+      "unit": "lb",
+      "price": 2.5,
+      "extended_price": 55.75,
+      "category": "DRY STORAGE"
+    },
+    {
+      "name": "meringue powder",
+      "quantity": 24.0,
+      "unit": "lb",
+      "price": 7.5,
+      "extended_price": 180.0,
+      "category": "DRY STORAGE"
+    },
+    {
+      "name": "Cake mix",
+      "quantity": 6.0,
+      "unit": "box",
+      "price": 12.0,
+      "extended_price": 72.0,
+      "category": "DRY STORAGE"
+    },
+    {
+      "name": "pudding mix",
+      "quantity": 1.0,
+      "unit": "pack",
+      "price": 2.27,
+      "extended_price": 2.27,
+      "category": "DRY STORAGE"
+    },
+    {
+      "name": "sugar okinawa black",
+      "quantity": 5.2,
+      "unit": "ea",
+      "price": 6.67,
+      "extended_price": 34.68,
+      "category": "prep room"
+    },
+    {
+      "name": "Brownie mix",
+      "quantity": 2.0,
+      "unit": "ea",
+      "price": 25.14,
+      "extended_price": 50.28,
+      "category": "DRY STORAGE"
+    },
+    {
+      "name": "chocolate chips",
+      "quantity": 16.5,
+      "unit": "lb",
+      "price": 5.25,
+      "extended_price": 86.62,
+      "category": "DRY STORAGE"
+    },
+    {
+      "name": "marshmallow",
+      "quantity": 1.0,
+      "unit": "bag",
+      "price": 1.7,
+      "extended_price": 1.7,
+      "category": "DRY STORAGE"
+    },
+    {
+      "name": "German chocolate",
+      "quantity": 9.0,
+      "unit": "each",
+      "price": 0.0,
+      "extended_price": 0.0,
+      "category": "DRY STORAGE"
+    },
+    {
+      "name": "hersheys syrup",
+      "quantity": 13.0,
+      "unit": "ea",
+      "price": 3.34,
+      "extended_price": 43.42,
+      "category": "DRY STORAGE"
+    },
+    {
+      "name": "sugar",
+      "quantity": 40.0,
+      "unit": "lb",
+      "price": 0.61,
+      "extended_price": 24.4,
+      "category": "prep room"
+    },
+    {
+      "name": "enchilada sauce",
+      "quantity": 2.0,
+      "unit": "gal",
+      "price": 12.58,
+      "extended_price": 25.16,
+      "category": "DRY STORAGE"
+    },
+    {
+      "name": "liquid smoke",
+      "quantity": 1.0,
+      "unit": "ea",
+      "price": 16.75,
+      "extended_price": 16.75,
+      "category": "DRY STORAGE"
+    },
+    {
+      "name": "A1 sauce",
+      "quantity": 6.0,
+      "unit": "ea",
+      "price": 3.25,
+      "extended_price": 19.5,
+      "category": "DRY STORAGE"
+    },
+    {
+      "name": "worcestershire (gallon)",
+      "quantity": 0.5,
+      "unit": "gal",
+      "price": 16.25,
+      "extended_price": 8.12,
+      "category": "DRY STORAGE"
+    },
+    {
+      "name": "fish sauce",
+      "quantity": 1.33,
+      "unit": "ea",
+      "price": 21.0,
+      "extended_price": 27.93,
+      "category": "DRY STORAGE"
+    },
+    {
+      "name": "heinz 57",
+      "quantity": 3.0,
+      "unit": "ea",
+      "price": 5.01,
+      "extended_price": 15.03,
+      "category": "DRY STORAGE"
+    },
+    {
+      "name": "dried cranberries",
+      "quantity": 9.0,
+      "unit": "lb",
+      "price": 2.22,
+      "extended_price": 19.98,
+      "category": "DRY STORAGE"
+    },
+    {
+      "name": "nori",
+      "quantity": 2.0,
+      "unit": "pack",
+      "price": 24.11,
+      "extended_price": 48.22,
+      "category": "DRY STORAGE"
+    },
+    {
+      "name": "mustard (ground)",
+      "quantity": 5.0,
+      "unit": "ea",
+      "price": 11.23,
+      "extended_price": 56.15,
+      "category": "SPICES / DRY HERBS"
+    },
+    {
+      "name": "almond, marcona",
+      "quantity": 7.4,
+      "unit": "lb",
+      "price": 11.17,
+      "extended_price": 82.66,
+      "category": "DRY STORAGE"
+    },
+    {
+      "name": "raisins",
+      "quantity": 27.0,
+      "unit": "lb",
+      "price": 2.43,
+      "extended_price": 65.61,
+      "category": "DRY STORAGE"
+    },
+    {
+      "name": "pecans",
+      "quantity": 3.0,
+      "unit": "lb",
+      "price": 8.75,
+      "extended_price": 26.25,
+      "category": "DRY STORAGE"
+    },
+    {
+      "name": "walnuts",
+      "quantity": 5.0,
+      "unit": "lb",
+      "price": 7.25,
+      "extended_price": 36.25,
+      "category": "DRY STORAGE"
+    },
+    {
+      "name": "sunflower seeds",
+      "quantity": 6.0,
+      "unit": "lb",
+      "price": 3.28,
+      "extended_price": 19.68,
+      "category": "DRY STORAGE"
+    },
+    {
+      "name": "hazelnuts",
+      "quantity": 3.8,
+      "unit": "lb",
+      "price": 20.51,
+      "extended_price": 77.94,
+      "category": "DRY STORAGE"
+    },
+    {
+      "name": "Black garlic puree",
+      "quantity": 4.0,
+      "unit": "each",
+      "price": 0.0,
+      "extended_price": 0.0,
+      "category": "DRY STORAGE"
+    },
+    {
+      "name": "gleezy sauce",
+      "quantity": 5.0,
+      "unit": "ea",
+      "price": 5.17,
+      "extended_price": 25.85,
+      "category": "DRY STORAGE"
+    },
+    {
+      "name": "oreo bits",
+      "quantity": 4.0,
+      "unit": "bg",
+      "price": 9.58,
+      "extended_price": 38.32,
+      "category": "DRY STORAGE"
+    },
+    {
+      "name": "crouton",
+      "quantity": 4.25,
+      "unit": "bag",
+      "price": 6.58,
+      "extended_price": 27.96,
+      "category": "DRY STORAGE"
+    },
+    {
+      "name": "wraps (flour)",
+      "quantity": 4.0,
+      "unit": "pack",
+      "price": 3.75,
+      "extended_price": 15.0,
+      "category": "DRY STORAGE"
+    },
+    {
+      "name": "tortilla - flour",
+      "quantity": 8.0,
+      "unit": "bag",
+      "price": 2.75,
+      "extended_price": 22.0,
+      "category": "DRY STORAGE"
+    },
+    {
+      "name": "tortilla - corn",
+      "quantity": 4.75,
+      "unit": "bag",
+      "price": 2.75,
+      "extended_price": 13.06,
+      "category": "DRY STORAGE"
+    },
+    {
+      "name": "chablis",
+      "quantity": 1.0,
+      "unit": "box",
+      "price": 85.0,
+      "extended_price": 85.0,
+      "category": "CHEF'S OFFICE"
+    },
+    {
+      "name": "sherry",
+      "quantity": 4.5,
+      "unit": "ea",
+      "price": 14.0,
+      "extended_price": 63.0,
+      "category": "CHEF'S OFFICE"
+    },
+    {
+      "name": "madeira",
+      "quantity": 13.0,
+      "unit": "ea",
+      "price": 4.25,
+      "extended_price": 55.25,
+      "category": "CHEF'S OFFICE"
+    },
+    {
+      "name": "texas pete small",
+      "quantity": 19.0,
+      "unit": "ea",
+      "price": 1.06,
+      "extended_price": 20.14,
+      "category": "DRY STORAGE"
+    },
+    {
+      "name": "tabasco",
+      "quantity": 2.0,
+      "unit": "ea",
+      "price": 5.91,
+      "extended_price": 11.82,
+      "category": "DRY STORAGE"
+    },
+    {
+      "name": "cholula",
+      "quantity": 12.0,
+      "unit": "ea",
+      "price": 2.62,
+      "extended_price": 31.44,
+      "category": "DRY STORAGE"
+    },
+    {
+      "name": "Franks-small",
+      "quantity": 3.0,
+      "unit": "ea",
+      "price": 0.79,
+      "extended_price": 2.37,
+      "category": "DRY STORAGE"
+    },
+    {
+      "name": "texas pete pepper",
+      "quantity": 7.0,
+      "unit": "ea",
+      "price": 2.41,
+      "extended_price": 16.87,
+      "category": "DRY STORAGE"
+    },
+    {
+      "name": "Tabasco small",
+      "quantity": 15.0,
+      "unit": "ea",
+      "price": 2.25,
+      "extended_price": 33.75,
+      "category": "DRY STORAGE"
+    },
+    {
+      "name": "vinegar (raspberry)",
+      "quantity": 1.25,
+      "unit": "ea",
+      "price": 44.99,
+      "extended_price": 56.24,
+      "category": "DRY STORAGE"
+    },
+    {
+      "name": "vinegar (white balsamic",
+      "quantity": 1.25,
+      "unit": "ea",
+      "price": 16.3,
+      "extended_price": 20.38,
+      "category": "DRY STORAGE"
+    },
+    {
+      "name": "vinegar (sherry)",
+      "quantity": 0.9,
+      "unit": "ea",
+      "price": 26.32,
+      "extended_price": 23.69,
+      "category": "DRY STORAGE"
+    },
+    {
+      "name": "vinegar (champagne)",
+      "quantity": 1.75,
+      "unit": "ea",
+      "price": 24.75,
+      "extended_price": 43.31,
+      "category": "DRY STORAGE"
+    },
+    {
+      "name": "vinegar (balsamic)",
+      "quantity": 0.6,
+      "unit": "ea",
+      "price": 20.59,
+      "extended_price": 12.35,
+      "category": "DRY STORAGE"
+    },
+    {
+      "name": "vinegar (malt)",
+      "quantity": 1.0,
+      "unit": "ea",
+      "price": 4.25,
+      "extended_price": 4.25,
+      "category": "DRY STORAGE"
+    },
+    {
+      "name": "vinegar (white)",
+      "quantity": 6.25,
+      "unit": "ea",
+      "price": 3.08,
+      "extended_price": 19.25,
+      "category": "DRY STORAGE"
+    },
+    {
+      "name": "vinegar (rice wine)",
+      "quantity": 1.25,
+      "unit": "ea",
+      "price": 12.75,
+      "extended_price": 15.94,
+      "category": "DRY STORAGE"
+    },
+    {
+      "name": "vinegar (red wine)",
+      "quantity": 2.25,
+      "unit": "ea",
+      "price": 24.75,
+      "extended_price": 55.69,
+      "category": "DRY STORAGE"
+    },
+    {
+      "name": "vinegar (cider)",
+      "quantity": 3.2,
+      "unit": "ea",
+      "price": 8.95,
+      "extended_price": 28.64,
+      "category": "DRY STORAGE"
+    },
+    {
+      "name": "truffle oil",
+      "quantity": 3.0,
+      "unit": "ea",
+      "price": 22.0,
+      "extended_price": 66.0,
+      "category": "CHEF'S OFFICE"
+    },
+    {
+      "name": "balsamic 12 year",
+      "quantity": 6.0,
+      "unit": "ea",
+      "price": 44.99,
+      "extended_price": 269.94,
+      "category": "CHEF'S OFFICE"
+    },
+    {
+      "name": "Jaimaican jerk sauce",
+      "quantity": 2.0,
+      "unit": "ea",
+      "price": 14.0,
+      "extended_price": 28.0,
+      "category": "DRY STORAGE"
+    },
+    {
+      "name": "BBQ sauce",
+      "quantity": 2.0,
+      "unit": "gallon",
+      "price": 16.75,
+      "extended_price": 33.5,
+      "category": "DRY STORAGE"
+    },
+    {
+      "name": "cheerwine bottle",
+      "quantity": 13.0,
+      "unit": "ea",
+      "price": 1.13,
+      "extended_price": 14.69,
+      "category": "BAR STORAGE ROOM"
+    },
+    {
+      "name": "panko bread crumbs",
+      "quantity": 11.9,
+      "unit": "lb",
+      "price": 2.0,
+      "extended_price": 23.8,
+      "category": "prep room"
+    },
+    {
+      "name": "rice-sushi",
+      "quantity": 16.2,
+      "unit": "lb",
+      "price": 0.97,
+      "extended_price": 15.71,
+      "category": "DRY STORAGE"
+    },
+    {
+      "name": "rice-brown",
+      "quantity": 7.7,
+      "unit": "lb",
+      "price": 0.97,
+      "extended_price": 7.47,
+      "category": "DRY STORAGE"
+    },
+    {
+      "name": "Currant",
+      "quantity": 3.8,
+      "unit": "pounds",
+      "price": 0.0,
+      "extended_price": 0.0,
+      "category": "DRY STORAGE"
+    },
+    {
+      "name": "Tahini",
+      "quantity": 0.5,
+      "unit": "ea",
+      "price": 6.45,
+      "extended_price": 3.23,
+      "category": "DRY STORAGE"
+    },
+    {
+      "name": "harissa",
+      "quantity": 1.0,
+      "unit": "ea",
+      "price": 15.16,
+      "extended_price": 15.16,
+      "category": "DRY STORAGE"
+    },
+    {
+      "name": "anchovy 13 oz",
+      "quantity": 4.0,
+      "unit": "can",
+      "price": 13.78,
+      "extended_price": 55.12,
+      "category": "DRY STORAGE"
+    },
+    {
+      "name": "truffle puree",
+      "quantity": 1.0,
+      "unit": "ea",
+      "price": 12.26,
+      "extended_price": 12.26,
+      "category": "DRY STORAGE"
+    },
+    {
+      "name": "balsamic glaze",
+      "quantity": 7.0,
+      "unit": "ea",
+      "price": 6.98,
+      "extended_price": 48.86,
+      "category": "DRY STORAGE"
+    },
+    {
+      "name": "srichara",
+      "quantity": 2.0,
+      "unit": "ea",
+      "price": 4.75,
+      "extended_price": 9.5,
+      "category": "DRY STORAGE"
+    },
+    {
+      "name": "capers",
+      "quantity": 6.0,
+      "unit": "ea",
+      "price": 14.75,
+      "extended_price": 88.5,
+      "category": "DRY STORAGE"
+    },
+    {
+      "name": "oil, sesame",
+      "quantity": 3.0,
+      "unit": "ea",
+      "price": 28.07,
+      "extended_price": 84.21,
+      "category": "DRY STORAGE"
+    },
+    {
+      "name": "tamari",
+      "quantity": 2.4,
+      "unit": "ea",
+      "price": 12.33,
+      "extended_price": 29.59,
+      "category": "DRY STORAGE"
+    },
+    {
+      "name": "Shio koji",
+      "quantity": 1.0,
+      "unit": "each",
+      "price": 0.0,
+      "extended_price": 0.0,
+      "category": "DRY STORAGE"
+    },
+    {
+      "name": "Oyster sauce",
+      "quantity": 5.5,
+      "unit": "each",
+      "price": 0.0,
+      "extended_price": 0.0,
+      "category": "DRY STORAGE"
+    },
+    {
+      "name": "Yuzu syrup",
+      "quantity": 1.0,
+      "unit": "each",
+      "price": 0.0,
+      "extended_price": 0.0,
+      "category": "DRY STORAGE"
+    },
+    {
+      "name": "Yuzu kosho",
+      "quantity": 2.25,
+      "unit": "each",
+      "price": 0.0,
+      "extended_price": 0.0,
+      "category": "DRY STORAGE"
+    },
+    {
+      "name": "crackers (assorted)",
+      "quantity": 9.75,
+      "unit": "box",
+      "price": 8.78,
+      "extended_price": 85.6,
+      "category": "DRY STORAGE"
+    },
+    {
+      "name": "oil -EVOO",
+      "quantity": 1.75,
+      "unit": "10L",
+      "price": 128.43,
+      "extended_price": 224.75,
+      "category": "DRY STORAGE"
+    },
+    {
+      "name": "oil -spray",
+      "quantity": 18.0,
+      "unit": "ea",
+      "price": 3.53,
+      "extended_price": 63.54,
+      "category": "DRY STORAGE"
+    },
+    {
+      "name": "sprinkles",
+      "quantity": 0.6,
+      "unit": "tub",
+      "price": 23.44,
+      "extended_price": 14.06,
+      "category": "DRY STORAGE"
+    },
+    {
+      "name": "lavender flowers",
+      "quantity": 5.5,
+      "unit": "ea",
+      "price": 16.18,
+      "extended_price": 88.99,
+      "category": "SPICES / DRY HERBS"
+    },
+    {
+      "name": "oil -fry",
+      "quantity": 2.5,
+      "unit": "ea",
+      "price": 39.05,
+      "extended_price": 97.62,
+      "category": "DRY STORAGE"
+    },
+    {
+      "name": "bbq sauce",
+      "quantity": 4.0,
+      "unit": "qt",
+      "price": 4.0,
+      "extended_price": 16.0,
+      "category": "Refridgerator"
+    },
+    {
+      "name": "dressing (1000)",
+      "quantity": 1.0,
+      "unit": "gal",
+      "price": 13.37,
+      "extended_price": 13.37,
+      "category": "Refridgerator"
+    },
+    {
+      "name": "horseradish",
+      "quantity": 1.1,
+      "unit": "gal",
+      "price": 17.81,
+      "extended_price": 19.59,
+      "category": "Refridgerator"
+    },
+    {
+      "name": "salsa",
+      "quantity": 3.0,
+      "unit": "ea",
+      "price": 6.6,
+      "extended_price": 19.8,
+      "category": "Refridgerator"
+    },
+    {
+      "name": "mustard- lusty  monk",
+      "quantity": 1.3,
+      "unit": "large tub",
+      "price": 53.09,
+      "extended_price": 69.02,
+      "category": "Refridgerator"
+    },
+    {
+      "name": "juice, lemon",
+      "quantity": 5.0,
+      "unit": "ea",
+      "price": 3.94,
+      "extended_price": 19.7,
+      "category": "Refridgerator"
+    },
+    {
+      "name": "juice, lime",
+      "quantity": 9.0,
+      "unit": "ea",
+      "price": 4.06,
+      "extended_price": 36.54,
+      "category": "Refridgerator"
+    },
+    {
+      "name": "curry paste",
+      "quantity": 0.9,
+      "unit": "tub",
+      "price": 8.68,
+      "extended_price": 7.81,
+      "category": "DRY STORAGE"
+    },
+    {
+      "name": "melon-honeydew",
+      "quantity": 1.0,
+      "unit": "ea",
+      "price": 3.5,
+      "extended_price": 3.5,
+      "category": "Refridgerator"
+    },
+    {
+      "name": "melon-cantalope",
+      "quantity": 1.0,
+      "unit": "ea",
+      "price": 3.5,
+      "extended_price": 3.5,
+      "category": "Refridgerator"
+    },
+    {
+      "name": "melon-water",
+      "quantity": 0.75,
+      "unit": "ea",
+      "price": 6.0,
+      "extended_price": 4.5,
+      "category": "Refridgerator"
+    },
+    {
+      "name": "grapes",
+      "quantity": 1.0,
+      "unit": "lb",
+      "price": 1.89,
+      "extended_price": 1.89,
+      "category": "Refridgerator"
+    },
+    {
+      "name": "berry-rasp",
+      "quantity": 3.0,
+      "unit": "pint",
+      "price": 3.0,
+      "extended_price": 9.0,
+      "category": "Refridgerator"
+    },
+    {
+      "name": "berry-blue",
+      "quantity": 3.0,
+      "unit": "pint",
+      "price": 3.0,
+      "extended_price": 9.0,
+      "category": "Refridgerator"
+    },
+    {
+      "name": "Cashews",
+      "quantity": 4.0,
+      "unit": "lb",
+      "price": 8.75,
+      "extended_price": 35.0,
+      "category": "DRY STORAGE"
+    },
+    {
+      "name": "pinenuts",
+      "quantity": 3.0,
+      "unit": "lb",
+      "price": 28.75,
+      "extended_price": 86.25,
+      "category": "DRY STORAGE"
+    },
+    {
+      "name": "almonds",
+      "quantity": 1.85,
+      "unit": "lb",
+      "price": 9.89,
+      "extended_price": 18.3,
+      "category": "DRY STORAGE"
+    },
+    {
+      "name": "pistachio",
+      "quantity": 2.2,
+      "unit": "lb",
+      "price": 12.6,
+      "extended_price": 27.72,
+      "category": "DRY STORAGE"
+    },
+    {
+      "name": "celery",
+      "quantity": 6.0,
+      "unit": "bunch",
+      "price": 1.25,
+      "extended_price": 7.5,
+      "category": "Refridgerator"
+    },
+    {
+      "name": "Asparagus",
+      "quantity": 4.0,
+      "unit": "bunch",
+      "price": 5.0,
+      "extended_price": 20.0,
+      "category": "Refridgerator"
+    },
+    {
+      "name": "Carrots",
+      "quantity": 17.3,
+      "unit": "lb",
+      "price": 0.81,
+      "extended_price": 14.01,
+      "category": "Refridgerator"
+    },
+    {
+      "name": "parsnips",
+      "quantity": 2.0,
+      "unit": "lb",
+      "price": 4.0,
+      "extended_price": 8.0,
+      "category": "Refridgerator"
+    },
+    {
+      "name": "lettuce (romaine)",
+      "quantity": 11.0,
+      "unit": "bag",
+      "price": 2.33,
+      "extended_price": 25.63,
+      "category": "Refridgerator"
+    },
+    {
+      "name": "lettuce (baby iceberg)",
+      "quantity": 54.0,
+      "unit": "ea",
+      "price": 0.92,
+      "extended_price": 49.68,
+      "category": "Refridgerator"
+    },
+    {
+      "name": "brussel sprout",
+      "quantity": 15.0,
+      "unit": "lb",
+      "price": 3.75,
+      "extended_price": 56.25,
+      "category": "Refridgerator"
+    },
+    {
+      "name": "Cauliflower- baby",
+      "quantity": 18.0,
+      "unit": "bunch",
+      "price": 2.43,
+      "extended_price": 43.74,
+      "category": "Refridgerator"
+    },
+    {
+      "name": "Kale, baby",
+      "quantity": 4.0,
+      "unit": "pack",
+      "price": 4.0,
+      "extended_price": 16.0,
+      "category": "Refridgerator"
+    },
+    {
+      "name": "arugula",
+      "quantity": 2.0,
+      "unit": "bag",
+      "price": 9.19,
+      "extended_price": 18.38,
+      "category": "Refridgerator"
+    },
+    {
+      "name": "spinach-baby",
+      "quantity": 3.25,
+      "unit": "bag",
+      "price": 16.21,
+      "extended_price": 52.68,
+      "category": "Refridgerator"
+    },
+    {
+      "name": "Turnip",
+      "quantity": 7.25,
+      "unit": "pounds",
+      "price": 0.0,
+      "extended_price": 0.0,
+      "category": "Refridgerator"
+    },
+    {
+      "name": "carrots heirloom",
+      "quantity": 5.8,
+      "unit": "lb",
+      "price": 4.56,
+      "extended_price": 26.45,
+      "category": "Refridgerator"
+    },
+    {
+      "name": "cucumber-english",
+      "quantity": 11.0,
+      "unit": "ea",
+      "price": 1.3,
+      "extended_price": 14.3,
+      "category": "Refridgerator"
+    },
+    {
+      "name": "herbs-cilantro",
+      "quantity": 8.0,
+      "unit": "bunch",
+      "price": 1.5,
+      "extended_price": 12.0,
+      "category": "Refridgerator"
+    },
+    {
+      "name": "fennel",
+      "quantity": 4.0,
+      "unit": "ea",
+      "price": 4.0,
+      "extended_price": 16.0,
+      "category": "Refridgerator"
+    },
+    {
+      "name": "herbs-bay leaf",
+      "quantity": 0.3,
+      "unit": "lb",
+      "price": 24.82,
+      "extended_price": 7.45,
+      "category": "Refridgerator"
+    },
+    {
+      "name": "herbs-rosemary",
+      "quantity": 0.3,
+      "unit": "lb",
+      "price": 14.13,
+      "extended_price": 4.24,
+      "category": "Refridgerator"
+    },
+    {
+      "name": "herbs-scallions",
+      "quantity": 0.4,
+      "unit": "lb",
+      "price": 11.75,
+      "extended_price": 4.7,
+      "category": "Refridgerator"
+    },
+    {
+      "name": "herbs-parsley",
+      "quantity": 5.0,
+      "unit": "bunch",
+      "price": 1.5,
+      "extended_price": 7.5,
+      "category": "Refridgerator"
+    },
+    {
+      "name": "herbs-tarragon",
+      "quantity": 0.9,
+      "unit": "lb",
+      "price": 11.75,
+      "extended_price": 10.58,
+      "category": "Refridgerator"
+    },
+    {
+      "name": "herbs-basil",
+      "quantity": 2.0,
+      "unit": "lb",
+      "price": 12.49,
+      "extended_price": 24.98,
+      "category": "Refridgerator"
+    },
+    {
+      "name": "herbs-edible flower",
+      "quantity": 2.0,
+      "unit": "pack",
+      "price": 14.0,
+      "extended_price": 28.0,
+      "category": "Refridgerator"
+    },
+    {
+      "name": "herbs-microgreen",
+      "quantity": 2.0,
+      "unit": "pack",
+      "price": 20.0,
+      "extended_price": 40.0,
+      "category": "Refridgerator"
+    },
+    {
+      "name": "avocado pulp",
+      "quantity": 8.0,
+      "unit": "ea",
+      "price": 15.49,
+      "extended_price": 123.92,
+      "category": "Freezer"
+    },
+    {
+      "name": "Avocado whole",
+      "quantity": 39.0,
+      "unit": "each",
+      "price": 0.0,
+      "extended_price": 0.0,
+      "category": "Refridgerator"
+    },
+    {
+      "name": "broccolini",
+      "quantity": 21.0,
+      "unit": "bunch",
+      "price": 2.0,
+      "extended_price": 42.0,
+      "category": "Refridgerator"
+    },
+    {
+      "name": "Broccoli rabe",
+      "quantity": 3.0,
+      "unit": "pounds",
+      "price": 0.0,
+      "extended_price": 0.0,
+      "category": "Refridgerator"
+    },
+    {
+      "name": "Bok Choy",
+      "quantity": 1.9,
+      "unit": "lb",
+      "price": 2.93,
+      "extended_price": 5.57,
+      "category": "Refridgerator"
+    },
+    {
+      "name": "lettuce (spring mix)",
+      "quantity": 3.75,
+      "unit": "bag",
+      "price": 11.0,
+      "extended_price": 41.25,
+      "category": "Refridgerator"
+    },
+    {
+      "name": "lettuce (leaf)",
+      "quantity": 0.75,
+      "unit": "cs",
+      "price": 2.33,
+      "extended_price": 1.75,
+      "category": "Refridgerator"
+    },
+    {
+      "name": "pork (loin)",
+      "quantity": 37.0,
+      "unit": "lb",
+      "price": 5.45,
+      "extended_price": 201.65,
+      "category": "MEAT & PRODUCTS"
+    },
+    {
+      "name": "pork (butt precook)",
+      "quantity": 48.34,
+      "unit": "lb",
+      "price": 1.8,
+      "extended_price": 87.01,
+      "category": "MEAT & PRODUCTS"
+    },
+    {
+      "name": "pickled ginger",
+      "quantity": 0.9,
+      "unit": "bucket",
+      "price": 56.98,
+      "extended_price": 51.28,
+      "category": "Refridgerator"
+    },
+    {
+      "name": "chicken (cooked 6oz)",
+      "quantity": 22.03,
+      "unit": "lb",
+      "price": 7.52,
+      "extended_price": 165.67,
+      "category": "MEAT & PRODUCTS"
+    },
+    {
+      "name": "Pork (bacon, bits)",
+      "quantity": 3.75,
+      "unit": "lb",
+      "price": 8.04,
+      "extended_price": 30.15,
+      "category": "MEAT & PRODUCTS"
+    },
+    {
+      "name": "sausage (italian)",
+      "quantity": 1.8,
+      "unit": "lb",
+      "price": 3.5,
+      "extended_price": 6.3,
+      "category": "Freezer"
+    },
+    {
+      "name": "pepperoni",
+      "quantity": 1.7,
+      "unit": "lb",
+      "price": 16.75,
+      "extended_price": 28.47,
+      "category": "MEAT & PRODUCTS"
+    },
+    {
+      "name": "pork (country ham thick)",
+      "quantity": 6.2,
+      "unit": "lb",
+      "price": 6.45,
+      "extended_price": 39.99,
+      "category": "MEAT & PRODUCTS"
+    },
+    {
+      "name": "pineapple-pink",
+      "quantity": 3.0,
+      "unit": "ea",
+      "price": 7.56,
+      "extended_price": 22.68,
+      "category": "Refridgerator"
+    },
+    {
+      "name": "Pork (country ham thin)",
+      "quantity": 4.5,
+      "unit": "lb",
+      "price": 17.09,
+      "extended_price": 76.91,
+      "category": "MEAT & PRODUCTS"
+    },
+    {
+      "name": "salami",
+      "quantity": 4.0,
+      "unit": "lb",
+      "price": 5.19,
+      "extended_price": 20.76,
+      "category": "MEAT & PRODUCTS"
+    },
+    {
+      "name": "Pork (proscuitto)",
+      "quantity": 18.0,
+      "unit": "lb",
+      "price": 28.0,
+      "extended_price": 504.0,
+      "category": "MEAT & PRODUCTS"
+    },
+    {
+      "name": "veal Demi (big bucket)",
+      "quantity": 0.2,
+      "unit": "lb",
+      "price": 8.82,
+      "extended_price": 1.76,
+      "category": "MEAT & PRODUCTS"
+    },
+    {
+      "name": "Beef (brisket)",
+      "quantity": 67.0,
+      "unit": "lb",
+      "price": 5.8,
+      "extended_price": 388.6,
+      "category": "MEAT & PRODUCTS"
+    },
+    {
+      "name": "beef (cut filet prime)",
+      "quantity": 26.7,
+      "unit": "lb",
+      "price": 38.99,
+      "extended_price": 1041.03,
+      "category": "MEAT & PRODUCTS"
+    },
+    {
+      "name": "Beef (filet - prime)",
+      "quantity": 48.0,
+      "unit": "lb",
+      "price": 24.19,
+      "extended_price": 1161.12,
+      "category": "MEAT & PRODUCTS"
+    },
+    {
+      "name": "beef (ground)",
+      "quantity": 66.0,
+      "unit": "lb",
+      "price": 3.77,
+      "extended_price": 248.82,
+      "category": "MEAT & PRODUCTS"
+    },
+    {
+      "name": "pork (canadian bacon)",
+      "quantity": 2.9,
+      "unit": "lb",
+      "price": 10.45,
+      "extended_price": 30.3,
+      "category": "MEAT & PRODUCTS"
+    },
+    {
+      "name": "haricot vert",
+      "quantity": 4.5,
+      "unit": "lb",
+      "price": 3.94,
+      "extended_price": 17.73,
+      "category": "Refridgerator"
+    },
+    {
+      "name": "Beef (cooked-strip/rib)",
+      "quantity": 24.0,
+      "unit": "lb",
+      "price": 20.0,
+      "extended_price": 480.0,
+      "category": "MEAT & PRODUCTS"
+    },
+    {
+      "name": "Pork (ribs)",
+      "quantity": 22.3,
+      "unit": "lb",
+      "price": 6.85,
+      "extended_price": 152.75,
+      "category": "MEAT & PRODUCTS"
+    },
+    {
+      "name": "white anchovies",
+      "quantity": 2.2,
+      "unit": "lb",
+      "price": 12.7,
+      "extended_price": 27.94,
+      "category": "Refridgerator"
+    },
+    {
+      "name": "cheese (mozz sliced)",
+      "quantity": 15.0,
+      "unit": "lb",
+      "price": 4.7,
+      "extended_price": 70.5,
+      "category": "DAIRY, CHEESES ETC."
+    },
+    {
+      "name": "peppers-stuffed",
+      "quantity": 7.0,
+      "unit": "qt",
+      "price": 15.35,
+      "extended_price": 107.45,
+      "category": "Refridgerator"
+    },
+    {
+      "name": "chicken (diced 4 salad)",
+      "quantity": 11.0,
+      "unit": "lb",
+      "price": 4.42,
+      "extended_price": 48.62,
+      "category": "MEAT & PRODUCTS"
+    },
+    {
+      "name": "Pork (bacon, sliced)",
+      "quantity": 55.0,
+      "unit": "lb",
+      "price": 5.19,
+      "extended_price": 285.45,
+      "category": "MEAT & PRODUCTS"
+    },
+    {
+      "name": "Pork (bacon, slab)",
+      "quantity": 10.0,
+      "unit": "lb",
+      "price": 6.84,
+      "extended_price": 68.4,
+      "category": "MEAT & PRODUCTS"
+    },
+    {
+      "name": "Beef (wagyu hanger)",
+      "quantity": 27.0,
+      "unit": "lb",
+      "price": 38.0,
+      "extended_price": 1026.0,
+      "category": "MEAT & PRODUCTS"
+    },
+    {
+      "name": "shrimp (16-20)",
+      "quantity": 2.0,
+      "unit": "lb",
+      "price": 9.75,
+      "extended_price": 19.5,
+      "category": "SEAFOOD"
+    },
+    {
+      "name": "salmon (coho)",
+      "quantity": 7.5,
+      "unit": "lb",
+      "price": 9.1,
+      "extended_price": 68.25,
+      "category": "SEAFOOD"
+    },
+    {
+      "name": "cheese (astd Boars head)",
+      "quantity": 10.0,
+      "unit": "lb",
+      "price": 8.95,
+      "extended_price": 89.5,
+      "category": "DAIRY, CHEESES ETC."
+    },
+    {
+      "name": "cheese (brie)",
+      "quantity": 6.0,
+      "unit": "ea",
+      "price": 3.84,
+      "extended_price": 23.04,
+      "category": "DAIRY, CHEESES ETC."
+    },
+    {
+      "name": "cheese (buttermilk blue)",
+      "quantity": 5.6,
+      "unit": "lb",
+      "price": 9.0,
+      "extended_price": 50.4,
+      "category": "DAIRY, CHEESES ETC."
+    },
+    {
+      "name": "Cheese (Roquefort)",
+      "quantity": 9.25,
+      "unit": "pounds",
+      "price": 0.0,
+      "extended_price": 0.0,
+      "category": "DAIRY, CHEESES ETC."
+    },
+    {
+      "name": "cheese (goat)",
+      "quantity": 24.4,
+      "unit": "lb",
+      "price": 7.25,
+      "extended_price": 176.9,
+      "category": "DAIRY, CHEESES ETC."
+    },
+    {
+      "name": "Marscapone",
+      "quantity": 6.0,
+      "unit": "pounds",
+      "price": 0.0,
+      "extended_price": 0.0,
+      "category": "DAIRY, CHEESES ETC."
+    },
+    {
+      "name": "cheese (gruyere)",
+      "quantity": 9.2,
+      "unit": "lb",
+      "price": 13.41,
+      "extended_price": 123.37,
+      "category": "DAIRY, CHEESES ETC."
+    },
+    {
+      "name": "cheese (ricotta)",
+      "quantity": 7.5,
+      "unit": "lb",
+      "price": 2.47,
+      "extended_price": 18.53,
+      "category": "DAIRY, CHEESES ETC."
+    },
+    {
+      "name": "cheese (cotija)",
+      "quantity": 5.0,
+      "unit": "lb",
+      "price": 4.11,
+      "extended_price": 20.55,
+      "category": "DAIRY, CHEESES ETC."
+    },
+    {
+      "name": "yogurt (qt)",
+      "quantity": 5.0,
+      "unit": "ea",
+      "price": 6.39,
+      "extended_price": 31.95,
+      "category": "DAIRY, CHEESES ETC."
+    },
+    {
+      "name": "cheese (mozz shred)",
+      "quantity": 3.3,
+      "unit": "lb",
+      "price": 3.23,
+      "extended_price": 10.66,
+      "category": "DAIRY, CHEESES ETC."
+    },
+    {
+      "name": "cheese (cheddar shred)",
+      "quantity": 25.2,
+      "unit": "lb",
+      "price": 3.93,
+      "extended_price": 99.04,
+      "category": "DAIRY, CHEESES ETC."
+    },
+    {
+      "name": "cheese (Parm)",
+      "quantity": 12.5,
+      "unit": "lb",
+      "price": 4.72,
+      "extended_price": 59.0,
+      "category": "DAIRY, CHEESES ETC."
+    },
+    {
+      "name": "cheese (blue crumb)",
+      "quantity": 11.55,
+      "unit": "lb",
+      "price": 2.91,
+      "extended_price": 33.61,
+      "category": "DAIRY, CHEESES ETC."
+    },
+    {
+      "name": "cheese (feta)",
+      "quantity": 2.55,
+      "unit": "lb",
+      "price": 3.05,
+      "extended_price": 7.78,
+      "category": "DAIRY, CHEESES ETC."
+    },
+    {
+      "name": "cheese (cream)",
+      "quantity": 12.0,
+      "unit": "lb",
+      "price": 2.34,
+      "extended_price": 28.08,
+      "category": "DAIRY, CHEESES ETC."
+    },
+    {
+      "name": "cheese (muenster)",
+      "quantity": 10.0,
+      "unit": "lb",
+      "price": 9.85,
+      "extended_price": 98.5,
+      "category": "DAIRY, CHEESES ETC."
+    },
+    {
+      "name": "cheese (american)",
+      "quantity": 21.4,
+      "unit": "lb",
+      "price": 2.76,
+      "extended_price": 59.06,
+      "category": "DAIRY, CHEESES ETC."
+    },
+    {
+      "name": "cheese (cheddar sld)",
+      "quantity": 6.0,
+      "unit": "lb",
+      "price": 3.18,
+      "extended_price": 19.08,
+      "category": "DAIRY, CHEESES ETC."
+    },
+    {
+      "name": "cheese (provolone)",
+      "quantity": 2.5,
+      "unit": "lb",
+      "price": 5.75,
+      "extended_price": 14.38,
+      "category": "DAIRY, CHEESES ETC."
+    },
+    {
+      "name": "Pickle- chips",
+      "quantity": 1.2,
+      "unit": "bucket",
+      "price": 31.95,
+      "extended_price": 38.34,
+      "category": "Refridgerator"
+    },
+    {
+      "name": "sauerkraut",
+      "quantity": 1.0,
+      "unit": "tub",
+      "price": 28.89,
+      "extended_price": 28.89,
+      "category": "Refridgerator"
+    },
+    {
+      "name": "MortAdella",
+      "quantity": 16.8,
+      "unit": "pounds",
+      "price": 0.0,
+      "extended_price": 0.0,
+      "category": "MEAT & PRODUCTS"
+    },
+    {
+      "name": "Finnochio",
+      "quantity": 8.0,
+      "unit": "pounds",
+      "price": 0.0,
+      "extended_price": 0.0,
+      "category": "MEAT & PRODUCTS"
+    },
+    {
+      "name": "Coppa ",
+      "quantity": 4.0,
+      "unit": "pounds",
+      "price": 0.0,
+      "extended_price": 0.0,
+      "category": "MEAT & PRODUCTS"
+    },
+    {
+      "name": "Salami milano",
+      "quantity": 4.8,
+      "unit": "pounds",
+      "price": 0.0,
+      "extended_price": 0.0,
+      "category": "MEAT & PRODUCTS"
+    },
+    {
+      "name": "Guanciale",
+      "quantity": 8.3,
+      "unit": "pounds",
+      "price": 0.0,
+      "extended_price": 0.0,
+      "category": "MEAT & PRODUCTS"
+    },
+    {
+      "name": "miso",
+      "quantity": 5.5,
+      "unit": "ea",
+      "price": 10.0,
+      "extended_price": 55.0,
+      "category": "Freezer"
+    },
+    {
+      "name": "Duck (fat)",
+      "quantity": 17.35,
+      "unit": "lb",
+      "price": 10.01,
+      "extended_price": 173.67,
+      "category": "MEAT & PRODUCTS"
+    },
+    {
+      "name": "sour cream",
+      "quantity": 3.25,
+      "unit": "ea",
+      "price": 12.5,
+      "extended_price": 40.62,
+      "category": "DAIRY, CHEESES ETC."
+    },
+    {
+      "name": "margarine",
+      "quantity": 2.0,
+      "unit": "ea",
+      "price": 11.95,
+      "extended_price": 23.9,
+      "category": "Refridgerator"
+    },
+    {
+      "name": "milk (whole)",
+      "quantity": 3.0,
+      "unit": "ea",
+      "price": 5.61,
+      "extended_price": 16.83,
+      "category": "DAIRY, CHEESES ETC."
+    },
+    {
+      "name": "Culinary cream",
+      "quantity": 2.0,
+      "unit": "each",
+      "price": 0.0,
+      "extended_price": 0.0,
+      "category": "DAIRY, CHEESES ETC."
+    },
+    {
+      "name": "pc- mustard",
+      "quantity": 1.0,
+      "unit": "cs",
+      "price": 11.92,
+      "extended_price": 11.92,
+      "category": "BAR STORAGE ROOM"
+    },
+    {
+      "name": "half & half",
+      "quantity": 11.0,
+      "unit": "ea",
+      "price": 1.95,
+      "extended_price": 21.45,
+      "category": "DAIRY, CHEESES ETC."
+    },
+    {
+      "name": "buttermilk",
+      "quantity": 4.0,
+      "unit": "ea",
+      "price": 3.29,
+      "extended_price": 13.16,
+      "category": "DAIRY, CHEESES ETC."
+    },
+    {
+      "name": "heavy cream",
+      "quantity": 11.0,
+      "unit": "ea",
+      "price": 5.75,
+      "extended_price": 63.25,
+      "category": "DAIRY, CHEESES ETC."
+    },
+    {
+      "name": "butter (kitchen)",
+      "quantity": 59.0,
+      "unit": "lb",
+      "price": 4.65,
+      "extended_price": 274.35,
+      "category": "DAIRY, CHEESES ETC."
+    },
+    {
+      "name": "Butter balls",
+      "quantity": 15.0,
+      "unit": "lb",
+      "price": 6.35,
+      "extended_price": 95.25,
+      "category": "DAIRY, CHEESES ETC."
+    },
+    {
+      "name": "liquid eggs",
+      "quantity": 20.0,
+      "unit": "qt",
+      "price": 4.24,
+      "extended_price": 84.8,
+      "category": "DAIRY, CHEESES ETC."
+    },
+    {
+      "name": "eggs (fresh)",
+      "quantity": 20.75,
+      "unit": "dozen",
+      "price": 3.5,
+      "extended_price": 72.62,
+      "category": "DAIRY, CHEESES ETC."
+    },
+    {
+      "name": "Beef (terres major)",
+      "quantity": 18.35,
+      "unit": "lb",
+      "price": 10.59,
+      "extended_price": 194.33,
+      "category": "MEAT & PRODUCTS"
+    }
+  ]
+}
