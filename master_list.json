@@ -1,15 +1,33 @@
 [
   {
-    "name": "butter (kitchen)",
-    "category": "DAIRY, CHEESES ETC.",
-    "unit": "lb",
-    "price": 4.65
-  },
-  {
     "name": "Butter balls",
     "category": "DAIRY, CHEESES ETC.",
     "unit": "lb",
     "price": 6.35
+  },
+  {
+    "name": "Cheese (Roquefort)",
+    "category": "DAIRY, CHEESES ETC.",
+    "unit": "pounds",
+    "price": 19.18
+  },
+  {
+    "name": "Culinary cream",
+    "category": "DAIRY, CHEESES ETC.",
+    "unit": "each",
+    "price": 24.45
+  },
+  {
+    "name": "Marscapone",
+    "category": "DAIRY, CHEESES ETC.",
+    "unit": "pounds",
+    "price": 6.13
+  },
+  {
+    "name": "butter (kitchen)",
+    "category": "DAIRY, CHEESES ETC.",
+    "unit": "lb",
+    "price": 4.65
   },
   {
     "name": "buttermilk",
@@ -18,22 +36,16 @@
     "price": 3.29
   },
   {
+    "name": "cheese (Parm)",
+    "category": "DAIRY, CHEESES ETC.",
+    "unit": "lb",
+    "price": 4.72
+  },
+  {
     "name": "cheese (american)",
     "category": "DAIRY, CHEESES ETC.",
     "unit": "lb",
     "price": 2.76
-  },
-  {
-    "name": "cheese (ashe co)",
-    "category": "DAIRY, CHEESES ETC.",
-    "unit": "lb",
-    "price": 5.98
-  },
-  {
-    "name": "cheese (asher bleu)",
-    "category": "DAIRY, CHEESES ETC.",
-    "unit": "lb",
-    "price": 16.71
   },
   {
     "name": "cheese (astd Boars head)",
@@ -48,40 +60,16 @@
     "price": 2.91
   },
   {
-    "name": "cheese (ramp boursin)",
-    "category": "DAIRY, CHEESES ETC.",
-    "unit": "lb",
-    "price": 8.51
-  },
-  {
     "name": "cheese (brie)",
     "category": "DAIRY, CHEESES ETC.",
     "unit": "ea",
     "price": 3.84
   },
   {
-    "name": "cheese ( brie spread)",
-    "category": "DAIRY, CHEESES ETC.",
-    "unit": "ea",
-    "price": 23.2
-  },
-  {
-    "name": "cheese (burrata)",
-    "category": "DAIRY, CHEESES ETC.",
-    "unit": "small tub",
-    "price": 3.93
-  },
-  {
     "name": "cheese (buttermilk blue)",
     "category": "DAIRY, CHEESES ETC.",
     "unit": "lb",
     "price": 9.0
-  },
-  {
-    "name": "cheese (ched/jack)",
-    "category": "DAIRY, CHEESES ETC.",
-    "unit": "lb",
-    "price": 2.97
   },
   {
     "name": "cheese (cheddar shred)",
@@ -108,12 +96,6 @@
     "price": 2.34
   },
   {
-    "name": "cheese (ez melt)",
-    "category": "DAIRY, CHEESES ETC.",
-    "unit": "lb",
-    "price": 3.18
-  },
-  {
     "name": "cheese (feta)",
     "category": "DAIRY, CHEESES ETC.",
     "unit": "lb",
@@ -126,40 +108,10 @@
     "price": 7.25
   },
   {
-    "name": "cheese (gouda)",
-    "category": "DAIRY, CHEESES ETC.",
-    "unit": "lb",
-    "price": 5.26
-  },
-  {
     "name": "cheese (gruyere)",
     "category": "DAIRY, CHEESES ETC.",
     "unit": "lb",
     "price": 13.41
-  },
-  {
-    "name": "cheese (black garlic)",
-    "category": "DAIRY, CHEESES ETC.",
-    "unit": "lb",
-    "price": 17.5
-  },
-  {
-    "name": "cheese (manchego)",
-    "category": "DAIRY, CHEESES ETC.",
-    "unit": "lb",
-    "price": 22.43
-  },
-  {
-    "name": "cheese (mozz balls)",
-    "category": "DAIRY, CHEESES ETC.",
-    "unit": "tub",
-    "price": 14.93
-  },
-  {
-    "name": "cheese (mozz sliced)",
-    "category": "DAIRY, CHEESES ETC.",
-    "unit": "lb",
-    "price": 4.7
   },
   {
     "name": "cheese (mozz shred)",
@@ -168,28 +120,16 @@
     "price": 3.23
   },
   {
+    "name": "cheese (mozz sliced)",
+    "category": "DAIRY, CHEESES ETC.",
+    "unit": "lb",
+    "price": 4.7
+  },
+  {
     "name": "cheese (muenster)",
     "category": "DAIRY, CHEESES ETC.",
     "unit": "lb",
     "price": 9.85
-  },
-  {
-    "name": "cheese (Parm)",
-    "category": "DAIRY, CHEESES ETC.",
-    "unit": "lb",
-    "price": 4.72
-  },
-  {
-    "name": "cheese (pimento)",
-    "category": "DAIRY, CHEESES ETC.",
-    "unit": "qt",
-    "price": 8.79
-  },
-  {
-    "name": "cheese (port derby)",
-    "category": "DAIRY, CHEESES ETC.",
-    "unit": "lb",
-    "price": 9.64
   },
   {
     "name": "cheese (provolone)",
@@ -204,46 +144,10 @@
     "price": 2.47
   },
   {
-    "name": "cheese (swiss sliced)",
-    "category": "DAIRY, CHEESES ETC.",
-    "unit": "lb",
-    "price": 4.75
-  },
-  {
-    "name": "cheese (TomaTruffle)",
-    "category": "DAIRY, CHEESES ETC.",
-    "unit": "lb",
-    "price": 10.8
-  },
-  {
-    "name": "cheese (velvetta)",
-    "category": "DAIRY, CHEESES ETC.",
-    "unit": "lb",
-    "price": 7.25
-  },
-  {
-    "name": "cr\u00e8me fraiche",
-    "category": "DAIRY, CHEESES ETC.",
-    "unit": "tub",
-    "price": 28.3
-  },
-  {
     "name": "eggs (fresh)",
     "category": "DAIRY, CHEESES ETC.",
     "unit": "dozen",
     "price": 3.5
-  },
-  {
-    "name": "eggs (quail)",
-    "category": "DAIRY, CHEESES ETC.",
-    "unit": "carton",
-    "price": 5.21
-  },
-  {
-    "name": "eggs (cooked)",
-    "category": "DAIRY, CHEESES ETC.",
-    "unit": "tub",
-    "price": 26.7
   },
   {
     "name": "half & half",
@@ -264,12 +168,6 @@
     "price": 4.24
   },
   {
-    "name": "liquid eggs (whites)",
-    "category": "DAIRY, CHEESES ETC.",
-    "unit": "qt",
-    "price": 3.13
-  },
-  {
     "name": "milk (whole)",
     "category": "DAIRY, CHEESES ETC.",
     "unit": "ea",
@@ -282,34 +180,10 @@
     "price": 12.5
   },
   {
-    "name": "whipped cream",
-    "category": "DAIRY, CHEESES ETC.",
-    "unit": "ea",
-    "price": 3.88
-  },
-  {
-    "name": "yogurt (small)",
-    "category": "DAIRY, CHEESES ETC.",
-    "unit": "ea",
-    "price": 0.31
-  },
-  {
     "name": "yogurt (qt)",
     "category": "DAIRY, CHEESES ETC.",
     "unit": "ea",
     "price": 6.39
-  },
-  {
-    "name": "apples",
-    "category": "Refridgerator",
-    "unit": "ea",
-    "price": 0.33
-  },
-  {
-    "name": "arugula",
-    "category": "Refridgerator",
-    "unit": "bag",
-    "price": 9.19
   },
   {
     "name": "Asparagus",
@@ -318,16 +192,64 @@
     "price": 5.0
   },
   {
-    "name": "avacado",
+    "name": "Avocado whole",
     "category": "Refridgerator",
-    "unit": "ea",
-    "price": 1.0
+    "unit": "each",
+    "price": 0.85
   },
   {
-    "name": "base, chicken",
+    "name": "Bok Choy",
     "category": "Refridgerator",
-    "unit": "ea",
-    "price": 7.5
+    "unit": "lb",
+    "price": 2.93
+  },
+  {
+    "name": "Broccoli rabe",
+    "category": "Refridgerator",
+    "unit": "pounds",
+    "price": 2.72
+  },
+  {
+    "name": "Carrots",
+    "category": "Refridgerator",
+    "unit": "lb",
+    "price": 0.81
+  },
+  {
+    "name": "Cauliflower- baby",
+    "category": "Refridgerator",
+    "unit": "bunch",
+    "price": 2.43
+  },
+  {
+    "name": "Kale, baby",
+    "category": "Refridgerator",
+    "unit": "pack",
+    "price": 4.0
+  },
+  {
+    "name": "Pea-snow",
+    "category": "Refridgerator",
+    "unit": "pounds",
+    "price": 3.74
+  },
+  {
+    "name": "Pickle- chips",
+    "category": "Refridgerator",
+    "unit": "bucket",
+    "price": 31.95
+  },
+  {
+    "name": "Turnip",
+    "category": "Refridgerator",
+    "unit": "pounds",
+    "price": 3.65
+  },
+  {
+    "name": "arugula",
+    "category": "Refridgerator",
+    "unit": "bag",
+    "price": 9.19
   },
   {
     "name": "base, Lobster",
@@ -336,28 +258,10 @@
     "price": 42.54
   },
   {
-    "name": "base, vegetable",
-    "category": "Refridgerator",
-    "unit": "ea",
-    "price": 5.16
-  },
-  {
     "name": "bbq sauce",
     "category": "Refridgerator",
     "unit": "qt",
     "price": 4.0
-  },
-  {
-    "name": "beets",
-    "category": "Refridgerator",
-    "unit": "lb",
-    "price": 3.16
-  },
-  {
-    "name": "berry-black",
-    "category": "Refridgerator",
-    "unit": "pint",
-    "price": 3.0
   },
   {
     "name": "berry-blue",
@@ -372,24 +276,6 @@
     "price": 3.0
   },
   {
-    "name": "berry-straw",
-    "category": "Refridgerator",
-    "unit": "qt",
-    "price": 5.0
-  },
-  {
-    "name": "Bok Choy",
-    "category": "Refridgerator",
-    "unit": "lb",
-    "price": 2.93
-  },
-  {
-    "name": "broccoli",
-    "category": "Refridgerator",
-    "unit": "lb",
-    "price": 2.34
-  },
-  {
     "name": "broccolini",
     "category": "Refridgerator",
     "unit": "bunch",
@@ -402,58 +288,16 @@
     "price": 3.75
   },
   {
-    "name": "cabbage (red)",
-    "category": "Refridgerator",
-    "unit": "lb",
-    "price": 1.75
-  },
-  {
-    "name": "Carrots",
-    "category": "Refridgerator",
-    "unit": "lb",
-    "price": 0.81
-  },
-  {
     "name": "carrots heirloom",
     "category": "Refridgerator",
     "unit": "lb",
     "price": 4.56
   },
   {
-    "name": "cauliflower",
-    "category": "Refridgerator",
-    "unit": "lb",
-    "price": 3.05
-  },
-  {
-    "name": "Cauliflower- baby",
-    "category": "Refridgerator",
-    "unit": "bunch",
-    "price": 2.43
-  },
-  {
     "name": "celery",
     "category": "Refridgerator",
     "unit": "bunch",
     "price": 1.25
-  },
-  {
-    "name": "cocktail sauce",
-    "category": "Refridgerator",
-    "unit": "qt",
-    "price": 3.25
-  },
-  {
-    "name": "Collards",
-    "category": "Refridgerator",
-    "unit": "cs",
-    "price": 35.0
-  },
-  {
-    "name": "corn on the cob",
-    "category": "Refridgerator",
-    "unit": "cs",
-    "price": 32.83
   },
   {
     "name": "cucumber-english",
@@ -468,64 +312,16 @@
     "price": 13.37
   },
   {
-    "name": "dressing (Balsamic)",
-    "category": "Refridgerator",
-    "unit": "gal",
-    "price": 13.11
-  },
-  {
-    "name": "dressing (honey mustard)",
-    "category": "Refridgerator",
-    "unit": "gal",
-    "price": 11.34
-  },
-  {
     "name": "dressing (italian)",
     "category": "Refridgerator",
     "unit": "gal",
     "price": 8.57
   },
   {
-    "name": "dressing (slaw)",
-    "category": "Refridgerator",
-    "unit": "qt",
-    "price": 4.34
-  },
-  {
-    "name": "eggplant",
-    "category": "Refridgerator",
-    "unit": "lb",
-    "price": 0.75
-  },
-  {
-    "name": "endive",
-    "category": "Refridgerator",
-    "unit": "lb",
-    "price": 3.42
-  },
-  {
     "name": "fennel",
     "category": "Refridgerator",
     "unit": "ea",
     "price": 4.0
-  },
-  {
-    "name": "fruit- cut",
-    "category": "Refridgerator",
-    "unit": "tub",
-    "price": 21.77
-  },
-  {
-    "name": "garlic",
-    "category": "Refridgerator",
-    "unit": "lb",
-    "price": 4.74
-  },
-  {
-    "name": "ginger",
-    "category": "Refridgerator",
-    "unit": "lb",
-    "price": 4.94
   },
   {
     "name": "grain mustard",
@@ -538,12 +334,6 @@
     "category": "Refridgerator",
     "unit": "lb",
     "price": 1.89
-  },
-  {
-    "name": "guacamole",
-    "category": "Refridgerator",
-    "unit": "ea",
-    "price": 6.21
   },
   {
     "name": "haricot vert",
@@ -564,22 +354,10 @@
     "price": 24.82
   },
   {
-    "name": "herbs-chives",
-    "category": "Refridgerator",
-    "unit": "lb",
-    "price": 8.0
-  },
-  {
     "name": "herbs-cilantro",
     "category": "Refridgerator",
     "unit": "bunch",
     "price": 1.5
-  },
-  {
-    "name": "herbs-dill",
-    "category": "Refridgerator",
-    "unit": "lb",
-    "price": 11.75
   },
   {
     "name": "herbs-edible flower",
@@ -588,28 +366,10 @@
     "price": 14.0
   },
   {
-    "name": "herbs-lemongrass",
-    "category": "Refridgerator",
-    "unit": "ea",
-    "price": 4.25
-  },
-  {
     "name": "herbs-microgreen",
     "category": "Refridgerator",
     "unit": "pack",
     "price": 20.0
-  },
-  {
-    "name": "herbs-mint",
-    "category": "Refridgerator",
-    "unit": "lb",
-    "price": 11.08
-  },
-  {
-    "name": "herbs-oregano",
-    "category": "Refridgerator",
-    "unit": "lb",
-    "price": 14.15
   },
   {
     "name": "herbs-parsley",
@@ -624,12 +384,6 @@
     "price": 14.13
   },
   {
-    "name": "herbs-sage",
-    "category": "Refridgerator",
-    "unit": "lb",
-    "price": 15.51
-  },
-  {
     "name": "herbs-scallions",
     "category": "Refridgerator",
     "unit": "lb",
@@ -642,28 +396,10 @@
     "price": 11.75
   },
   {
-    "name": "herbs-thyme",
-    "category": "Refridgerator",
-    "unit": "lb",
-    "price": 11.75
-  },
-  {
     "name": "horseradish",
     "category": "Refridgerator",
     "unit": "gal",
     "price": 17.81
-  },
-  {
-    "name": "horseradish sauce",
-    "category": "Refridgerator",
-    "unit": "qt",
-    "price": 3.75
-  },
-  {
-    "name": "jalapeno fresh",
-    "category": "Refridgerator",
-    "unit": "lb",
-    "price": 3.0
   },
   {
     "name": "juice, lemon",
@@ -678,52 +414,16 @@
     "price": 4.06
   },
   {
-    "name": "Kale, baby",
-    "category": "Refridgerator",
-    "unit": "pack",
-    "price": 4.0
-  },
-  {
-    "name": "kim chi",
-    "category": "Refridgerator",
-    "unit": "gal",
-    "price": 25.0
-  },
-  {
-    "name": "leeks",
-    "category": "Refridgerator",
-    "unit": "ea",
-    "price": 2.0
-  },
-  {
-    "name": "Lemons",
-    "category": "Refridgerator",
-    "unit": "ea",
-    "price": 1.0
-  },
-  {
     "name": "lettuce (baby iceberg)",
     "category": "Refridgerator",
     "unit": "ea",
     "price": 0.92
   },
   {
-    "name": "lettuce (bibb)",
-    "category": "Refridgerator",
-    "unit": "ea",
-    "price": 2.0
-  },
-  {
     "name": "lettuce (leaf)",
     "category": "Refridgerator",
     "unit": "cs",
     "price": 2.33
-  },
-  {
-    "name": "lettuce (radichio)",
-    "category": "Refridgerator",
-    "unit": "ea",
-    "price": 3.43
   },
   {
     "name": "lettuce (romaine)",
@@ -736,18 +436,6 @@
     "category": "Refridgerator",
     "unit": "bag",
     "price": 11.0
-  },
-  {
-    "name": "Limes",
-    "category": "Refridgerator",
-    "unit": "ea",
-    "price": 1.0
-  },
-  {
-    "name": "maraschino cherry",
-    "category": "Refridgerator",
-    "unit": "tub",
-    "price": 19.82
   },
   {
     "name": "margarine",
@@ -774,46 +462,10 @@
     "price": 6.0
   },
   {
-    "name": "mushroom- beech",
-    "category": "Refridgerator",
-    "unit": "pack",
-    "price": 3.89
-  },
-  {
-    "name": "mushroom- button",
-    "category": "Refridgerator",
-    "unit": "lb",
-    "price": 2.86
-  },
-  {
-    "name": "mushroom- chantrelle",
-    "category": "Refridgerator",
-    "unit": "lb",
-    "price": 29.0
-  },
-  {
-    "name": "mushroom- crimini",
-    "category": "Refridgerator",
-    "unit": "lb",
-    "price": 3.16
-  },
-  {
     "name": "mushroom- oyster",
     "category": "Refridgerator",
     "unit": "lb",
     "price": 23.0
-  },
-  {
-    "name": "Mushroom- shitake",
-    "category": "Refridgerator",
-    "unit": "lb",
-    "price": 17.0
-  },
-  {
-    "name": "mushroom- truffle",
-    "category": "Refridgerator",
-    "unit": "oz",
-    "price": 20.0
   },
   {
     "name": "mustard- lusty  monk",
@@ -828,46 +480,10 @@
     "price": 6.11
   },
   {
-    "name": "Onion, cippolini",
-    "category": "Refridgerator",
-    "unit": "lb",
-    "price": 12.24
-  },
-  {
-    "name": "oranges",
-    "category": "Refridgerator",
-    "unit": "ea",
-    "price": 1.0
-  },
-  {
     "name": "parsnips",
     "category": "Refridgerator",
     "unit": "lb",
     "price": 4.0
-  },
-  {
-    "name": "peaches",
-    "category": "Refridgerator",
-    "unit": "lb",
-    "price": 1.96
-  },
-  {
-    "name": "pears",
-    "category": "Refridgerator",
-    "unit": "ea",
-    "price": 1.0
-  },
-  {
-    "name": "peppers-bell",
-    "category": "Refridgerator",
-    "unit": "ea",
-    "price": 1.0
-  },
-  {
-    "name": "peppers-poblano",
-    "category": "Refridgerator",
-    "unit": "lb",
-    "price": 2.53
   },
   {
     "name": "peppers-stuffed",
@@ -876,28 +492,10 @@
     "price": 15.35
   },
   {
-    "name": "Pickle- chips",
-    "category": "Refridgerator",
-    "unit": "bucket",
-    "price": 31.95
-  },
-  {
-    "name": "pickle -spear",
-    "category": "Refridgerator",
-    "unit": "bucket",
-    "price": 38.0
-  },
-  {
     "name": "pickled ginger",
     "category": "Refridgerator",
     "unit": "bucket",
     "price": 56.98
-  },
-  {
-    "name": "pineapple",
-    "category": "Refridgerator",
-    "unit": "ea",
-    "price": 4.0
   },
   {
     "name": "pineapple-pink",
@@ -906,34 +504,10 @@
     "price": 7.56
   },
   {
-    "name": "plums",
-    "category": "Refridgerator",
-    "unit": "lb",
-    "price": 1.53
-  },
-  {
-    "name": "potato salad",
-    "category": "Refridgerator",
-    "unit": "cs",
-    "price": 36.23
-  },
-  {
-    "name": "radish",
-    "category": "Refridgerator",
-    "unit": "lb",
-    "price": 4.19
-  },
-  {
     "name": "relish",
     "category": "Refridgerator",
     "unit": "gal",
     "price": 6.38
-  },
-  {
-    "name": "rhubarb",
-    "category": "Refridgerator",
-    "unit": "lb",
-    "price": 2.64
   },
   {
     "name": "salsa",
@@ -948,40 +522,16 @@
     "price": 28.89
   },
   {
-    "name": "slaw mix",
-    "category": "Refridgerator",
-    "unit": "bag",
-    "price": 5.63
-  },
-  {
     "name": "spinach-baby",
     "category": "Refridgerator",
     "unit": "bag",
     "price": 16.21
   },
   {
-    "name": "squash",
+    "name": "sunchoke",
     "category": "Refridgerator",
-    "unit": "lb",
-    "price": 2.76
-  },
-  {
-    "name": "squash-butternut",
-    "category": "Refridgerator",
-    "unit": "lb",
-    "price": 2.66
-  },
-  {
-    "name": "sweet & sour",
-    "category": "Refridgerator",
-    "unit": "qt",
-    "price": 5.33
-  },
-  {
-    "name": "swiss chard",
-    "category": "Refridgerator",
-    "unit": "lb",
-    "price": 2.83
+    "unit": "pounds",
+    "price": 4.3
   },
   {
     "name": "white anchovies",
@@ -990,52 +540,16 @@
     "price": 12.7
   },
   {
-    "name": "Beef (Bolognese)",
-    "category": "MEAT & PRODUCTS",
-    "unit": "ga",
-    "price": 35.0
-  },
-  {
     "name": "Beef (brisket)",
     "category": "MEAT & PRODUCTS",
     "unit": "lb",
     "price": 5.8
   },
   {
-    "name": "beef (cheek)",
-    "category": "MEAT & PRODUCTS",
-    "unit": "lb",
-    "price": 20.45
-  },
-  {
     "name": "Beef (cooked-strip/rib)",
     "category": "MEAT & PRODUCTS",
     "unit": "lb",
     "price": 20.0
-  },
-  {
-    "name": "beef (cut filet prime)",
-    "category": "MEAT & PRODUCTS",
-    "unit": "lb",
-    "price": 38.99
-  },
-  {
-    "name": "Beef (flank)",
-    "category": "MEAT & PRODUCTS",
-    "unit": "lb",
-    "price": 7.63
-  },
-  {
-    "name": "beef (ground)",
-    "category": "MEAT & PRODUCTS",
-    "unit": "lb",
-    "price": 3.77
-  },
-  {
-    "name": "beef (jalapeno dogs)",
-    "category": "MEAT & PRODUCTS",
-    "unit": "lb",
-    "price": 10.61
   },
   {
     "name": "Beef (filet - prime)",
@@ -1050,52 +564,10 @@
     "price": 11.24
   },
   {
-    "name": "Beef (filet - choice)",
-    "category": "MEAT & PRODUCTS",
-    "unit": "lb",
-    "price": 18.8
-  },
-  {
-    "name": "Beef (marrow bone)",
-    "category": "MEAT & PRODUCTS",
-    "unit": "lb",
-    "price": 25.0
-  },
-  {
-    "name": "beef (ribeye)",
-    "category": "MEAT & PRODUCTS",
-    "unit": "lb",
-    "price": 18.73
-  },
-  {
-    "name": "Beef (short ribs)",
-    "category": "MEAT & PRODUCTS",
-    "unit": "lb",
-    "price": 11.07
-  },
-  {
-    "name": "Beef (wagyu strip cleaned)",
-    "category": "MEAT & PRODUCTS",
-    "unit": "lb",
-    "price": 51.0
-  },
-  {
     "name": "Beef (terres major)",
     "category": "MEAT & PRODUCTS",
     "unit": "lb",
     "price": 10.59
-  },
-  {
-    "name": "Beef (wagyu flank)",
-    "category": "MEAT & PRODUCTS",
-    "unit": "lb",
-    "price": 15.8
-  },
-  {
-    "name": "Beef (wagyu ground)",
-    "category": "MEAT & PRODUCTS",
-    "unit": "lb",
-    "price": 6.86
   },
   {
     "name": "Beef (wagyu hanger)",
@@ -1104,28 +576,10 @@
     "price": 38.0
   },
   {
-    "name": "beef (wagyu slider)",
+    "name": "Big iron sausages",
     "category": "MEAT & PRODUCTS",
-    "unit": "lb",
-    "price": 7.63
-  },
-  {
-    "name": "beef (wagyu whole strip)",
-    "category": "MEAT & PRODUCTS",
-    "unit": "lb",
-    "price": 38.0
-  },
-  {
-    "name": "bratwurst (housemade)",
-    "category": "MEAT & PRODUCTS",
-    "unit": "lb",
-    "price": 7.75
-  },
-  {
-    "name": "brauenwurst",
-    "category": "MEAT & PRODUCTS",
-    "unit": "lb",
-    "price": 5.9
+    "unit": "pounds",
+    "price": 10.99
   },
   {
     "name": "Charcutiere meats",
@@ -1134,16 +588,118 @@
     "price": 17.49
   },
   {
-    "name": "chicken (8 piece)",
+    "name": "Coppa",
     "category": "MEAT & PRODUCTS",
-    "unit": "lb",
-    "price": 1.84
+    "unit": "pounds",
+    "price": 16.04
   },
   {
-    "name": "chicken (airline)",
+    "name": "Duck (fat)",
     "category": "MEAT & PRODUCTS",
     "unit": "lb",
-    "price": 6.25
+    "price": 10.01
+  },
+  {
+    "name": "Elk Medallion",
+    "category": "MEAT & PRODUCTS",
+    "unit": "pounds",
+    "price": 24.79
+  },
+  {
+    "name": "Finnochio",
+    "category": "MEAT & PRODUCTS",
+    "unit": "pounds",
+    "price": 16.07
+  },
+  {
+    "name": "Guanciale",
+    "category": "MEAT & PRODUCTS",
+    "unit": "pounds",
+    "price": 11.35
+  },
+  {
+    "name": "MortAdella",
+    "category": "MEAT & PRODUCTS",
+    "unit": "pounds",
+    "price": 8.48
+  },
+  {
+    "name": "Ostrich tenderloin",
+    "category": "MEAT & PRODUCTS",
+    "unit": "lb",
+    "price": 46.0
+  },
+  {
+    "name": "Pork (BBQ)",
+    "category": "MEAT & PRODUCTS",
+    "unit": "lb",
+    "price": 4.25
+  },
+  {
+    "name": "Pork (bacon, bits)",
+    "category": "MEAT & PRODUCTS",
+    "unit": "lb",
+    "price": 8.04
+  },
+  {
+    "name": "Pork (bacon, slab)",
+    "category": "MEAT & PRODUCTS",
+    "unit": "lb",
+    "price": 6.84
+  },
+  {
+    "name": "Pork (bacon, sliced)",
+    "category": "MEAT & PRODUCTS",
+    "unit": "lb",
+    "price": 5.19
+  },
+  {
+    "name": "Pork (country ham thin)",
+    "category": "MEAT & PRODUCTS",
+    "unit": "lb",
+    "price": 17.09
+  },
+  {
+    "name": "Pork (proscuitto)",
+    "category": "MEAT & PRODUCTS",
+    "unit": "lb",
+    "price": 28.0
+  },
+  {
+    "name": "Pork (ribeez)",
+    "category": "MEAT & PRODUCTS",
+    "unit": "cases",
+    "price": 58.57
+  },
+  {
+    "name": "Pork (ribs)",
+    "category": "MEAT & PRODUCTS",
+    "unit": "lb",
+    "price": 6.85
+  },
+  {
+    "name": "Salami milano",
+    "category": "MEAT & PRODUCTS",
+    "unit": "pounds",
+    "price": 16.04
+  },
+  {
+    "name": "beef (cut filet prime)",
+    "category": "MEAT & PRODUCTS",
+    "unit": "lb",
+    "price": 38.99
+  },
+  {
+    "name": "beef (ground)",
+    "category": "MEAT & PRODUCTS",
+    "unit": "lb",
+    "price": 3.77
+  },
+  {
+    "name": "beef (ribeye)",
+    "category": "MEAT & PRODUCTS",
+    "unit": "lb",
+    "price": 18.73
   },
   {
     "name": "chicken (cooked 6oz)",
@@ -1158,82 +714,10 @@
     "price": 4.42
   },
   {
-    "name": "Chicken (ground)",
-    "category": "MEAT & PRODUCTS",
-    "unit": "lb",
-    "price": 9.85
-  },
-  {
-    "name": "chicken (livers)",
-    "category": "MEAT & PRODUCTS",
-    "unit": "lb",
-    "price": 0.7
-  },
-  {
-    "name": "chicken (poussin)",
-    "category": "MEAT & PRODUCTS",
-    "unit": "lb",
-    "price": 12.0
-  },
-  {
-    "name": "chicken (whole)",
-    "category": "MEAT & PRODUCTS",
-    "unit": "lb",
-    "price": 3.19
-  },
-  {
-    "name": "deli - corned beef",
-    "category": "MEAT & PRODUCTS",
-    "unit": "lb",
-    "price": 9.5
-  },
-  {
-    "name": "deli - ham",
-    "category": "MEAT & PRODUCTS",
-    "unit": "lb",
-    "price": 8.25
-  },
-  {
-    "name": "deli - roast beef",
-    "category": "MEAT & PRODUCTS",
-    "unit": "lb",
-    "price": 12.5
-  },
-  {
-    "name": "deli -turkey",
-    "category": "MEAT & PRODUCTS",
-    "unit": "lb",
-    "price": 10.0
-  },
-  {
     "name": "duck (breast)",
     "category": "MEAT & PRODUCTS",
     "unit": "lb",
     "price": 17.75
-  },
-  {
-    "name": "Duck (confit)",
-    "category": "MEAT & PRODUCTS",
-    "unit": "lb",
-    "price": 18.0
-  },
-  {
-    "name": "Duck (fat)",
-    "category": "MEAT & PRODUCTS",
-    "unit": "lb",
-    "price": 10.01
-  },
-  {
-    "name": "Duck (foie gras)",
-    "category": "MEAT & PRODUCTS",
-    "unit": "lb",
-    "price": 54.49
-  },
-  {
-    "name": "guinea hen",
-    "category": "MEAT & PRODUCTS",
-    "unit": "lb",
-    "price": 5.66
   },
   {
     "name": "lamb (leg)",
@@ -1254,58 +738,16 @@
     "price": 15.38
   },
   {
-    "name": "meatloaf-cooked",
+    "name": "lamb Shoulder confit",
     "category": "MEAT & PRODUCTS",
-    "unit": "lb",
-    "price": 4.5
-  },
-  {
-    "name": "Ostrich tenderloin",
-    "category": "MEAT & PRODUCTS",
-    "unit": "lb",
-    "price": 46.0
+    "unit": "pounds",
+    "price": 22.6
   },
   {
     "name": "pepperoni",
     "category": "MEAT & PRODUCTS",
     "unit": "lb",
     "price": 16.75
-  },
-  {
-    "name": "Pheasant breast",
-    "category": "MEAT & PRODUCTS",
-    "unit": "lb",
-    "price": 33.75
-  },
-  {
-    "name": "Pork (bacon, bits)",
-    "category": "MEAT & PRODUCTS",
-    "unit": "lb",
-    "price": 8.04
-  },
-  {
-    "name": "Pork (bacon, housemade)",
-    "category": "MEAT & PRODUCTS",
-    "unit": "lb",
-    "price": 3.66
-  },
-  {
-    "name": "Pork (bacon, slab)",
-    "category": "MEAT & PRODUCTS",
-    "unit": "lb",
-    "price": 6.84
-  },
-  {
-    "name": "Pork (bacon, sliced)",
-    "category": "MEAT & PRODUCTS",
-    "unit": "lb",
-    "price": 5.19
-  },
-  {
-    "name": "Pork (BBQ)",
-    "category": "MEAT & PRODUCTS",
-    "unit": "lb",
-    "price": 4.25
   },
   {
     "name": "pork (butt precook)",
@@ -1344,76 +786,10 @@
     "price": 6.45
   },
   {
-    "name": "Pork (country ham thin)",
-    "category": "MEAT & PRODUCTS",
-    "unit": "lb",
-    "price": 17.09
-  },
-  {
-    "name": "pork (ground)",
-    "category": "MEAT & PRODUCTS",
-    "unit": "lb",
-    "price": 6.25
-  },
-  {
-    "name": "pork (Ham)",
-    "category": "MEAT & PRODUCTS",
-    "unit": "lb",
-    "price": 3.35
-  },
-  {
-    "name": "Pork (iberico flank)",
-    "category": "MEAT & PRODUCTS",
-    "unit": "lb",
-    "price": 22.66
-  },
-  {
     "name": "pork (loin)",
     "category": "MEAT & PRODUCTS",
     "unit": "lb",
     "price": 5.45
-  },
-  {
-    "name": "Pork (pancetta)",
-    "category": "MEAT & PRODUCTS",
-    "unit": "lb",
-    "price": 12.0
-  },
-  {
-    "name": "Pork (patte-gold)",
-    "category": "MEAT & PRODUCTS",
-    "unit": "ea",
-    "price": 4.91
-  },
-  {
-    "name": "Pork (patte-truffle)",
-    "category": "MEAT & PRODUCTS",
-    "unit": "ea",
-    "price": 6.67
-  },
-  {
-    "name": "Pork (proscuitto)",
-    "category": "MEAT & PRODUCTS",
-    "unit": "lb",
-    "price": 28.0
-  },
-  {
-    "name": "Pork (ribeye)",
-    "category": "MEAT & PRODUCTS",
-    "unit": "lb",
-    "price": 5.5
-  },
-  {
-    "name": "Pork (ribs)",
-    "category": "MEAT & PRODUCTS",
-    "unit": "lb",
-    "price": 6.85
-  },
-  {
-    "name": "rabbit meat",
-    "category": "MEAT & PRODUCTS",
-    "unit": "lb",
-    "price": 12.16
   },
   {
     "name": "salami",
@@ -1428,28 +804,10 @@
     "price": 3.62
   },
   {
-    "name": "veal chops",
-    "category": "MEAT & PRODUCTS",
-    "unit": "lb",
-    "price": 14.99
-  },
-  {
     "name": "veal Demi (big bucket)",
     "category": "MEAT & PRODUCTS",
     "unit": "lb",
     "price": 8.82
-  },
-  {
-    "name": "veal ground",
-    "category": "MEAT & PRODUCTS",
-    "unit": "lb",
-    "price": 5.34
-  },
-  {
-    "name": "veal loin",
-    "category": "MEAT & PRODUCTS",
-    "unit": "lb",
-    "price": 28.95
   },
   {
     "name": "veal osso bucco",
@@ -1458,124 +816,10 @@
     "price": 13.0
   },
   {
-    "name": "veal round",
-    "category": "MEAT & PRODUCTS",
-    "unit": "lb",
-    "price": 19.44
-  },
-  {
-    "name": "andouille sausage",
-    "category": "Freezer",
-    "unit": "lb",
-    "price": 4.75
-  },
-  {
-    "name": "anson mills product",
-    "category": "Freezer",
-    "unit": "lb",
-    "price": 7.5
-  },
-  {
-    "name": "Apps (arancini)",
-    "category": "Freezer",
-    "unit": "cs",
-    "price": 46.72
-  },
-  {
-    "name": "Apps (asp/asiago)",
-    "category": "Freezer",
-    "unit": "cs",
-    "price": 67.45
-  },
-  {
-    "name": "Apps (bac wrap brisket)",
-    "category": "Freezer",
-    "unit": "cs",
-    "price": 291.92
-  },
-  {
-    "name": "Apps (bac wrap date)",
-    "category": "Freezer",
-    "unit": "cs",
-    "price": 183.88
-  },
-  {
     "name": "Apps (bac wrap scallop)",
     "category": "Freezer",
     "unit": "cs",
     "price": 110.65
-  },
-  {
-    "name": "Apps (beef wellington)",
-    "category": "Freezer",
-    "unit": "cs",
-    "price": 88.74
-  },
-  {
-    "name": "Apps (cauliflower)",
-    "category": "Freezer",
-    "unit": "bag",
-    "price": 11.43
-  },
-  {
-    "name": "Apps (chicken&cashew)",
-    "category": "Freezer",
-    "unit": "cs",
-    "price": 181.64
-  },
-  {
-    "name": "Apps (chicken cordon bleu)",
-    "category": "Freezer",
-    "unit": "cs",
-    "price": 42.04
-  },
-  {
-    "name": "Apps (chicken satay)",
-    "category": "Freezer",
-    "unit": "cs",
-    "price": 94.05
-  },
-  {
-    "name": "Apps (cozy shrimp)",
-    "category": "Freezer",
-    "unit": "cs",
-    "price": 256.05
-  },
-  {
-    "name": "Apps (Crab Rangoons)",
-    "category": "Freezer",
-    "unit": "cs",
-    "price": 75.0
-  },
-  {
-    "name": "Apps (date & goat)",
-    "category": "Freezer",
-    "unit": "cs",
-    "price": 241.0
-  },
-  {
-    "name": "Apps (egg roll)",
-    "category": "Freezer",
-    "unit": "cs",
-    "price": 55.0
-  },
-  {
-    "name": "Apps (falafel)",
-    "category": "Freezer",
-    "unit": "bag",
-    "price": 30.53
-  },
-  {
-    "name": "Apps (pigs n blanket)",
-    "category": "Freezer",
-    "unit": "cs",
-    "price": 45.0
-  },
-  {
-    "name": "Apps (potstickers)",
-    "category": "Freezer",
-    "unit": "cs",
-    "price": 67.5
   },
   {
     "name": "Apps (quiche)",
@@ -1590,16 +834,94 @@
     "price": 113.59
   },
   {
-    "name": "Apps (spanikopita)",
+    "name": "Bread (english muff)",
     "category": "Freezer",
-    "unit": "cs",
-    "price": 69.56
+    "unit": "pack",
+    "price": 3.13
   },
   {
-    "name": "Apps (Spring roll-veggie)",
+    "name": "Dessert (Cheesecake banquet)",
+    "category": "Freezer",
+    "unit": "each",
+    "price": 13.97
+  },
+  {
+    "name": "Dessert (tiramisu)",
+    "category": "Freezer",
+    "unit": "each",
+    "price": 40.97
+  },
+  {
+    "name": "Gf pizza crust",
+    "category": "Freezer",
+    "unit": "each",
+    "price": 2.43
+  },
+  {
+    "name": "Home fries",
+    "category": "Freezer",
+    "unit": "pounds",
+    "price": 1.93
+  },
+  {
+    "name": "Okra",
+    "category": "Freezer",
+    "unit": "lb",
+    "price": 1.25
+  },
+  {
+    "name": "Pearl waffle",
+    "category": "Freezer",
+    "unit": "each",
+    "price": 0.96
+  },
+  {
+    "name": "Pizza dough",
+    "category": "Freezer",
+    "unit": "each",
+    "price": 0.76
+  },
+  {
+    "name": "Ravioli-short rib",
+    "category": "Freezer",
+    "unit": "cases",
+    "price": 88.73
+  },
+  {
+    "name": "Ultimate chocolate cake",
+    "category": "Freezer",
+    "unit": "each",
+    "price": 3.58
+  },
+  {
+    "name": "Yucca fries",
+    "category": "Freezer",
+    "unit": "pounds",
+    "price": 2.46
+  },
+  {
+    "name": "Yucca tostones",
+    "category": "Freezer",
+    "unit": "pounds",
+    "price": 2.68
+  },
+  {
+    "name": "ancient grain salad",
     "category": "Freezer",
     "unit": "cs",
-    "price": 49.74
+    "price": 44.09
+  },
+  {
+    "name": "andouille sausage",
+    "category": "Freezer",
+    "unit": "lb",
+    "price": 4.75
+  },
+  {
+    "name": "anson mills product",
+    "category": "Freezer",
+    "unit": "lb",
+    "price": 7.5
   },
   {
     "name": "avocado pulp",
@@ -1608,10 +930,16 @@
     "price": 15.49
   },
   {
-    "name": "bread (amoroso roll)",
+    "name": "bread (Brioche HB bun)",
     "category": "Freezer",
     "unit": "bag",
-    "price": 3.05
+    "price": 8.75
+  },
+  {
+    "name": "bread (GF loaf)",
+    "category": "Freezer",
+    "unit": "bag",
+    "price": 5.59
   },
   {
     "name": "bread (bagel)",
@@ -1626,24 +954,6 @@
     "price": 43.59
   },
   {
-    "name": "bread (Brioche HB bun)",
-    "category": "Freezer",
-    "unit": "bag",
-    "price": 8.75
-  },
-  {
-    "name": "bread (brioche loaf)",
-    "category": "Freezer",
-    "unit": "ea",
-    "price": 6.75
-  },
-  {
-    "name": "bread (TH burger bun)",
-    "category": "Freezer",
-    "unit": "pack",
-    "price": 5.4
-  },
-  {
     "name": "bread (cranberry/ walnut)",
     "category": "Freezer",
     "unit": "ea",
@@ -1654,12 +964,6 @@
     "category": "Freezer",
     "unit": "cs",
     "price": 142.67
-  },
-  {
-    "name": "Bread (english muff)",
-    "category": "Freezer",
-    "unit": "pack",
-    "price": 3.13
   },
   {
     "name": "bread (flatbread)",
@@ -1680,24 +984,6 @@
     "price": 5.75
   },
   {
-    "name": "bread (GF loaf)",
-    "category": "Freezer",
-    "unit": "bag",
-    "price": 5.59
-  },
-  {
-    "name": "bread (hoagie roll)",
-    "category": "Freezer",
-    "unit": "bag",
-    "price": 3.32
-  },
-  {
-    "name": "bread (kings hawaiian)",
-    "category": "Freezer",
-    "unit": "bag",
-    "price": 6.34
-  },
-  {
     "name": "bread (naan)",
     "category": "Freezer",
     "unit": "bag",
@@ -1710,40 +996,16 @@
     "price": 2.38
   },
   {
-    "name": "bread (potato bun)",
-    "category": "Freezer",
-    "unit": "cs",
-    "price": 21.59
-  },
-  {
-    "name": "bread (pretzel roll)",
-    "category": "Freezer",
-    "unit": "cs",
-    "price": 40.49
-  },
-  {
     "name": "bread (rye)",
     "category": "Freezer",
     "unit": "pack",
     "price": 5.25
   },
   {
-    "name": "bread (slider bun)",
-    "category": "Freezer",
-    "unit": "pack",
-    "price": 2.81
-  },
-  {
     "name": "bread (sourdough boule)",
     "category": "Freezer",
     "unit": "ea",
     "price": 1.52
-  },
-  {
-    "name": "bread (split top)",
-    "category": "Freezer",
-    "unit": "pack",
-    "price": 4.0
   },
   {
     "name": "bread (wheat roll dough)",
@@ -1770,36 +1032,6 @@
     "price": 18.56
   },
   {
-    "name": "burgers(beyond)",
-    "category": "Freezer",
-    "unit": "cs",
-    "price": 77.76
-  },
-  {
-    "name": "carrot (frozen coins)",
-    "category": "Freezer",
-    "unit": "lb",
-    "price": 1.09
-  },
-  {
-    "name": "carrot (frozen diced)",
-    "category": "Freezer",
-    "unit": "lb",
-    "price": 0.99
-  },
-  {
-    "name": "celery (frozen diced)",
-    "category": "Freezer",
-    "unit": "lb",
-    "price": 1.48
-  },
-  {
-    "name": "chicken (popcorn)",
-    "category": "Freezer",
-    "unit": "bag",
-    "price": 14.4
-  },
-  {
     "name": "chicken (tenders)",
     "category": "Freezer",
     "unit": "bag",
@@ -1810,18 +1042,6 @@
     "category": "Freezer",
     "unit": "lb",
     "price": 3.38
-  },
-  {
-    "name": "chili (teehouse)",
-    "category": "Freezer",
-    "unit": "tub",
-    "price": 26.0
-  },
-  {
-    "name": "chocolate tulip cups",
-    "category": "Freezer",
-    "unit": "case",
-    "price": 153.24
   },
   {
     "name": "cookies (regulars)",
@@ -1836,76 +1056,16 @@
     "price": 1.8
   },
   {
-    "name": "corn rib",
-    "category": "Freezer",
-    "unit": "bag",
-    "price": 15.47
-  },
-  {
     "name": "danish",
     "category": "Freezer",
     "unit": "case",
     "price": 56.78
   },
   {
-    "name": "dessert ( cupcake mini)",
-    "category": "Freezer",
-    "unit": "flat",
-    "price": 36.42
-  },
-  {
-    "name": "dessert (apple crumb)",
-    "category": "Freezer",
-    "unit": "ea",
-    "price": 17.3
-  },
-  {
-    "name": "dessert (banana cream)",
-    "category": "Freezer",
-    "unit": "ea",
-    "price": 6.23
-  },
-  {
-    "name": "dessert (blue lemon cheese)",
-    "category": "Freezer",
-    "unit": "ea",
-    "price": 52.31
-  },
-  {
     "name": "dessert (bomba)",
     "category": "Freezer",
     "unit": "ea",
     "price": 3.15
-  },
-  {
-    "name": "dessert (boston cream)",
-    "category": "Freezer",
-    "unit": "ea",
-    "price": 7.46
-  },
-  {
-    "name": "dessert (bourbon pecan )",
-    "category": "Freezer",
-    "unit": "ea",
-    "price": 43.85
-  },
-  {
-    "name": "dessert (brownie)",
-    "category": "Freezer",
-    "unit": "ea",
-    "price": 13.76
-  },
-  {
-    "name": "dessert (carrot)",
-    "category": "Freezer",
-    "unit": "ea",
-    "price": 17.08
-  },
-  {
-    "name": "dessert (cheesecake minis)",
-    "category": "Freezer",
-    "unit": "flat",
-    "price": 30.55
   },
   {
     "name": "dessert (choc bundt)",
@@ -1920,34 +1080,10 @@
     "price": 34.47
   },
   {
-    "name": "dessert (choc meringue)",
-    "category": "Freezer",
-    "unit": "ea",
-    "price": 9.32
-  },
-  {
-    "name": "dessert (choc mousse cups)",
-    "category": "Freezer",
-    "unit": "flat",
-    "price": 82.54
-  },
-  {
-    "name": "dessert (escalloped apples)",
-    "category": "Freezer",
-    "unit": "tray",
-    "price": 16.72
-  },
-  {
     "name": "dessert (gelato)",
     "category": "Freezer",
     "unit": "tub",
     "price": 49.4
-  },
-  {
-    "name": "dessrt (hazelnut strip)",
-    "category": "Freezer",
-    "unit": "ea",
-    "price": 26.74
   },
   {
     "name": "dessert (ice cream (chocolate))",
@@ -1956,124 +1092,16 @@
     "price": 25.72
   },
   {
-    "name": "dessert (ice cream cone)",
-    "category": "Freezer",
-    "unit": "cs",
-    "price": 41.07
-  },
-  {
-    "name": "dessert (ice cream (Specialty))",
-    "category": "Freezer",
-    "unit": "tub",
-    "price": 6.0
-  },
-  {
     "name": "dessert (ice cream (vanilla))",
     "category": "Freezer",
     "unit": "ea",
     "price": 52.24
   },
   {
-    "name": "dessert (key lime pie)",
-    "category": "Freezer",
-    "unit": "ea",
-    "price": 2.18
-  },
-  {
-    "name": "dessert (lemon bar)",
-    "category": "Freezer",
-    "unit": "ea",
-    "price": 17.68
-  },
-  {
-    "name": "dessert (lemon meringue)",
-    "category": "Freezer",
-    "unit": "ea",
-    "price": 8.99
-  },
-  {
-    "name": "dessert (Macaroons)",
-    "category": "Freezer",
-    "unit": "cs",
-    "price": 125.0
-  },
-  {
-    "name": "dessert (peanut butter pie)",
-    "category": "Freezer",
-    "unit": "ea",
-    "price": 46.07
-  },
-  {
-    "name": "dessert (petit fours)",
-    "category": "Freezer",
-    "unit": "cs",
-    "price": 113.0
-  },
-  {
-    "name": "dessert (pistachio riccotta)",
-    "category": "Freezer",
-    "unit": "ea",
-    "price": 45.54
-  },
-  {
-    "name": "dessert (pumpk pie)",
-    "category": "Freezer",
-    "unit": "ea",
-    "price": 7.61
-  },
-  {
     "name": "dessert (red velvet)",
     "category": "Freezer",
     "unit": "ea",
     "price": 25.59
-  },
-  {
-    "name": "dessert (strawberry cheese)",
-    "category": "Freezer",
-    "unit": "ea",
-    "price": 42.17
-  },
-  {
-    "name": "dessert ( strawberry strip)",
-    "category": "Freezer",
-    "unit": "ea",
-    "price": 26.88
-  },
-  {
-    "name": "dessert (tiaramisu)",
-    "category": "Freezer",
-    "unit": "ea",
-    "price": 36.16
-  },
-  {
-    "name": "dessert (triple mousse)",
-    "category": "Freezer",
-    "unit": "ea",
-    "price": 2.32
-  },
-  {
-    "name": "dessert (verrrines-mini)",
-    "category": "Freezer",
-    "unit": "cs",
-    "price": 165.08
-  },
-  {
-    "name": "Edamame",
-    "category": "Freezer",
-    "unit": "bag",
-    "price": 5.68
-  },
-  {
-    "name": "Egg patties IQF",
-    "category": "Freezer",
-    "unit": "cs",
-    "price": 45.0
-  },
-  {
-    "name": "Egg white",
-    "category": "Freezer",
-    "unit": "ea",
-    "price": 12.0
   },
   {
     "name": "fries (green bean)",
@@ -2094,34 +1122,10 @@
     "price": 15.16
   },
   {
-    "name": "fries (tots)",
-    "category": "Freezer",
-    "unit": "bag",
-    "price": 9.59
-  },
-  {
-    "name": "fries (wedges)",
-    "category": "Freezer",
-    "unit": "bag",
-    "price": 6.05
-  },
-  {
     "name": "green beans frozen",
     "category": "Freezer",
     "unit": "lb",
     "price": 1.21
-  },
-  {
-    "name": "hot dog mini kit",
-    "category": "Freezer",
-    "unit": "cs",
-    "price": 35.77
-  },
-  {
-    "name": "hot dog-6/1",
-    "category": "Freezer",
-    "unit": "cs",
-    "price": 32.11
   },
   {
     "name": "hound ears pie",
@@ -2130,34 +1134,10 @@
     "price": 15.0
   },
   {
-    "name": "hushpuppy",
-    "category": "Freezer",
-    "unit": "cs",
-    "price": 22.18
-  },
-  {
-    "name": "fava bean",
-    "category": "Freezer",
-    "unit": "lb",
-    "price": 3.17
-  },
-  {
-    "name": "mango- diced iqf",
-    "category": "Freezer",
-    "unit": "lb",
-    "price": 3.13
-  },
-  {
     "name": "miso",
     "category": "Freezer",
     "unit": "ea",
     "price": 10.0
-  },
-  {
-    "name": "Mixed Berries",
-    "category": "Freezer",
-    "unit": "lb",
-    "price": 3.97
   },
   {
     "name": "muffins (assort)",
@@ -2172,40 +1152,10 @@
     "price": 35.29
   },
   {
-    "name": "Okra",
-    "category": "Freezer",
-    "unit": "lb",
-    "price": 1.25
-  },
-  {
-    "name": "Onion (diced frozen)",
-    "category": "Freezer",
-    "unit": "lb",
-    "price": 1.75
-  },
-  {
     "name": "onion rings",
     "category": "Freezer",
     "unit": "bag",
     "price": 8.89
-  },
-  {
-    "name": "oyster mushrooms",
-    "category": "Freezer",
-    "unit": "lb",
-    "price": 20.0
-  },
-  {
-    "name": "pasta (sheets)",
-    "category": "Freezer",
-    "unit": "cs",
-    "price": 20.45
-  },
-  {
-    "name": "peas",
-    "category": "Freezer",
-    "unit": "lb",
-    "price": 1.41
   },
   {
     "name": "phyllo shells",
@@ -2220,28 +1170,10 @@
     "price": 1.25
   },
   {
-    "name": "pineapple - diced",
-    "category": "Freezer",
-    "unit": "lb",
-    "price": 3.49
-  },
-  {
-    "name": "potato (hashbrowns, teehouse)",
-    "category": "Freezer",
-    "unit": "bag",
-    "price": 12.7
-  },
-  {
     "name": "puff pastry",
     "category": "Freezer",
     "unit": "ea",
     "price": 1.95
-  },
-  {
-    "name": "ancient grain salad",
-    "category": "Freezer",
-    "unit": "cs",
-    "price": 44.09
   },
   {
     "name": "ramp",
@@ -2274,12 +1206,6 @@
     "price": 3.5
   },
   {
-    "name": "sausage(precooked)",
-    "category": "Freezer",
-    "unit": "lb",
-    "price": 3.55
-  },
-  {
     "name": "sausage-patty",
     "category": "Freezer",
     "unit": "cs",
@@ -2290,12 +1216,6 @@
     "category": "Freezer",
     "unit": "cs",
     "price": 85.01
-  },
-  {
-    "name": "sorbets",
-    "category": "Freezer",
-    "unit": "ea",
-    "price": 7.0
   },
   {
     "name": "soups-bulk",
@@ -2316,42 +1236,6 @@
     "price": 3.0
   },
   {
-    "name": "tortellini",
-    "category": "Freezer",
-    "unit": "cs",
-    "price": 31.51
-  },
-  {
-    "name": "turkey (whole)",
-    "category": "Freezer",
-    "unit": "lb",
-    "price": 2.51
-  },
-  {
-    "name": "veal meatloaf",
-    "category": "Freezer",
-    "unit": "lb",
-    "price": 6.25
-  },
-  {
-    "name": "winter Casseroles",
-    "category": "Freezer",
-    "unit": "ea",
-    "price": 10.0
-  },
-  {
-    "name": "winter Soups",
-    "category": "Freezer",
-    "unit": "qt",
-    "price": 8.0
-  },
-  {
-    "name": "acqua panna",
-    "category": "BAR STORAGE ROOM",
-    "unit": "ea",
-    "price": 2.11
-  },
-  {
     "name": "Asheville Tea big box",
     "category": "BAR STORAGE ROOM",
     "unit": "box",
@@ -2364,22 +1248,34 @@
     "price": 7.0
   },
   {
-    "name": "cape cod chips",
+    "name": "Soda Boxes",
     "category": "BAR STORAGE ROOM",
-    "unit": "cs",
-    "price": 28.38
+    "unit": "ea",
+    "price": 118.64
   },
   {
-    "name": "capri sun",
+    "name": "bttl sm grey poupon",
     "category": "BAR STORAGE ROOM",
-    "unit": "box",
-    "price": 4.82
+    "unit": "ea",
+    "price": 3.35
   },
   {
-    "name": "carolina kettle chip",
+    "name": "bttl sm ketchup",
     "category": "BAR STORAGE ROOM",
-    "unit": "cs",
-    "price": 19.15
+    "unit": "ea",
+    "price": 1.58
+  },
+  {
+    "name": "bttl sm mayo",
+    "category": "BAR STORAGE ROOM",
+    "unit": "ea",
+    "price": 4.57
+  },
+  {
+    "name": "bttl sm mustard",
+    "category": "BAR STORAGE ROOM",
+    "unit": "ea",
+    "price": 1.26
   },
   {
     "name": "cheerwine bottle",
@@ -2418,34 +1314,16 @@
     "price": 28.56
   },
   {
-    "name": "gatorade",
-    "category": "BAR STORAGE ROOM",
-    "unit": "ea",
-    "price": 0.95
-  },
-  {
     "name": "granola bars",
     "category": "BAR STORAGE ROOM",
     "unit": "ea",
     "price": 0.41
   },
   {
-    "name": "bttl sm grey poupon",
-    "category": "BAR STORAGE ROOM",
-    "unit": "ea",
-    "price": 3.35
-  },
-  {
     "name": "hot cocoa",
     "category": "BAR STORAGE ROOM",
     "unit": "box",
     "price": 6.51
-  },
-  {
-    "name": "Illa coffee",
-    "category": "BAR STORAGE ROOM",
-    "unit": "lb",
-    "price": 16.5
   },
   {
     "name": "juice ( orange)",
@@ -2460,40 +1338,28 @@
     "price": 0.95
   },
   {
-    "name": "juice (grape)",
-    "category": "BAR STORAGE ROOM",
-    "unit": "ea",
-    "price": 1.0
-  },
-  {
     "name": "pc- guildens",
     "category": "BAR STORAGE ROOM",
     "unit": "cs",
     "price": 27.12
   },
   {
-    "name": "bttl sm mayo",
+    "name": "pc- horsey",
     "category": "BAR STORAGE ROOM",
-    "unit": "ea",
-    "price": 4.57
-  },
-  {
-    "name": "bttl sm ketchup",
-    "category": "BAR STORAGE ROOM",
-    "unit": "ea",
-    "price": 1.58
-  },
-  {
-    "name": "bttl sm mustard",
-    "category": "BAR STORAGE ROOM",
-    "unit": "ea",
-    "price": 1.26
+    "unit": "cs",
+    "price": 24.0
   },
   {
     "name": "pc- ketchup",
     "category": "BAR STORAGE ROOM",
     "unit": "cs",
     "price": 29.08
+  },
+  {
+    "name": "pc- malt vinegar",
+    "category": "BAR STORAGE ROOM",
+    "unit": "cs",
+    "price": 18.91
   },
   {
     "name": "pc- mayo",
@@ -2508,18 +1374,6 @@
     "price": 11.92
   },
   {
-    "name": "pc- malt vinegar",
-    "category": "BAR STORAGE ROOM",
-    "unit": "cs",
-    "price": 18.91
-  },
-  {
-    "name": "pc- horsey",
-    "category": "BAR STORAGE ROOM",
-    "unit": "cs",
-    "price": 24.0
-  },
-  {
     "name": "platescaper",
     "category": "BAR STORAGE ROOM",
     "unit": "ea",
@@ -2530,12 +1384,6 @@
     "category": "BAR STORAGE ROOM",
     "unit": "ea",
     "price": 0.9
-  },
-  {
-    "name": "Soda Boxes",
-    "category": "BAR STORAGE ROOM",
-    "unit": "ea",
-    "price": 118.64
   },
   {
     "name": "soda cans (all)",
@@ -2586,12 +1434,6 @@
     "price": 8.0
   },
   {
-    "name": "A-1 gallon",
-    "category": "DRY STORAGE",
-    "unit": "ea",
-    "price": 28.75
-  },
-  {
     "name": "A1 sauce",
     "category": "DRY STORAGE",
     "unit": "ea",
@@ -2602,6 +1444,180 @@
     "category": "DRY STORAGE",
     "unit": "ea",
     "price": 5.17
+  },
+  {
+    "name": "BBQ sauce",
+    "category": "DRY STORAGE",
+    "unit": "gallon",
+    "price": 16.75
+  },
+  {
+    "name": "Black garlic puree",
+    "category": "DRY STORAGE",
+    "unit": "each",
+    "price": 11.22
+  },
+  {
+    "name": "Brownie mix",
+    "category": "DRY STORAGE",
+    "unit": "ea",
+    "price": 25.14
+  },
+  {
+    "name": "Cake mix",
+    "category": "DRY STORAGE",
+    "unit": "box",
+    "price": 12.0
+  },
+  {
+    "name": "Cashews",
+    "category": "DRY STORAGE",
+    "unit": "lb",
+    "price": 8.75
+  },
+  {
+    "name": "Currant",
+    "category": "DRY STORAGE",
+    "unit": "pounds",
+    "price": 5.71
+  },
+  {
+    "name": "Dates",
+    "category": "DRY STORAGE",
+    "unit": "pounds",
+    "price": 8.43
+  },
+  {
+    "name": "Duke's",
+    "category": "DRY STORAGE",
+    "unit": "gal",
+    "price": 20.38
+  },
+  {
+    "name": "Franks-small",
+    "category": "DRY STORAGE",
+    "unit": "ea",
+    "price": 0.79
+  },
+  {
+    "name": "Garbonzo bean",
+    "category": "DRY STORAGE",
+    "unit": "#10",
+    "price": 5.81
+  },
+  {
+    "name": "German chocolate",
+    "category": "DRY STORAGE",
+    "unit": "each",
+    "price": 4.9
+  },
+  {
+    "name": "Jaimaican jerk sauce",
+    "category": "DRY STORAGE",
+    "unit": "ea",
+    "price": 14.0
+  },
+  {
+    "name": "Kind bar",
+    "category": "DRY STORAGE",
+    "unit": "ea",
+    "price": 1.25
+  },
+  {
+    "name": "Oreo cookies",
+    "category": "DRY STORAGE",
+    "unit": "boxes",
+    "price": 20.59
+  },
+  {
+    "name": "Oyster sauce",
+    "category": "DRY STORAGE",
+    "unit": "each",
+    "price": 9.12
+  },
+  {
+    "name": "Pasta (cavatoppi)",
+    "category": "DRY STORAGE",
+    "unit": "lb",
+    "price": 2.5
+  },
+  {
+    "name": "Pasta (egg noodle)",
+    "category": "DRY STORAGE",
+    "unit": "lb",
+    "price": 0.9
+  },
+  {
+    "name": "Pasta (gluten free)",
+    "category": "DRY STORAGE",
+    "unit": "lb",
+    "price": 4.25
+  },
+  {
+    "name": "Shio koji",
+    "category": "DRY STORAGE",
+    "unit": "each",
+    "price": 56.99
+  },
+  {
+    "name": "Sorgum",
+    "category": "DRY STORAGE",
+    "unit": "ea",
+    "price": 45.0
+  },
+  {
+    "name": "Tabasco small",
+    "category": "DRY STORAGE",
+    "unit": "ea",
+    "price": 2.25
+  },
+  {
+    "name": "Tahini",
+    "category": "DRY STORAGE",
+    "unit": "ea",
+    "price": 6.45
+  },
+  {
+    "name": "Tapioca maltodextrin",
+    "category": "DRY STORAGE",
+    "unit": "pounds",
+    "price": 39.77
+  },
+  {
+    "name": "Tomato (Diced)",
+    "category": "DRY STORAGE",
+    "unit": "#10",
+    "price": 4.72
+  },
+  {
+    "name": "Tomato (pasta sauce)",
+    "category": "DRY STORAGE",
+    "unit": "#10",
+    "price": 7.95
+  },
+  {
+    "name": "V8- large",
+    "category": "DRY STORAGE",
+    "unit": "ea",
+    "price": 5.75
+  },
+  {
+    "name": "Yeast",
+    "category": "DRY STORAGE",
+    "unit": "bag",
+    "price": 12.5
+  },
+  {
+    "name": "Yuzu kosho",
+    "category": "DRY STORAGE",
+    "unit": "each",
+    "price": 9.99
+  },
+  {
+    "name": "Yuzu syrup",
+    "category": "DRY STORAGE",
+    "unit": "each",
+    "price": 17.99
   },
   {
     "name": "almond flour",
@@ -2646,28 +1662,10 @@
     "price": 2.83
   },
   {
-    "name": "baby corn",
-    "category": "DRY STORAGE",
-    "unit": "#10",
-    "price": 9.18
-  },
-  {
     "name": "baked beans",
     "category": "DRY STORAGE",
     "unit": "#10",
     "price": 8.82
-  },
-  {
-    "name": "baking powder",
-    "category": "DRY STORAGE",
-    "unit": "tub",
-    "price": 15.94
-  },
-  {
-    "name": "baking soda",
-    "category": "DRY STORAGE",
-    "unit": "ea",
-    "price": 1.48
   },
   {
     "name": "balsamic glaze",
@@ -2676,22 +1674,10 @@
     "price": 6.98
   },
   {
-    "name": "BBQ sauce",
-    "category": "DRY STORAGE",
-    "unit": "gallon",
-    "price": 16.75
-  },
-  {
     "name": "biscuit mix",
     "category": "DRY STORAGE",
     "unit": "bag",
     "price": 12.5
-  },
-  {
-    "name": "bisquik",
-    "category": "DRY STORAGE",
-    "unit": "ea",
-    "price": 4.25
   },
   {
     "name": "bittersweet block",
@@ -2706,46 +1692,10 @@
     "price": 4.51
   },
   {
-    "name": "Brownie mix",
-    "category": "DRY STORAGE",
-    "unit": "ea",
-    "price": 25.14
-  },
-  {
-    "name": "Cake mix",
-    "category": "DRY STORAGE",
-    "unit": "box",
-    "price": 12.0
-  },
-  {
-    "name": "Candy (assort)",
-    "category": "DRY STORAGE",
-    "unit": "ea",
-    "price": 1.07
-  },
-  {
-    "name": "canellini beans",
-    "category": "DRY STORAGE",
-    "unit": "lb",
-    "price": 2.09
-  },
-  {
     "name": "capers",
     "category": "DRY STORAGE",
     "unit": "ea",
     "price": 14.75
-  },
-  {
-    "name": "Cashews",
-    "category": "DRY STORAGE",
-    "unit": "lb",
-    "price": 8.75
-  },
-  {
-    "name": "cheese wiz",
-    "category": "DRY STORAGE",
-    "unit": "bag",
-    "price": 13.71
   },
   {
     "name": "chipotle peppers",
@@ -2778,24 +1728,6 @@
     "price": 2.37
   },
   {
-    "name": "coco lopez",
-    "category": "DRY STORAGE",
-    "unit": "ea",
-    "price": 2.75
-  },
-  {
-    "name": "cocoa powder",
-    "category": "DRY STORAGE",
-    "unit": "lb",
-    "price": 5.81
-  },
-  {
-    "name": "coconut milk",
-    "category": "DRY STORAGE",
-    "unit": "#10",
-    "price": 12.75
-  },
-  {
     "name": "condensed milk",
     "category": "DRY STORAGE",
     "unit": "ea",
@@ -2804,7 +1736,7 @@
   {
     "name": "corn starch",
     "category": "DRY STORAGE",
-    "unit": 16,
+    "unit": "16",
     "price": 0.76
   },
   {
@@ -2820,34 +1752,10 @@
     "price": 10.94
   },
   {
-    "name": "cornbread mix",
-    "category": "DRY STORAGE",
-    "unit": "box",
-    "price": 8.15
-  },
-  {
-    "name": "cornichon pickle",
-    "category": "DRY STORAGE",
-    "unit": "can",
-    "price": 18.32
-  },
-  {
-    "name": "couc cous",
-    "category": "DRY STORAGE",
-    "unit": "lb",
-    "price": 2.53
-  },
-  {
     "name": "crackers (assorted)",
     "category": "DRY STORAGE",
     "unit": "box",
     "price": 8.78
-  },
-  {
-    "name": "Cranberry sauce",
-    "category": "DRY STORAGE",
-    "unit": "ea",
-    "price": 2.0
   },
   {
     "name": "cream of chicken",
@@ -2856,22 +1764,10 @@
     "price": 4.62
   },
   {
-    "name": "Crispy onions",
-    "category": "DRY STORAGE",
-    "unit": "ea",
-    "price": 4.75
-  },
-  {
     "name": "crouton",
     "category": "DRY STORAGE",
     "unit": "bag",
     "price": 6.58
-  },
-  {
-    "name": "crushed saltines",
-    "category": "DRY STORAGE",
-    "unit": "bag",
-    "price": 5.49
   },
   {
     "name": "curry paste",
@@ -2880,52 +1776,10 @@
     "price": 8.68
   },
   {
-    "name": "dressing (italian)",
-    "category": "DRY STORAGE",
-    "unit": "gallon",
-    "price": 15.75
-  },
-  {
-    "name": "dressing(Balsamic)",
-    "category": "DRY STORAGE",
-    "unit": "gallon",
-    "price": 10.18
-  },
-  {
-    "name": "dried apricots",
-    "category": "DRY STORAGE",
-    "unit": "lb",
-    "price": 5.85
-  },
-  {
-    "name": "dried blueberries",
-    "category": "DRY STORAGE",
-    "unit": "lb",
-    "price": 5.75
-  },
-  {
-    "name": "dried cherries",
-    "category": "DRY STORAGE",
-    "unit": "5# cs",
-    "price": 39.0
-  },
-  {
     "name": "dried cranberries",
     "category": "DRY STORAGE",
     "unit": "lb",
     "price": 2.22
-  },
-  {
-    "name": "dried figs",
-    "category": "DRY STORAGE",
-    "unit": "lb",
-    "price": 7.25
-  },
-  {
-    "name": "Duke's",
-    "category": "DRY STORAGE",
-    "unit": "gal",
-    "price": 20.38
   },
   {
     "name": "enchilada sauce",
@@ -2940,46 +1794,16 @@
     "price": 64.98
   },
   {
-    "name": "farro",
-    "category": "DRY STORAGE",
-    "unit": "lb",
-    "price": 5.58
-  },
-  {
     "name": "fish sauce",
     "category": "DRY STORAGE",
     "unit": "ea",
     "price": 21.0
   },
   {
-    "name": "flour gf",
-    "category": "DRY STORAGE",
-    "unit": "lb",
-    "price": 3.38
-  },
-  {
-    "name": "Franks",
-    "category": "DRY STORAGE",
-    "unit": "gal",
-    "price": 12.15
-  },
-  {
-    "name": "Franks-small",
-    "category": "DRY STORAGE",
-    "unit": "ea",
-    "price": 0.79
-  },
-  {
     "name": "fudge",
     "category": "DRY STORAGE",
     "unit": "#10",
     "price": 15.24
-  },
-  {
-    "name": "Garbonzo bean",
-    "category": "DRY STORAGE",
-    "unit": "#10",
-    "price": 5.81
   },
   {
     "name": "gleezy sauce",
@@ -2992,18 +1816,6 @@
     "category": "DRY STORAGE",
     "unit": "lb",
     "price": 2.5
-  },
-  {
-    "name": "grape jelly",
-    "category": "DRY STORAGE",
-    "unit": "#10 can",
-    "price": 13.65
-  },
-  {
-    "name": "green peppercorns",
-    "category": "DRY STORAGE",
-    "unit": "ea",
-    "price": 4.01
   },
   {
     "name": "grits- blue",
@@ -3036,36 +1848,6 @@
     "price": 3.34
   },
   {
-    "name": "hoisin sauce",
-    "category": "DRY STORAGE",
-    "unit": "ea",
-    "price": 22.0
-  },
-  {
-    "name": "hominy",
-    "category": "DRY STORAGE",
-    "unit": "can",
-    "price": 6.49
-  },
-  {
-    "name": "honey",
-    "category": "DRY STORAGE",
-    "unit": "jar",
-    "price": 15.0
-  },
-  {
-    "name": "icing",
-    "category": "DRY STORAGE",
-    "unit": "cs",
-    "price": 57.53
-  },
-  {
-    "name": "Jaimaican jerk sauce",
-    "category": "DRY STORAGE",
-    "unit": "ea",
-    "price": 14.0
-  },
-  {
     "name": "jalapeno",
     "category": "DRY STORAGE",
     "unit": "gallon",
@@ -3078,28 +1860,10 @@
     "price": 7.74
   },
   {
-    "name": "kidney beans (dried)",
-    "category": "DRY STORAGE",
-    "unit": "lb",
-    "price": 3.75
-  },
-  {
     "name": "kidney beans(#10)",
     "category": "DRY STORAGE",
     "unit": "can",
     "price": 5.35
-  },
-  {
-    "name": "Kind bar",
-    "category": "DRY STORAGE",
-    "unit": "ea",
-    "price": 1.25
-  },
-  {
-    "name": "lentils (black)",
-    "category": "DRY STORAGE",
-    "unit": "lb",
-    "price": 4.75
   },
   {
     "name": "liquid smoke",
@@ -3120,40 +1884,16 @@
     "price": 41.01
   },
   {
-    "name": "maple syrup (imitate)",
-    "category": "DRY STORAGE",
-    "unit": "ea",
-    "price": 13.0
-  },
-  {
     "name": "marshmallow",
     "category": "DRY STORAGE",
     "unit": "bag",
     "price": 1.7
   },
   {
-    "name": "masa flour",
-    "category": "DRY STORAGE",
-    "unit": "lb",
-    "price": 1.31
-  },
-  {
-    "name": "mash taters(instant)",
-    "category": "DRY STORAGE",
-    "unit": "bag",
-    "price": 8.25
-  },
-  {
     "name": "meringue powder",
     "category": "DRY STORAGE",
     "unit": "lb",
     "price": 7.5
-  },
-  {
-    "name": "mojo marinade",
-    "category": "DRY STORAGE",
-    "unit": "ea",
-    "price": 5.75
   },
   {
     "name": "molasses",
@@ -3168,34 +1908,16 @@
     "price": 20.3
   },
   {
-    "name": "mustard grain",
-    "category": "DRY STORAGE",
-    "unit": "gal",
-    "price": 37.5
-  },
-  {
     "name": "mustard yellow",
     "category": "DRY STORAGE",
     "unit": "gal",
     "price": 5.96
   },
   {
-    "name": "Nilla wafers",
-    "category": "DRY STORAGE",
-    "unit": "pack",
-    "price": 6.0
-  },
-  {
     "name": "nori",
     "category": "DRY STORAGE",
     "unit": "pack",
     "price": 24.11
-  },
-  {
-    "name": "Oat bran",
-    "category": "DRY STORAGE",
-    "unit": "lb",
-    "price": 5.75
   },
   {
     "name": "oil -EVOO",
@@ -3222,18 +1944,6 @@
     "price": 28.07
   },
   {
-    "name": "olive - castelvetrano",
-    "category": "DRY STORAGE",
-    "unit": "lb",
-    "price": 3.46
-  },
-  {
-    "name": "olive-black",
-    "category": "DRY STORAGE",
-    "unit": "#10",
-    "price": 8.4
-  },
-  {
     "name": "onion soup mix",
     "category": "DRY STORAGE",
     "unit": "ea",
@@ -3246,46 +1956,10 @@
     "price": 9.58
   },
   {
-    "name": "pancake mix",
-    "category": "DRY STORAGE",
-    "unit": "ea",
-    "price": 2.0
-  },
-  {
-    "name": "pasta (angel hair)",
-    "category": "DRY STORAGE",
-    "unit": "lb",
-    "price": 1.2
-  },
-  {
-    "name": "Pasta (bucatini)",
-    "category": "DRY STORAGE",
-    "unit": "lb",
-    "price": 3.78
-  },
-  {
-    "name": "Pasta (cavatoppi)",
-    "category": "DRY STORAGE",
-    "unit": "lb",
-    "price": 2.5
-  },
-  {
-    "name": "Pasta (egg noodle)",
-    "category": "DRY STORAGE",
-    "unit": "lb",
-    "price": 0.9
-  },
-  {
     "name": "pasta (fettucine)",
     "category": "DRY STORAGE",
     "unit": "lb",
     "price": 2.81
-  },
-  {
-    "name": "Pasta (gluten free)",
-    "category": "DRY STORAGE",
-    "unit": "lb",
-    "price": 4.25
   },
   {
     "name": "pasta (lasagna)",
@@ -3300,24 +1974,6 @@
     "price": 2.03
   },
   {
-    "name": "pasta (macaroni)",
-    "category": "DRY STORAGE",
-    "unit": "lb",
-    "price": 1.16
-  },
-  {
-    "name": "pasta (noodle-rice)",
-    "category": "DRY STORAGE",
-    "unit": "pack",
-    "price": 2.65
-  },
-  {
-    "name": "pasta (orzo)",
-    "category": "DRY STORAGE",
-    "unit": "lb",
-    "price": 3.38
-  },
-  {
     "name": "pasta (penne)",
     "category": "DRY STORAGE",
     "unit": "lb",
@@ -3330,34 +1986,10 @@
     "price": 1.5
   },
   {
-    "name": "pasta (rotini)",
-    "category": "DRY STORAGE",
-    "unit": "lb",
-    "price": 2.58
-  },
-  {
-    "name": "pasta (spagehtti)",
-    "category": "DRY STORAGE",
-    "unit": "lb",
-    "price": 2.65
-  },
-  {
     "name": "pasta (udon)",
     "category": "DRY STORAGE",
     "unit": "ea",
     "price": 2.71
-  },
-  {
-    "name": "pasta (ziti)",
-    "category": "DRY STORAGE",
-    "unit": "lb",
-    "price": 1.25
-  },
-  {
-    "name": "peanut butter",
-    "category": "DRY STORAGE",
-    "unit": "ea",
-    "price": 18.88
   },
   {
     "name": "pecans",
@@ -3366,22 +1998,10 @@
     "price": 8.75
   },
   {
-    "name": "peppadews",
-    "category": "DRY STORAGE",
-    "unit": "#10",
-    "price": 22.0
-  },
-  {
     "name": "pepper-banana",
     "category": "DRY STORAGE",
     "unit": "gallon",
     "price": 7.25
-  },
-  {
-    "name": "peppers-piquillo",
-    "category": "DRY STORAGE",
-    "unit": "can",
-    "price": 15.98
   },
   {
     "name": "peppers-roasted red",
@@ -3400,12 +2020,6 @@
     "category": "DRY STORAGE",
     "unit": "ea",
     "price": 4.75
-  },
-  {
-    "name": "pineapple tidbits",
-    "category": "DRY STORAGE",
-    "unit": "#10",
-    "price": 7.88
   },
   {
     "name": "pinenuts",
@@ -3438,30 +2052,6 @@
     "price": 2.27
   },
   {
-    "name": "pumpkin puree",
-    "category": "DRY STORAGE",
-    "unit": "can",
-    "price": 2.75
-  },
-  {
-    "name": "pumpkin seed",
-    "category": "DRY STORAGE",
-    "unit": "ea",
-    "price": 4.25
-  },
-  {
-    "name": "quaker oats",
-    "category": "DRY STORAGE",
-    "unit": "ea",
-    "price": 6.25
-  },
-  {
-    "name": "quinoa-dry",
-    "category": "DRY STORAGE",
-    "unit": "lb",
-    "price": 5.5
-  },
-  {
     "name": "raisins",
     "category": "DRY STORAGE",
     "unit": "lb",
@@ -3472,30 +2062,6 @@
     "category": "DRY STORAGE",
     "unit": "ea",
     "price": 2.75
-  },
-  {
-    "name": "red wheat berries",
-    "category": "DRY STORAGE",
-    "unit": "lb",
-    "price": 3.34
-  },
-  {
-    "name": "refried beans",
-    "category": "DRY STORAGE",
-    "unit": "#10",
-    "price": 4.93
-  },
-  {
-    "name": "relish",
-    "category": "DRY STORAGE",
-    "unit": "gal",
-    "price": 14.25
-  },
-  {
-    "name": "rice krispy treat",
-    "category": "DRY STORAGE",
-    "unit": "cs",
-    "price": 32.45
   },
   {
     "name": "rice-arborio (risotto)",
@@ -3516,40 +2082,10 @@
     "price": 6.48
   },
   {
-    "name": "rice-red",
-    "category": "DRY STORAGE",
-    "unit": "lb",
-    "price": 4.2
-  },
-  {
-    "name": "rice-jasmine",
-    "category": "DRY STORAGE",
-    "unit": "lb",
-    "price": 1.57
-  },
-  {
     "name": "rice-sushi",
     "category": "DRY STORAGE",
     "unit": "lb",
     "price": 0.97
-  },
-  {
-    "name": "rice-wild blend",
-    "category": "DRY STORAGE",
-    "unit": "box",
-    "price": 8.54
-  },
-  {
-    "name": "salsa",
-    "category": "DRY STORAGE",
-    "unit": "ea",
-    "price": 6.6
-  },
-  {
-    "name": "Salsa Verde",
-    "category": "DRY STORAGE",
-    "unit": "ea",
-    "price": 12.4
   },
   {
     "name": "salt(iodized)",
@@ -3564,42 +2100,6 @@
     "price": 1.73
   },
   {
-    "name": "saltine packs",
-    "category": "DRY STORAGE",
-    "unit": "box",
-    "price": 2.5
-  },
-  {
-    "name": "shortening",
-    "category": "DRY STORAGE",
-    "unit": "lb",
-    "price": 1.06
-  },
-  {
-    "name": "shredded coconut",
-    "category": "DRY STORAGE",
-    "unit": "lb",
-    "price": 3.75
-  },
-  {
-    "name": "slushy mix",
-    "category": "DRY STORAGE",
-    "unit": "gal",
-    "price": 15.49
-  },
-  {
-    "name": "Sorgum",
-    "category": "DRY STORAGE",
-    "unit": "ea",
-    "price": 45.0
-  },
-  {
-    "name": "split peas",
-    "category": "DRY STORAGE",
-    "unit": "lb",
-    "price": 0.91
-  },
-  {
     "name": "sprinkles",
     "category": "DRY STORAGE",
     "unit": "tub",
@@ -3610,18 +2110,6 @@
     "category": "DRY STORAGE",
     "unit": "ea",
     "price": 4.75
-  },
-  {
-    "name": "stuffing mix",
-    "category": "DRY STORAGE",
-    "unit": "bag",
-    "price": 7.15
-  },
-  {
-    "name": "sugar in raw",
-    "category": "DRY STORAGE",
-    "unit": "lb",
-    "price": 3.25
   },
   {
     "name": "sugar light brown",
@@ -3642,28 +2130,10 @@
     "price": 3.28
   },
   {
-    "name": "sweet chili sauce",
-    "category": "DRY STORAGE",
-    "unit": "ea",
-    "price": 4.38
-  },
-  {
     "name": "tabasco",
     "category": "DRY STORAGE",
     "unit": "ea",
     "price": 5.91
-  },
-  {
-    "name": "Tabasco small",
-    "category": "DRY STORAGE",
-    "unit": "ea",
-    "price": 2.25
-  },
-  {
-    "name": "Tahini",
-    "category": "DRY STORAGE",
-    "unit": "ea",
-    "price": 6.45
   },
   {
     "name": "tamari",
@@ -3690,22 +2160,16 @@
     "price": 1.06
   },
   {
-    "name": "Tomato (Diced)",
+    "name": "tomato (Sundried)",
     "category": "DRY STORAGE",
-    "unit": "#10",
-    "price": 4.72
+    "unit": "lb",
+    "price": 8.95
   },
   {
     "name": "tomato (oven roast)",
     "category": "DRY STORAGE",
     "unit": "can",
     "price": 30.73
-  },
-  {
-    "name": "Tomato (pasta sauce)",
-    "category": "DRY STORAGE",
-    "unit": "#10",
-    "price": 7.95
   },
   {
     "name": "tomato (paste)",
@@ -3718,12 +2182,6 @@
     "category": "DRY STORAGE",
     "unit": "#10",
     "price": 8.5
-  },
-  {
-    "name": "tomato (Sundried)",
-    "category": "DRY STORAGE",
-    "unit": "lb",
-    "price": 8.95
   },
   {
     "name": "tortilla - corn",
@@ -3748,12 +2206,6 @@
     "category": "DRY STORAGE",
     "unit": "ea",
     "price": 20.92
-  },
-  {
-    "name": "V8- large",
-    "category": "DRY STORAGE",
-    "unit": "ea",
-    "price": 5.75
   },
   {
     "name": "vinegar (balsamic)",
@@ -3822,6 +2274,12 @@
     "price": 7.25
   },
   {
+    "name": "wasabi powder bulk",
+    "category": "DRY STORAGE",
+    "unit": "pounds",
+    "price": 12.32
+  },
+  {
     "name": "water chestnut",
     "category": "DRY STORAGE",
     "unit": "ea",
@@ -3840,142 +2298,10 @@
     "price": 3.75
   },
   {
-    "name": "Yeast",
-    "category": "DRY STORAGE",
-    "unit": "bag",
-    "price": 12.5
-  },
-  {
-    "name": "amberjack",
+    "name": "Black cod",
     "category": "SEAFOOD",
-    "unit": "lb",
-    "price": 12.99
-  },
-  {
-    "name": "black bass",
-    "category": "SEAFOOD",
-    "unit": "lb",
-    "price": 22.0
-  },
-  {
-    "name": "baramundi",
-    "category": "SEAFOOD",
-    "unit": "lb",
-    "price": 26.0
-  },
-  {
-    "name": "calamari steaks",
-    "category": "SEAFOOD",
-    "unit": "lb",
-    "price": 4.51
-  },
-  {
-    "name": "calamari tubes &tent",
-    "category": "SEAFOOD",
-    "unit": "lb",
-    "price": 5.97
-  },
-  {
-    "name": "clam strips",
-    "category": "SEAFOOD",
-    "unit": "bag",
-    "price": 1.36
-  },
-  {
-    "name": "clams",
-    "category": "SEAFOOD",
-    "unit": "lb",
-    "price": 2.09
-  },
-  {
-    "name": "crab (cake mix)",
-    "category": "SEAFOOD",
-    "unit": "lb",
-    "price": 24.49
-  },
-  {
-    "name": "crab (lump)",
-    "category": "SEAFOOD",
-    "unit": "lb",
-    "price": 28.0
-  },
-  {
-    "name": "crab (jumbo lump)",
-    "category": "SEAFOOD",
-    "unit": "lb",
-    "price": 34.0
-  },
-  {
-    "name": "Crab (claw meat)",
-    "category": "SEAFOOD",
-    "unit": "lb",
-    "price": 6.5
-  },
-  {
-    "name": "crab (red hawaiian)",
-    "category": "SEAFOOD",
-    "unit": "lb",
-    "price": 38.95
-  },
-  {
-    "name": "crab (roe)",
-    "category": "SEAFOOD",
-    "unit": "lb",
-    "price": 10.25
-  },
-  {
-    "name": "crab (soft shell)",
-    "category": "SEAFOOD",
-    "unit": "ea",
-    "price": 2.97
-  },
-  {
-    "name": "crawfish",
-    "category": "SEAFOOD",
-    "unit": "lb",
-    "price": 18.0
-  },
-  {
-    "name": "dover sole",
-    "category": "SEAFOOD",
-    "unit": "lb",
-    "price": 15.93
-  },
-  {
-    "name": "flounder",
-    "category": "SEAFOOD",
-    "unit": "lb",
-    "price": 4.68
-  },
-  {
-    "name": "grouper",
-    "category": "SEAFOOD",
-    "unit": "lb",
-    "price": 26.32
-  },
-  {
-    "name": "Halibut",
-    "category": "SEAFOOD",
-    "unit": "lb",
-    "price": 29.25
-  },
-  {
-    "name": "Kampachi",
-    "category": "SEAFOOD",
-    "unit": "lb",
-    "price": 27.95
-  },
-  {
-    "name": "lobster (meat)",
-    "category": "SEAFOOD",
-    "unit": "lb",
-    "price": 32.0
-  },
-  {
-    "name": "lobster tail",
-    "category": "SEAFOOD",
-    "unit": "lb",
-    "price": 26.0
+    "unit": "pounds",
+    "price": 24.0
   },
   {
     "name": "Mahi",
@@ -3984,16 +2310,40 @@
     "price": 8.99
   },
   {
-    "name": "moonfish (opah)",
+    "name": "Smoked Salmon",
     "category": "SEAFOOD",
     "unit": "lb",
-    "price": 24.0
+    "price": 18.58
   },
   {
-    "name": "mussels",
+    "name": "Walu",
     "category": "SEAFOOD",
-    "unit": "bag",
-    "price": 30.0
+    "unit": "lb",
+    "price": 23.0
+  },
+  {
+    "name": "crab (cake mix)",
+    "category": "SEAFOOD",
+    "unit": "lb",
+    "price": 24.49
+  },
+  {
+    "name": "crab (jumbo lump)",
+    "category": "SEAFOOD",
+    "unit": "lb",
+    "price": 34.0
+  },
+  {
+    "name": "crab (soft shell)",
+    "category": "SEAFOOD",
+    "unit": "ea",
+    "price": 2.97
+  },
+  {
+    "name": "lobster tail",
+    "category": "SEAFOOD",
+    "unit": "lb",
+    "price": 26.0
   },
   {
     "name": "octopus (cooked)",
@@ -4002,22 +2352,10 @@
     "price": 19.51
   },
   {
-    "name": "ono",
-    "category": "SEAFOOD",
-    "unit": "lb",
-    "price": 26.95
-  },
-  {
     "name": "oysters (shucked)",
     "category": "SEAFOOD",
     "unit": "bucket",
     "price": 113.0
-  },
-  {
-    "name": "oysters(IQF Halfshell)",
-    "category": "SEAFOOD",
-    "unit": "flat",
-    "price": 21.77
   },
   {
     "name": "salmon",
@@ -4030,24 +2368,6 @@
     "category": "SEAFOOD",
     "unit": "lb",
     "price": 9.1
-  },
-  {
-    "name": "scallops (bay)",
-    "category": "SEAFOOD",
-    "unit": "lb",
-    "price": 7.57
-  },
-  {
-    "name": "scallops (u 10-20)",
-    "category": "SEAFOOD",
-    "unit": "lb",
-    "price": 28.0
-  },
-  {
-    "name": "Sea bass",
-    "category": "SEAFOOD",
-    "unit": "lb",
-    "price": 33.75
   },
   {
     "name": "shrimp (13-15)",
@@ -4068,24 +2388,6 @@
     "price": 2.79
   },
   {
-    "name": "shrimp (kuaui prawn)",
-    "category": "SEAFOOD",
-    "unit": "lb",
-    "price": 28.0
-  },
-  {
-    "name": "shrimp (rock)",
-    "category": "SEAFOOD",
-    "unit": "lb",
-    "price": 14.76
-  },
-  {
-    "name": "Smoked Salmon",
-    "category": "SEAFOOD",
-    "unit": "lb",
-    "price": 18.58
-  },
-  {
     "name": "snapper",
     "category": "SEAFOOD",
     "unit": "lb",
@@ -4098,34 +2400,10 @@
     "price": 31.41
   },
   {
-    "name": "striped bass",
-    "category": "SEAFOOD",
-    "unit": "lb",
-    "price": 18.59
-  },
-  {
-    "name": "Sushi Roe",
-    "category": "SEAFOOD",
-    "unit": "lb",
-    "price": 20.0
-  },
-  {
-    "name": "swordfish",
-    "category": "SEAFOOD",
-    "unit": "lb",
-    "price": 24.95
-  },
-  {
     "name": "trout nc rainbow",
     "category": "SEAFOOD",
     "unit": "lb",
     "price": 15.87
-  },
-  {
-    "name": "trout roe",
-    "category": "SEAFOOD",
-    "unit": "ea",
-    "price": 16.85
   },
   {
     "name": "tuna",
@@ -4140,22 +2418,316 @@
     "price": 37.0
   },
   {
-    "name": "wakame",
-    "category": "SEAFOOD",
-    "unit": "bag",
-    "price": 15.3
+    "name": "Blackening seasoning (fat man)",
+    "category": "SPICES / DRY HERBS",
+    "unit": "ea",
+    "price": 8.86
   },
   {
-    "name": "Walu",
-    "category": "SEAFOOD",
-    "unit": "lb",
-    "price": 23.0
+    "name": "Italian seasoning",
+    "category": "SPICES / DRY HERBS",
+    "unit": "ea",
+    "price": 32.75
   },
   {
-    "name": "yellowtail",
-    "category": "SEAFOOD",
+    "name": "chili powder",
+    "category": "SPICES / DRY HERBS",
+    "unit": "ea",
+    "price": 31.27
+  },
+  {
+    "name": "cumin",
+    "category": "SPICES / DRY HERBS",
+    "unit": "ea",
+    "price": 45.0
+  },
+  {
+    "name": "garlic granulated",
+    "category": "SPICES / DRY HERBS",
+    "unit": "ea",
+    "price": 40.5
+  },
+  {
+    "name": "lavender flowers",
+    "category": "SPICES / DRY HERBS",
+    "unit": "ea",
+    "price": 16.18
+  },
+  {
+    "name": "mustard (ground)",
+    "category": "SPICES / DRY HERBS",
+    "unit": "ea",
+    "price": 11.23
+  },
+  {
+    "name": "paprika",
+    "category": "SPICES / DRY HERBS",
+    "unit": "ea",
+    "price": 32.0
+  },
+  {
+    "name": "pepper (black whole)",
+    "category": "SPICES / DRY HERBS",
+    "unit": "ea",
+    "price": 66.9
+  },
+  {
+    "name": "dressing (blue cheese)",
+    "category": "GARDE MANGER STATION",
+    "unit": "qt",
+    "price": 4.58
+  },
+  {
+    "name": "dressing (caesar)",
+    "category": "GARDE MANGER STATION",
+    "unit": "qt",
+    "price": 6.55
+  },
+  {
+    "name": "dressing (green goddess)",
+    "category": "GARDE MANGER STATION",
+    "unit": "qt",
+    "price": 5.25
+  },
+  {
+    "name": "dressing (pepper ranch)",
+    "category": "GARDE MANGER STATION",
+    "unit": "qt",
+    "price": 3.25
+  },
+  {
+    "name": "dressing (rasp vin)",
+    "category": "GARDE MANGER STATION",
+    "unit": "qt",
+    "price": 5.25
+  },
+  {
+    "name": "dressing (white balsamic)",
+    "category": "GARDE MANGER STATION",
+    "unit": "qt",
+    "price": 4.89
+  },
+  {
+    "name": "onion (red)",
+    "category": "GARDE MANGER STATION",
     "unit": "lb",
-    "price": 22.5
+    "price": 0.56
+  },
+  {
+    "name": "onion (vidalia)",
+    "category": "GARDE MANGER STATION",
+    "unit": "lb",
+    "price": 0.6
+  },
+  {
+    "name": "potato (fingerling)",
+    "category": "GARDE MANGER STATION",
+    "unit": "lb",
+    "price": 2.2
+  },
+  {
+    "name": "potato (russett)",
+    "category": "GARDE MANGER STATION",
+    "unit": "lb",
+    "price": 0.6
+  },
+  {
+    "name": "potato (sweet)",
+    "category": "GARDE MANGER STATION",
+    "unit": "lb",
+    "price": 0.5
+  },
+  {
+    "name": "potato (yukon gold)",
+    "category": "GARDE MANGER STATION",
+    "unit": "lb",
+    "price": 0.8
+  },
+  {
+    "name": "tomato (heirloom grape)",
+    "category": "GARDE MANGER STATION",
+    "unit": "clamshell",
+    "price": 8.17
+  },
+  {
+    "name": "tomato (herloom)",
+    "category": "GARDE MANGER STATION",
+    "unit": "lb",
+    "price": 3.8
+  },
+  {
+    "name": "tomato (vine ripe)",
+    "category": "GARDE MANGER STATION",
+    "unit": "lb",
+    "price": 1.25
+  },
+  {
+    "name": "cornmeal",
+    "category": "prep room",
+    "unit": "lb",
+    "price": 0.7
+  },
+  {
+    "name": "flour - rice",
+    "category": "prep room",
+    "unit": "lb",
+    "price": 13.48
+  },
+  {
+    "name": "food color",
+    "category": "prep room",
+    "unit": "ea",
+    "price": 8.02
+  },
+  {
+    "name": "grits (stone ground)",
+    "category": "prep room",
+    "unit": "lb",
+    "price": 1.21
+  },
+  {
+    "name": "panko bread crumbs",
+    "category": "prep room",
+    "unit": "lb",
+    "price": 2.0
+  },
+  {
+    "name": "sugar",
+    "category": "prep room",
+    "unit": "lb",
+    "price": 0.61
+  },
+  {
+    "name": "sugar okinawa black",
+    "category": "prep room",
+    "unit": "ea",
+    "price": 6.67
+  },
+  {
+    "name": "Erythritol",
+    "category": "CHEF'S OFFICE",
+    "unit": "pounds",
+    "price": 9.99
+  },
+  {
+    "name": "balsamic 12 year",
+    "category": "CHEF'S OFFICE",
+    "unit": "ea",
+    "price": 44.99
+  },
+  {
+    "name": "chablis",
+    "category": "CHEF'S OFFICE",
+    "unit": "box",
+    "price": 85.0
+  },
+  {
+    "name": "madeira",
+    "category": "CHEF'S OFFICE",
+    "unit": "ea",
+    "price": 4.25
+  },
+  {
+    "name": "sherry",
+    "category": "CHEF'S OFFICE",
+    "unit": "ea",
+    "price": 14.0
+  },
+  {
+    "name": "truffle oil",
+    "category": "CHEF'S OFFICE",
+    "unit": "ea",
+    "price": 22.0
+  },
+  {
+    "name": "sodium Alginate",
+    "category": "CHEF'S OFFICE",
+    "unit": "each",
+    "price": 7.5
+  },
+  {
+    "name": "calcium Lactate",
+    "category": "CHEF'S OFFICE",
+    "unit": "each",
+    "price": 7.5
+  },
+  {
+    "name": "foam magic",
+    "category": "CHEF'S OFFICE",
+    "unit": "each",
+    "price": 7.14
+  },
+  {
+    "name": "Vodka",
+    "category": "CHEF'S OFFICE",
+    "unit": "1/2 gal",
+    "price": 54.0
+  },
+  {
+    "name": "bourbon",
+    "category": "CHEF'S OFFICE",
+    "unit": "1/2 gal",
+    "price": 21.7
+  },
+  {
+    "name": "burgandy",
+    "category": "CHEF'S OFFICE",
+    "unit": "box",
+    "price": 85.0
+  },
+  {
+    "name": "marsala",
+    "category": "CHEF'S OFFICE",
+    "unit": "ea",
+    "price": 4.25
+  },
+  {
+    "name": "pernod",
+    "category": "CHEF'S OFFICE",
+    "unit": "btl",
+    "price": 49.0
+  },
+  {
+    "name": "Rum",
+    "category": "CHEF'S OFFICE",
+    "unit": "1/2 gal",
+    "price": 22.0
+  },
+  {
+    "name": "Brandy",
+    "category": "CHEF'S OFFICE",
+    "unit": "1/2 gal",
+    "price": 36.0
+  },
+  {
+    "name": "transglutamase",
+    "category": "CHEF'S OFFICE",
+    "unit": "oz",
+    "price": 6.0
+  },
+  {
+    "name": "soy lecithin",
+    "category": "CHEF'S OFFICE",
+    "unit": "oz",
+    "price": 1.15
+  },
+  {
+    "name": "xantham gum",
+    "category": "SPICES / DRY HERBS",
+    "unit": "qt",
+    "price": 27.0
+  },
+  {
+    "name": "berry-black",
+    "category": "Refridgerator",
+    "unit": "pint",
+    "price": 3.0
+  },
+  {
+    "name": "Vin powder (cider)",
+    "category": "SPICES / DRY HERBS",
+    "unit": "ea",
+    "price": 18.99
   },
   {
     "name": "agar powder",
@@ -4182,34 +2754,10 @@
     "price": 11.12
   },
   {
-    "name": "basil",
-    "category": "SPICES / DRY HERBS",
-    "unit": "ea",
-    "price": 5.69
-  },
-  {
-    "name": "bay leaf",
-    "category": "SPICES / DRY HERBS",
-    "unit": "ea",
-    "price": 17.39
-  },
-  {
-    "name": "Blackening seasoning (fat man)",
-    "category": "SPICES / DRY HERBS",
-    "unit": "ea",
-    "price": 8.86
-  },
-  {
     "name": "caraway seed",
     "category": "SPICES / DRY HERBS",
     "unit": "ea",
     "price": 8.65
-  },
-  {
-    "name": "cardamon",
-    "category": "SPICES / DRY HERBS",
-    "unit": "ea",
-    "price": 14.32
   },
   {
     "name": "celery salt",
@@ -4222,18 +2770,6 @@
     "category": "SPICES / DRY HERBS",
     "unit": "ea",
     "price": 14.75
-  },
-  {
-    "name": "chili powder",
-    "category": "SPICES / DRY HERBS",
-    "unit": "ea",
-    "price": 31.27
-  },
-  {
-    "name": "Chili powder(dark)",
-    "category": "SPICES / DRY HERBS",
-    "unit": "ea",
-    "price": 27.6
   },
   {
     "name": "chilies (dried)",
@@ -4254,12 +2790,6 @@
     "price": 0.83
   },
   {
-    "name": "cloves (ground)",
-    "category": "SPICES / DRY HERBS",
-    "unit": "ea",
-    "price": 18.58
-  },
-  {
     "name": "cloves (whole)",
     "category": "SPICES / DRY HERBS",
     "unit": "ea",
@@ -4276,12 +2806,6 @@
     "category": "SPICES / DRY HERBS",
     "unit": "ea",
     "price": 5.27
-  },
-  {
-    "name": "cumin",
-    "category": "SPICES / DRY HERBS",
-    "unit": "ea",
-    "price": 45.0
   },
   {
     "name": "cumin seed",
@@ -4326,30 +2850,6 @@
     "price": 26.05
   },
   {
-    "name": "garlic granulated",
-    "category": "SPICES / DRY HERBS",
-    "unit": "ea",
-    "price": 40.5
-  },
-  {
-    "name": "garlic powder",
-    "category": "SPICES / DRY HERBS",
-    "unit": "ea",
-    "price": 40.5
-  },
-  {
-    "name": "garlic salt",
-    "category": "SPICES / DRY HERBS",
-    "unit": "ea",
-    "price": 12.5
-  },
-  {
-    "name": "ginger",
-    "category": "SPICES / DRY HERBS",
-    "unit": "ea",
-    "price": 22.0
-  },
-  {
     "name": "gumbo file",
     "category": "SPICES / DRY HERBS",
     "unit": "ea",
@@ -4368,22 +2868,10 @@
     "price": 18.0
   },
   {
-    "name": "Italian seasoning",
-    "category": "SPICES / DRY HERBS",
-    "unit": "ea",
-    "price": 32.75
-  },
-  {
     "name": "juniper berries",
     "category": "SPICES / DRY HERBS",
     "unit": "ea",
     "price": 21.8
-  },
-  {
-    "name": "lavender flowers",
-    "category": "SPICES / DRY HERBS",
-    "unit": "ea",
-    "price": 16.18
   },
   {
     "name": "marjoram",
@@ -4404,12 +2892,6 @@
     "price": 14.33
   },
   {
-    "name": "mustard (ground)",
-    "category": "SPICES / DRY HERBS",
-    "unit": "ea",
-    "price": 11.23
-  },
-  {
     "name": "mustard seed",
     "category": "SPICES / DRY HERBS",
     "unit": "ea",
@@ -4422,10 +2904,10 @@
     "price": 13.3
   },
   {
-    "name": "old bay",
+    "name": "onion (granulated)",
     "category": "SPICES / DRY HERBS",
-    "unit": "large jug",
-    "price": 46.23
+    "unit": "ea",
+    "price": 7.82
   },
   {
     "name": "onion powder",
@@ -4434,22 +2916,10 @@
     "price": 12.0
   },
   {
-    "name": "onion (granulated)",
-    "category": "SPICES / DRY HERBS",
-    "unit": "ea",
-    "price": 7.82
-  },
-  {
     "name": "oregano",
     "category": "SPICES / DRY HERBS",
     "unit": "ea",
     "price": 6.07
-  },
-  {
-    "name": "paprika",
-    "category": "SPICES / DRY HERBS",
-    "unit": "ea",
-    "price": 32.0
   },
   {
     "name": "paprika (smoked)",
@@ -4468,12 +2938,6 @@
     "category": "SPICES / DRY HERBS",
     "unit": "ea",
     "price": 60.42
-  },
-  {
-    "name": "pepper (black whole)",
-    "category": "SPICES / DRY HERBS",
-    "unit": "ea",
-    "price": 66.9
   },
   {
     "name": "pepper (cayenne)",
@@ -4560,465 +3024,9 @@
     "price": 12.66
   },
   {
-    "name": "Vin powder (cider)",
-    "category": "SPICES / DRY HERBS",
-    "unit": "ea",
-    "price": 18.99
-  },
-  {
     "name": "vin powder (Red wine)",
     "category": "SPICES / DRY HERBS",
     "unit": "ea",
     "price": 35.0
-  },
-  {
-    "name": "wasabi powder",
-    "category": "SPICES / DRY HERBS",
-    "unit": "ea",
-    "price": 12.0
-  },
-  {
-    "name": "xantham gum",
-    "category": "SPICES / DRY HERBS",
-    "unit": "qt",
-    "price": 27.0
-  },
-  {
-    "name": "bbq sauce",
-    "category": "SERVICE COOLER",
-    "unit": "qt",
-    "price": 4.0
-  },
-  {
-    "name": "cocktail sauce",
-    "category": "SERVICE COOLER",
-    "unit": "qt",
-    "price": 3.25
-  },
-  {
-    "name": "dressing- misc",
-    "category": "SERVICE COOLER",
-    "unit": "qt",
-    "price": 4.75
-  },
-  {
-    "name": "grain mustard",
-    "category": "SERVICE COOLER",
-    "unit": "qt",
-    "price": 8.25
-  },
-  {
-    "name": "honey mustard",
-    "category": "SERVICE COOLER",
-    "unit": "gal",
-    "price": 11.34
-  },
-  {
-    "name": "horseradish sauce",
-    "category": "SERVICE COOLER",
-    "unit": "qt",
-    "price": 3.75
-  },
-  {
-    "name": "relish",
-    "category": "misc",
-    "unit": "gal",
-    "price": 6.38
-  },
-  {
-    "name": "sweet & sour",
-    "category": "misc",
-    "unit": "qt",
-    "price": 5.33
-  },
-  {
-    "name": "anchovy",
-    "category": "GARDE MANGER STATION",
-    "unit": "ea",
-    "price": 10.24
-  },
-  {
-    "name": "Butternut Squash",
-    "category": "GARDE MANGER STATION",
-    "unit": "lb",
-    "price": 2.38
-  },
-  {
-    "name": "cheese (goat)",
-    "category": "GARDE MANGER STATION",
-    "unit": "lb",
-    "price": 7.04
-  },
-  {
-    "name": "cheese (reggiano)",
-    "category": "GARDE MANGER STATION",
-    "unit": "lb",
-    "price": 8.93
-  },
-  {
-    "name": "croutons",
-    "category": "GARDE MANGER STATION",
-    "unit": "qt",
-    "price": 1.5
-  },
-  {
-    "name": "dressing (white balsamic)",
-    "category": "GARDE MANGER STATION",
-    "unit": "qt",
-    "price": 4.89
-  },
-  {
-    "name": "dressing (blue cheese)",
-    "category": "GARDE MANGER STATION",
-    "unit": "qt",
-    "price": 4.58
-  },
-  {
-    "name": "dressing (caesar)",
-    "category": "GARDE MANGER STATION",
-    "unit": "qt",
-    "price": 6.55
-  },
-  {
-    "name": "dressing (green goddess)",
-    "category": "GARDE MANGER STATION",
-    "unit": "qt",
-    "price": 5.25
-  },
-  {
-    "name": "dressing (pepper ranch)",
-    "category": "GARDE MANGER STATION",
-    "unit": "qt",
-    "price": 3.25
-  },
-  {
-    "name": "dressing (rasp vin)",
-    "category": "GARDE MANGER STATION",
-    "unit": "qt",
-    "price": 5.25
-  },
-  {
-    "name": "dressing (slaw)",
-    "category": "GARDE MANGER STATION",
-    "unit": "qt",
-    "price": 2.5
-  },
-  {
-    "name": "onion (red)",
-    "category": "GARDE MANGER STATION",
-    "unit": "lb",
-    "price": 0.56
-  },
-  {
-    "name": "onion (vidalia)",
-    "category": "GARDE MANGER STATION",
-    "unit": "lb",
-    "price": 0.6
-  },
-  {
-    "name": "potato (fingerling)",
-    "category": "GARDE MANGER STATION",
-    "unit": "lb",
-    "price": 2.2
-  },
-  {
-    "name": "potato (red bliss)",
-    "category": "GARDE MANGER STATION",
-    "unit": "lb",
-    "price": 0.6
-  },
-  {
-    "name": "potato (russett)",
-    "category": "GARDE MANGER STATION",
-    "unit": "lb",
-    "price": 0.6
-  },
-  {
-    "name": "potato (sweet)",
-    "category": "GARDE MANGER STATION",
-    "unit": "lb",
-    "price": 0.5
-  },
-  {
-    "name": "potato (yukon gold)",
-    "category": "GARDE MANGER STATION",
-    "unit": "lb",
-    "price": 0.8
-  },
-  {
-    "name": "shallots",
-    "category": "GARDE MANGER STATION",
-    "unit": "lb",
-    "price": 3.08
-  },
-  {
-    "name": "tomato (heirloom grape)",
-    "category": "GARDE MANGER STATION",
-    "unit": "clamshell ",
-    "price": 8.17
-  },
-  {
-    "name": "tomato (herloom)",
-    "category": "GARDE MANGER STATION",
-    "unit": "lb",
-    "price": 3.8
-  },
-  {
-    "name": "tomato (vine ripe)",
-    "category": "GARDE MANGER STATION",
-    "unit": "lb",
-    "price": 1.25
-  },
-  {
-    "name": "almond extract",
-    "category": "prep room",
-    "unit": "ea",
-    "price": 5.0
-  },
-  {
-    "name": "almond paste",
-    "category": "prep room",
-    "unit": "lb",
-    "price": 6.8
-  },
-  {
-    "name": "baking powder",
-    "category": "prep room",
-    "unit": "tub",
-    "price": 15.94
-  },
-  {
-    "name": "cornmeal",
-    "category": "prep room",
-    "unit": "lb",
-    "price": 0.7
-  },
-  {
-    "name": "extracts",
-    "category": "prep room",
-    "unit": "ea",
-    "price": 5.0
-  },
-  {
-    "name": "flour - all purpose",
-    "category": "prep room",
-    "unit": "lb",
-    "price": 0.31
-  },
-  {
-    "name": "flour - high gluten",
-    "category": "prep room",
-    "unit": "lb",
-    "price": 0.46
-  },
-  {
-    "name": "flour - rice",
-    "category": "prep room",
-    "unit": "lb",
-    "price": 13.48
-  },
-  {
-    "name": "flour - rye",
-    "category": "prep room",
-    "unit": "lb",
-    "price": 0.96
-  },
-  {
-    "name": "flour - wheat",
-    "category": "prep room",
-    "unit": "lb",
-    "price": 0.87
-  },
-  {
-    "name": "food color",
-    "category": "prep room",
-    "unit": "ea",
-    "price": 8.02
-  },
-  {
-    "name": "gelatin sheets",
-    "category": "prep room",
-    "unit": "box",
-    "price": 34.99
-  },
-  {
-    "name": "grits (stone ground)",
-    "category": "prep room",
-    "unit": "lb",
-    "price": 1.21
-  },
-  {
-    "name": "panko bread crumbs",
-    "category": "prep room",
-    "unit": "lb",
-    "price": 2.0
-  },
-  {
-    "name": "seafood breader",
-    "category": "prep room",
-    "unit": "lb",
-    "price": 1.12
-  },
-  {
-    "name": "sugar",
-    "category": "prep room",
-    "unit": "lb",
-    "price": 0.61
-  },
-  {
-    "name": "sugar okinawa black",
-    "category": "prep room",
-    "unit": "ea",
-    "price": 6.67
-  },
-  {
-    "name": "vanilla beans",
-    "category": "prep room",
-    "unit": "lb",
-    "price": 275.0
-  },
-  {
-    "name": "vanilla extract",
-    "category": "prep room",
-    "unit": "ea",
-    "price": 23.56
-  },
-  {
-    "name": "burgandy",
-    "category": "CHEF'S OFFICE",
-    "unit": "box",
-    "price": 85.0
-  },
-  {
-    "name": "Brandy",
-    "category": "CHEF'S OFFICE",
-    "unit": "1/2 gal",
-    "price": 36.0
-  },
-  {
-    "name": "balsamic 12 year",
-    "category": "CHEF'S OFFICE",
-    "unit": "ea",
-    "price": 44.99
-  },
-  {
-    "name": "chablis",
-    "category": "CHEF'S OFFICE",
-    "unit": "box",
-    "price": 85.0
-  },
-  {
-    "name": "cognac",
-    "category": "CHEF'S OFFICE",
-    "unit": "ea",
-    "price": 32.0
-  },
-  {
-    "name": "dc curing salt",
-    "category": "CHEF'S OFFICE",
-    "unit": "lb",
-    "price": 3.5
-  },
-  {
-    "name": "Everclear",
-    "category": "CHEF'S OFFICE",
-    "unit": "1/5th",
-    "price": 28.0
-  },
-  {
-    "name": "guiness",
-    "category": "CHEF'S OFFICE",
-    "unit": "ea",
-    "price": 2.5
-  },
-  {
-    "name": "bourbon",
-    "category": "CHEF'S OFFICE",
-    "unit": "1/2 gal",
-    "price": 21.7
-  },
-  {
-    "name": "madeira",
-    "category": "CHEF'S OFFICE",
-    "unit": "ea",
-    "price": 4.25
-  },
-  {
-    "name": "marsala",
-    "category": "CHEF'S OFFICE",
-    "unit": "ea",
-    "price": 4.25
-  },
-  {
-    "name": "pernod",
-    "category": "CHEF'S OFFICE",
-    "unit": "btl",
-    "price": 49.0
-  },
-  {
-    "name": "port",
-    "category": "CHEF'S OFFICE",
-    "unit": "ea",
-    "price": 15.0
-  },
-  {
-    "name": "sherry",
-    "category": "CHEF'S OFFICE",
-    "unit": "ea",
-    "price": 14.0
-  },
-  {
-    "name": "Rum",
-    "category": "CHEF'S OFFICE",
-    "unit": "1/2 gal",
-    "price": 22.0
-  },
-  {
-    "name": "sodium erythobate",
-    "category": "CHEF'S OFFICE",
-    "unit": "lb",
-    "price": 5.9
-  },
-  {
-    "name": "soy lecithin",
-    "category": "CHEF'S OFFICE",
-    "unit": "oz",
-    "price": 1.15
-  },
-  {
-    "name": "transglutamase",
-    "category": "CHEF'S OFFICE",
-    "unit": "oz",
-    "price": 6.0
-  },
-  {
-    "name": "truffle butter",
-    "category": "CHEF'S OFFICE",
-    "unit": "ea",
-    "price": 23.75
-  },
-  {
-    "name": "truffle oil",
-    "category": "CHEF'S OFFICE",
-    "unit": "ea",
-    "price": 22.0
-  },
-  {
-    "name": "tequila",
-    "category": "CHEF'S OFFICE",
-    "unit": "1/2 gal",
-    "price": 21.0
-  },
-  {
-    "name": "Vodka",
-    "category": "CHEF'S OFFICE",
-    "unit": "1/2 gal",
-    "price": 54.0
-  },
-  {
-    "name": "wood chips",
-    "category": "CHEF'S OFFICE",
-    "unit": "bag",
-    "price": 20.0
   }
 ]
