@@ -3,6 +3,29 @@ import pandas as pd
 import json
 from pathlib import Path
 from datetime import datetime
+import urllib.request
+
+# Google Drive backup settings
+DRIVE_WEBHOOK = "https://script.google.com/macros/s/AKfycbxk7wLMACqfQoTPB0nFaU_clROD6Z3L8-htZHUsaZVdOSCz9u6FIsenQUnIy9-cqMaa/exec"
+DRIVE_FOLDER_ID = "1ZuGbkUh8jAIpKfiEQ2DTtuFd7AFUFAxT"
+
+def backup_to_drive(filename, content_str):
+    """Send a backup to Google Drive via Apps Script webhook."""
+    try:
+        payload = json.dumps({
+            "folder_id": DRIVE_FOLDER_ID,
+            "filename": filename,
+            "content": content_str
+        }).encode("utf-8")
+        req = urllib.request.Request(
+            DRIVE_WEBHOOK,
+            data=payload,
+            headers={"Content-Type": "application/json"},
+            method="POST"
+        )
+        urllib.request.urlopen(req, timeout=10)
+    except Exception:
+        pass  # Backup is best-effort, never block the app
 
 # Set page config
 st.set_page_config(
@@ -87,9 +110,11 @@ def load_master_list():
         st.session_state.master_list = []
 
 def save_master_list():
-    """Save master list to file"""
+    """Save master list to file and back up to Google Drive"""
     with open(MASTER_LIST_FILE, 'w') as f:
         json.dump(st.session_state.master_list, f, indent=2)
+    # Backup to Google Drive
+    backup_to_drive('master_list.json', json.dumps(st.session_state.master_list, indent=2))
 
 def load_current_inventory():
     """Load current inventory session"""
@@ -100,13 +125,15 @@ def load_current_inventory():
             st.session_state.inventory_date = data.get('date', datetime.now().strftime("%Y-%m-%d"))
 
 def save_current_inventory():
-    """Save current inventory session"""
+    """Save current inventory session and back up to Google Drive"""
     data = {
         'date': st.session_state.inventory_date,
         'inventory': st.session_state.current_inventory
     }
     with open(CURRENT_INVENTORY_FILE, 'w') as f:
         json.dump(data, f, indent=2)
+    # Backup to Google Drive
+    backup_to_drive('current_inventory.json', json.dumps(data, indent=2))
 
 # Load data on startup
 if not st.session_state.master_list:
