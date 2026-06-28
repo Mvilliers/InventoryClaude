@@ -95,17 +95,24 @@ def load_master_list():
     github_url = "https://raw.githubusercontent.com/Mvilliers/InventoryClaude/main/master_list.json"
     
     try:
-        import urllib.request
         with urllib.request.urlopen(github_url, timeout=5) as response:
-            data = response.read()
-            st.session_state.master_list = json.loads(data)
+            data = json.loads(response.read())
+            # Handle both plain list and wrapped formats
+            if isinstance(data, list):
+                st.session_state.master_list = data
+            elif isinstance(data, dict):
+                st.session_state.master_list = data.get('inventory', [])
             return
     except Exception as e:
         pass
     
     if MASTER_LIST_FILE.exists():
         with open(MASTER_LIST_FILE, 'r') as f:
-            st.session_state.master_list = json.load(f)
+            data = json.load(f)
+            if isinstance(data, list):
+                st.session_state.master_list = data
+            elif isinstance(data, dict):
+                st.session_state.master_list = data.get('inventory', [])
     else:
         st.session_state.master_list = []
 
