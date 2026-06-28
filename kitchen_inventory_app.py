@@ -92,7 +92,7 @@ CURRENT_INVENTORY_FILE = Path("current_inventory.json")
 # Load/Save functions
 def load_master_list():
     """Load master list from GitHub or local fallback"""
-    github_url = "https://raw.githubusercontent.com/Mvilliers/kitchen-inventory/main/master_list.json"
+    github_url = "https://raw.githubusercontent.com/Mvilliers/InventoryClaude/main/master_list.json"
     
     try:
         import urllib.request
